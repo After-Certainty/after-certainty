@@ -63,12 +63,12 @@ describe("CompactBookRow", () => {
 
   it("reserves cover box dimensions via explore tokens", () => {
     const { container } = render(<CompactBookRow book={sampleBook} />);
-    const cover = container.querySelector("[data-cover-box]");
-    expect(cover).toBeTruthy();
-    expect(cover).toHaveStyle({
-      width: "var(--explore-cover-list-w)",
-      height: "var(--explore-cover-list-h)",
-    });
+    const cover = container.querySelector<HTMLElement>("[data-cover-box]");
+    expect(cover).toBeInTheDocument();
+    // Assert the declared tokens, not computed styles: the isolated DOM does
+    // not load the site's stylesheet that defines these custom properties.
+    expect(cover?.style.getPropertyValue("width")).toBe("var(--explore-cover-list-w)");
+    expect(cover?.style.getPropertyValue("height")).toBe("var(--explore-cover-list-h)");
   });
 
   it("clamps long titles without overflowing the row", () => {
