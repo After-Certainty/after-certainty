@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-16-romance",
+  "generationHash": "sha256:ee07662e3202500a0196b58a85794e1252ccf5de18e58394fde39ccc4367d85e",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Romance",
+      "startMs": 0.0,
+      "endMs": 836.0,
+      "charStart": 0,
+      "charEnd": 7
+    },
+    {
+      "id": "s0002",
+      "text": "Two people had been married long enough that their arguments had developed weather patterns.",
+      "startMs": 1219.0,
+      "endMs": 5306.0,
+      "charStart": 9,
+      "charEnd": 101
+    },
+    {
+      "id": "s0003",
+      "text": "Not dramatic weather.",
+      "startMs": 5550.0,
+      "endMs": 6757.0,
+      "charStart": 103,
+      "charEnd": 124
+    },
+    {
+      "id": "s0004",
+      "text": "The ordinary kind—tone before topic, the pause that meant someone was tired rather than cruel, the way a dishwasher loaded wrong could stand in for a harder conversation neither of them wanted after nine in the evening.",
+      "startMs": 7141.0,
+      "endMs": 19262.0,
+      "charStart": 125,
+      "charEnd": 344
+    },
+    {
+      "id": "s0005",
+      "text": "One night she said, \"You're not listening.\"",
+      "startMs": 19703.0,
+      "endMs": 22338.0,
+      "charStart": 346,
+      "charEnd": 389
+    },
+    {
+      "id": "s0006",
+      "text": "He said, \"I am listening.",
+      "startMs": 22721.0,
+      "endMs": 24788.0,
+      "charStart": 391,
+      "charEnd": 416
+    },
+    {
+      "id": "s0007",
+      "text": "I just don't know what you want me to do with what I'm hearing.\"",
+      "startMs": 25113.0,
+      "endMs": 27737.0,
+      "charStart": 417,
+      "charEnd": 481
+    },
+    {
+      "id": "s0008",
+      "text": "That might have been the whole fight, if he had stopped there.",
+      "startMs": 28550.0,
+      "endMs": 31452.0,
+      "charStart": 483,
+      "charEnd": 545
+    },
+    {
+      "id": "s0009",
+      "text": "Instead he stayed in the kitchen.",
+      "startMs": 31835.0,
+      "endMs": 33565.0,
+      "charStart": 547,
+      "charEnd": 580
+    },
+    {
+      "id": "s0010",
+      "text": "He put the dish towel down.",
+      "startMs": 34006.0,
+      "endMs": 35388.0,
+      "charStart": 582,
+      "charEnd": 609
+    },
+    {
+      "id": "s0011",
+      "text": "He said, \"Tell me again.",
+      "startMs": 35481.0,
+      "endMs": 37408.0,
+      "charStart": 611,
+      "charEnd": 635
+    },
+    {
+      "id": "s0012",
+      "text": "Slower.\"",
+      "startMs": 37582.0,
+      "endMs": 38244.0,
+      "charStart": 636,
+      "charEnd": 644
+    },
+    {
+      "id": "s0013",
+      "text": "That was romance, or something close enough that most of us recognize it when it appears—not only desire, not only ceremony, but the ongoing choice to remain reachable inside a bond that has stopped being new.",
+      "startMs": 38941.0,
+      "endMs": 51990.0,
+      "charStart": 646,
+      "charEnd": 855
+    },
+    {
+      "id": "s0014",
+      "text": "What the beginning teaches",
+      "startMs": 52803.0,
+      "endMs": 54080.0,
+      "charStart": 857,
+      "charEnd": 883
+    },
+    {
+      "id": "s0015",
+      "text": "There is something wonderful about the beginning.",
+      "startMs": 54893.0,
+      "endMs": 57064.0,
+      "charStart": 885,
+      "charEnd": 934
+    },
+    {
+      "id": "s0016",
+      "text": "You notice everything.",
+      "startMs": 57273.0,
+      "endMs": 58713.0,
+      "charStart": 935,
+      "charEnd": 957
+    },
+    {
+      "id": "s0017",
+      "text": "A favorite song feels like discovery.",
+      "startMs": 58922.0,
+      "endMs": 61174.0,
+      "charStart": 958,
+      "charEnd": 995
+    },
+    {
+      "id": "s0018",
+      "text": "A story from childhood feels like being trusted with treasure.",
+      "startMs": 61348.0,
+      "endMs": 64599.0,
+      "charStart": 996,
+      "charEnd": 1058
+    },
+    {
+      "id": "s0019",
+      "text": "You replay conversations on the drive home because every sentence seems to reveal another piece of who this person might become in your life.",
+      "startMs": 64924.0,
+      "endMs": 72122.0,
+      "charStart": 1059,
+      "charEnd": 1200
+    },
+    {
+      "id": "s0020",
+      "text": "We should not laugh at that version of ourselves.",
+      "startMs": 72447.0,
+      "endMs": 74839.0,
+      "charStart": 1202,
+      "charEnd": 1251
+    },
+    {
+      "id": "s0021",
+      "text": "That curiosity was real.",
+      "startMs": 75350.0,
+      "endMs": 77091.0,
+      "charStart": 1252,
+      "charEnd": 1276
+    },
+    {
+      "id": "s0022",
+      "text": "Early romance already holds the attention long love still needs—curiosity, pursuit, play, surprise, the sense that someone is still unfolding.",
+      "startMs": 77788.0,
+      "endMs": 88423.0,
+      "charStart": 1278,
+      "charEnd": 1420
+    },
+    {
+      "id": "s0023",
+      "text": "What often fades in a bond that lasts is not those things.",
+      "startMs": 88934.0,
+      "endMs": 92974.0,
+      "charStart": 1421,
+      "charEnd": 1479
+    },
+    {
+      "id": "s0024",
+      "text": "It is the fear beneath them: whether you are wanted, whether the bond will hold, whether a wrong move might end everything.",
+      "startMs": 93484.0,
+      "endMs": 101089.0,
+      "charStart": 1480,
+      "charEnd": 1603
+    },
+    {
+      "id": "s0025",
+      "text": "What matures is often the curiosity staying put while the fear softens into something closer to safety.",
+      "startMs": 101786.0,
+      "endMs": 108264.0,
+      "charStart": 1604,
+      "charEnd": 1707
+    },
+    {
+      "id": "s0026",
+      "text": "On the third date, you were paying attention because every answer opened another question.",
+      "startMs": 108961.0,
+      "endMs": 114267.0,
+      "charStart": 1709,
+      "charEnd": 1799
+    },
+    {
+      "id": "s0027",
+      "text": "After thirty years, the same movement is still available—not because you might lose them, but because you have not finished meeting them.",
+      "startMs": 114870.0,
+      "endMs": 122451.0,
+      "charStart": 1800,
+      "charEnd": 1937
+    },
+    {
+      "id": "s0028",
+      "text": "Building a life while still changing",
+      "startMs": 123055.0,
+      "endMs": 125505.0,
+      "charStart": 1939,
+      "charEnd": 1975
+    },
+    {
+      "id": "s0029",
+      "text": "Long love takes many shapes—a marriage, a partnership the world still reads too narrowly, two people building a life that never quite fit anyone else's wedding program.",
+      "startMs": 126619.0,
+      "endMs": 137196.0,
+      "charStart": 1977,
+      "charEnd": 2145
+    },
+    {
+      "id": "s0030",
+      "text": "Careers shift.",
+      "startMs": 137800.0,
+      "endMs": 138996.0,
+      "charStart": 2147,
+      "charEnd": 2161
+    },
+    {
+      "id": "s0031",
+      "text": "Bodies age.",
+      "startMs": 139321.0,
+      "endMs": 140377.0,
+      "charStart": 2162,
+      "charEnd": 2173
+    },
+    {
+      "id": "s0032",
+      "text": "Tastes change.",
+      "startMs": 140586.0,
+      "endMs": 141979.0,
+      "charStart": 2174,
+      "charEnd": 2188
+    },
+    {
+      "id": "s0033",
+      "text": "A person who hated travel at thirty may long for it at fifty.",
+      "startMs": 142304.0,
+      "endMs": 146426.0,
+      "charStart": 2189,
+      "charEnd": 2250
+    },
+    {
+      "id": "s0034",
+      "text": "A person who once wanted children may discover a different dream.",
+      "startMs": 146809.0,
+      "endMs": 150083.0,
+      "charStart": 2251,
+      "charEnd": 2316
+    },
+    {
+      "id": "s0035",
+      "text": "A practical partner may surprise you with a poem; a quiet one may become bold in a season you did not see coming.",
+      "startMs": 150327.0,
+      "endMs": 156817.0,
+      "charStart": 2317,
+      "charEnd": 2430
+    },
+    {
+      "id": "s0036",
+      "text": "The future two people imagine together keeps changing because they keep changing.",
+      "startMs": 157258.0,
+      "endMs": 162471.0,
+      "charStart": 2431,
+      "charEnd": 2512
+    },
+    {
+      "id": "s0037",
+      "text": "Romance is not only maintenance—the dishes, the schedules, the thousand small repairs of ordinary life.",
+      "startMs": 163423.0,
+      "endMs": 170017.0,
+      "charStart": 2514,
+      "charEnd": 2617
+    },
+    {
+      "id": "s0038",
+      "text": "Somewhere inside them, two people are still paying attention.",
+      "startMs": 170621.0,
+      "endMs": 174220.0,
+      "charStart": 2618,
+      "charEnd": 2679
+    },
+    {
+      "id": "s0039",
+      "text": "When you think you are finished learning",
+      "startMs": 174823.0,
+      "endMs": 176739.0,
+      "charStart": 2681,
+      "charEnd": 2721
+    },
+    {
+      "id": "s0040",
+      "text": "One of the quiet dangers in long relationships is believing you have finished learning the other person.",
+      "startMs": 176948.0,
+      "endMs": 182358.0,
+      "charStart": 2723,
+      "charEnd": 2827
+    },
+    {
+      "id": "s0041",
+      "text": "You know how they take their coffee, which stories they tell at parties, how they load the dishwasher, which topics will make them go quiet.",
+      "startMs": 182683.0,
+      "endMs": 190300.0,
+      "charStart": 2829,
+      "charEnd": 2969
+    },
+    {
+      "id": "s0042",
+      "text": "You have a private joke that still makes you laugh after twenty years—a reference so small an outsider would miss it entirely.",
+      "startMs": 190625.0,
+      "endMs": 197695.0,
+      "charStart": 2970,
+      "charEnd": 3096
+    },
+    {
+      "id": "s0043",
+      "text": "Familiarity is a gift.",
+      "startMs": 198392.0,
+      "endMs": 200284.0,
+      "charStart": 3097,
+      "charEnd": 3119
+    },
+    {
+      "id": "s0044",
+      "text": "It is also a temptation.",
+      "startMs": 200528.0,
+      "endMs": 202223.0,
+      "charStart": 3120,
+      "charEnd": 3144
+    },
+    {
+      "id": "s0045",
+      "text": "It can make us mistake our picture of a person for the person themselves.",
+      "startMs": 202664.0,
+      "endMs": 206832.0,
+      "charStart": 3145,
+      "charEnd": 3218
+    },
+    {
+      "id": "s0046",
+      "text": "Romance does not end when surprise ends.",
+      "startMs": 207343.0,
+      "endMs": 210234.0,
+      "charStart": 3220,
+      "charEnd": 3260
+    },
+    {
+      "id": "s0047",
+      "text": "It begins to go quiet when we stop expecting the other person to surprise us.",
+      "startMs": 210559.0,
+      "endMs": 215029.0,
+      "charStart": 3261,
+      "charEnd": 3338
+    },
+    {
+      "id": "s0048",
+      "text": "Staying curious",
+      "startMs": 215540.0,
+      "endMs": 216852.0,
+      "charStart": 3340,
+      "charEnd": 3355
+    },
+    {
+      "id": "s0049",
+      "text": "A couple in their fifties were driving home from a funeral when one of them said, almost casually, that they had been thinking about going back to school.",
+      "startMs": 217363.0,
+      "endMs": 224991.0,
+      "charStart": 3357,
+      "charEnd": 3511
+    },
+    {
+      "id": "s0050",
+      "text": "The other nearly missed it—the sentence was so ordinary, so unlike anything they had talked about for years.",
+      "startMs": 225595.0,
+      "endMs": 231783.0,
+      "charStart": 3512,
+      "charEnd": 3620
+    },
+    {
+      "id": "s0051",
+      "text": "For a moment the car felt strange, as if a door had opened in a house they thought they knew room by room.",
+      "startMs": 232386.0,
+      "endMs": 238819.0,
+      "charStart": 3621,
+      "charEnd": 3727
+    },
+    {
+      "id": "s0052",
+      "text": "Letting conversation become easier over the years without letting it become automatic.",
+      "startMs": 239329.0,
+      "endMs": 243648.0,
+      "charStart": 3729,
+      "charEnd": 3815
+    },
+    {
+      "id": "s0053",
+      "text": "Early years are often full of questions you are afraid to ask.",
+      "startMs": 244252.0,
+      "endMs": 247654.0,
+      "charStart": 3817,
+      "charEnd": 3879
+    },
+    {
+      "id": "s0054",
+      "text": "Later years can become full of questions you are finally safe enough to ask—and still interested enough to mean.",
+      "startMs": 247898.0,
+      "endMs": 254585.0,
+      "charStart": 3880,
+      "charEnd": 3992
+    },
+    {
+      "id": "s0055",
+      "text": "Play on an ordinary Tuesday",
+      "startMs": 255398.0,
+      "endMs": 256942.0,
+      "charStart": 3994,
+      "charEnd": 4021
+    },
+    {
+      "id": "s0056",
+      "text": "Romance does not require constant excitement.",
+      "startMs": 257012.0,
+      "endMs": 259763.0,
+      "charStart": 4023,
+      "charEnd": 4068
+    },
+    {
+      "id": "s0057",
+      "text": "It requires room for two people who are still alive to one another.",
+      "startMs": 260088.0,
+      "endMs": 263850.0,
+      "charStart": 4069,
+      "charEnd": 4136
+    },
+    {
+      "id": "s0058",
+      "text": "Sometimes that is a joke told out of character at the end of a long day, or a note left on the counter for no reason except that someone was thought of.",
+      "startMs": 264802.0,
+      "endMs": 272894.0,
+      "charStart": 4138,
+      "charEnd": 4290
+    },
+    {
+      "id": "s0059",
+      "text": "Sometimes it is a walk that turns into a conversation neither person planned, and one of them says, \"I didn't know you still cared about that,\" and the other says, \"I didn't know either.\"",
+      "startMs": 273336.0,
+      "endMs": 284493.0,
+      "charStart": 4291,
+      "charEnd": 4478
+    },
+    {
+      "id": "s0060",
+      "text": "When romance goes thin",
+      "startMs": 285097.0,
+      "endMs": 286432.0,
+      "charStart": 4480,
+      "charEnd": 4502
+    },
+    {
+      "id": "s0061",
+      "text": "Not every marriage that lasts is romantically alive.",
+      "startMs": 287036.0,
+      "endMs": 289927.0,
+      "charStart": 4504,
+      "charEnd": 4556
+    },
+    {
+      "id": "s0062",
+      "text": "Two people can share a house, a history, and a schedule and still treat each other as solved problems—known quantities, managed roles, familiar weather that no one bothers to report anymore.",
+      "startMs": 290252.0,
+      "endMs": 302012.0,
+      "charStart": 4557,
+      "charEnd": 4747
+    },
+    {
+      "id": "s0063",
+      "text": "The toast can look identical.",
+      "startMs": 302256.0,
+      "endMs": 303905.0,
+      "charStart": 4748,
+      "charEnd": 4777
+    },
+    {
+      "id": "s0064",
+      "text": "Something quieter may have gone out underneath.",
+      "startMs": 304183.0,
+      "endMs": 306529.0,
+      "charStart": 4778,
+      "charEnd": 4825
+    },
+    {
+      "id": "s0065",
+      "text": "That does not mean romance is shallow.",
+      "startMs": 306738.0,
+      "endMs": 308735.0,
+      "charStart": 4827,
+      "charEnd": 4865
+    },
+    {
+      "id": "s0066",
+      "text": "It means romance is a practice, not a trophy.",
+      "startMs": 308909.0,
+      "endMs": 312009.0,
+      "charStart": 4866,
+      "charEnd": 4911
+    },
+    {
+      "id": "s0067",
+      "text": "It can deepen.",
+      "startMs": 312218.0,
+      "endMs": 313170.0,
+      "charStart": 4912,
+      "charEnd": 4926
+    },
+    {
+      "id": "s0068",
+      "text": "It can also go quiet while life remains orderly on the outside.",
+      "startMs": 313553.0,
+      "endMs": 317825.0,
+      "charStart": 4927,
+      "charEnd": 4990
+    },
+    {
+      "id": "s0069",
+      "text": "This person, this kitchen",
+      "startMs": 318069.0,
+      "endMs": 319822.0,
+      "charStart": 4992,
+      "charEnd": 5017
+    },
+    {
+      "id": "s0070",
+      "text": "None of this explains why you fell in love with this person rather than someone else.",
+      "startMs": 320937.0,
+      "endMs": 325267.0,
+      "charStart": 5019,
+      "charEnd": 5104
+    },
+    {
+      "id": "s0071",
+      "text": "Romance lives inside particularity—this person, this kitchen, this Tuesday.",
+      "startMs": 325778.0,
+      "endMs": 331711.0,
+      "charStart": 5105,
+      "charEnd": 5180
+    },
+    {
+      "id": "s0072",
+      "text": "There are cold seasons in every long bond; people still find each other on ordinary Tuesdays, still listening, still asking, still leaving room for the person beside them to surprise them.",
+      "startMs": 332222.0,
+      "endMs": 343425.0,
+      "charStart": 5181,
+      "charEnd": 5369
+    }
+  ]
+}

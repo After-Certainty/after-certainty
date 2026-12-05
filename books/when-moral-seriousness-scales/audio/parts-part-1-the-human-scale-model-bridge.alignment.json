@@ -1,64 +1,80 @@
 {
   "schemaVersion": 1,
   "unitId": "chapter-when-moral-seriousness-scales-parts-part-1-the-human-scale-model-bridge",
-  "generationHash": "sha256:ae44ac3ca200929ba48534c005ee2f01eb06ac4813a06768c7c1c1d391c22c65",
+  "generationHash": "sha256:d57b8fa4c0e0d889aac3869cf571fbd380faca2777e48db6b853e82cd2224296",
   "granularity": "segment-only",
   "segments": [
     {
       "id": "s0001",
       "text": "Part I — The Human-Scale Model",
       "startMs": 0.0,
-      "endMs": 3076.0,
+      "endMs": 2717.0,
       "charStart": 0,
       "charEnd": 30
     },
     {
       "id": "s0002",
-      "text": "Before turning to the complications introduced by scale, it helps to return to the setting where these ideas first felt clear.",
-      "startMs": 4191.0,
-      "endMs": 11645.0,
+      "text": "I began thinking about authority in relationships where people kept encountering one another after a difficult decision: families, teams, and other small groups.",
+      "startMs": 3100.0,
+      "endMs": 13004.0,
       "charStart": 32,
-      "charEnd": 158
+      "charEnd": 193
     },
     {
       "id": "s0003",
-      "text": "The framework developed in When Authority Outlives Accountability did not emerge from abstraction.",
-      "startMs": 11645.0,
-      "endMs": 18436.0,
-      "charStart": 158,
-      "charEnd": 256
+      "text": "The commitments I described in When Authority Outlives Accountability—absorbing harm where possible, limiting authority, and allowing decisions to be questioned—felt practicable there.",
+      "startMs": 13816.0,
+      "endMs": 26274.0,
+      "charStart": 194,
+      "charEnd": 378
     },
     {
       "id": "s0004",
-      "text": "It grew out of small, lived contexts—families, teams, relationships—where responsibility is uneven but proximity remains intact.",
-      "startMs": 18436.0,
-      "endMs": 28792.0,
-      "charStart": 256,
-      "charEnd": 384
+      "text": "That experience is a starting point, not proof that small groups are just.",
+      "startMs": 27574.0,
+      "endMs": 32508.0,
+      "charStart": 380,
+      "charEnd": 454
     },
     {
       "id": "s0005",
-      "text": "In those settings, absorbing harm, limiting authority, and preserving contestability felt not only principled, but workable.",
-      "startMs": 28792.0,
-      "endMs": 37407.0,
-      "charStart": 384,
-      "charEnd": 508
+      "text": "Familiarity can make harm visible and also make dissent harder.",
+      "startMs": 33623.0,
+      "endMs": 38418.0,
+      "charStart": 455,
+      "charEnd": 518
     },
     {
       "id": "s0006",
-      "text": "This section revisits that human-scale model, not to idealize it, but to understand why it functions as it does.",
-      "startMs": 37407.0,
-      "endMs": 44849.0,
-      "charStart": 508,
-      "charEnd": 620
+      "text": "A leader may know everyone's name yet remain insulated from what they carry.",
+      "startMs": 39370.0,
+      "endMs": 45000.0,
+      "charStart": 519,
+      "charEnd": 595
     },
     {
       "id": "s0007",
-      "text": "Only then can we see what changes when distance intervenes.",
-      "startMs": 44849.0,
-      "endMs": 49052.0,
-      "charStart": 620,
-      "charEnd": 679
+      "text": "The next three chapters examine the conditions that can make a small system responsive: consequences come into view, the limits of others can constrain a decision, and an objection has some chance of changing what happens.",
+      "startMs": 46115.0,
+      "endMs": 60848.0,
+      "charStart": 597,
+      "charEnd": 819
+    },
+    {
+      "id": "s0008",
+      "text": "The important word is can.",
+      "startMs": 61545.0,
+      "endMs": 63995.0,
+      "charStart": 820,
+      "charEnd": 846
+    },
+    {
+      "id": "s0009",
+      "text": "None of these possibilities is guaranteed by proximity alone.",
+      "startMs": 64947.0,
+      "endMs": 69428.0,
+      "charStart": 847,
+      "charEnd": 908
     }
   ]
 }

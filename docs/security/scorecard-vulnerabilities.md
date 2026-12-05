@@ -164,6 +164,7 @@ Expect Scorecard Vulnerabilities to stay **0** until Vercel publishes CLI builds
 | `GHSA-vfj7-8cjw-p6xm` (`CVE-2026-93687`) | `braces` `<=3.0.3` | No patched npm release yet (`first_patched_version` null; latest still `3.0.3`). Transitive via `eslint-config-next` → `fast-glob` → `micromatch` (dev/lint tooling only). | When `braces@>=3.0.4` (or other fixed release) is on npm — remove from `scripts/ci_npm_audit.sh` and re-run root audit. Upstream: [micromatch/braces#70](https://github.com/micromatch/braces/issues/70). |
 
 Root `brace-expansion` is forced to **`5.0.12`** via `package.json` `overrides` (clears `GHSA-q2hr-2g5m-vwhr` / `GHSA-qhr7-859c-m2p7` / `GHSA-6j4f-fj2g-mc7p`).
+Root `cross-spawn` is forced to **`^7.1.2`** via `package.json` `overrides` (clears `GHSA-w3gc-668g-rf8f`; vulnerable `7.0.0–7.1.0`).
 
 ## Native audits
 

@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-13-belonging",
+  "generationHash": "sha256:dc3eb26c3172dacd8940391e03345151b45230ec8343c20fab2cdf641c4e8ff1",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Belonging",
+      "startMs": 0.0,
+      "endMs": 569.0,
+      "charStart": 0,
+      "charEnd": 9
+    },
+    {
+      "id": "s0002",
+      "text": "A woman came home from work on a Thursday having done nothing heroic.",
+      "startMs": 1010.0,
+      "endMs": 4725.0,
+      "charStart": 11,
+      "charEnd": 80
+    },
+    {
+      "id": "s0003",
+      "text": "She had missed a deadline.",
+      "startMs": 4969.0,
+      "endMs": 6281.0,
+      "charStart": 82,
+      "charEnd": 108
+    },
+    {
+      "id": "s0004",
+      "text": "She had snapped at a colleague in a meeting she wished she could rewind.",
+      "startMs": 6559.0,
+      "endMs": 9926.0,
+      "charStart": 109,
+      "charEnd": 181
+    },
+    {
+      "id": "s0005",
+      "text": "She had driven home rehearsing the kind of self-criticism that sounds like honesty and feels like punishment.",
+      "startMs": 10205.0,
+      "endMs": 16254.0,
+      "charStart": 182,
+      "charEnd": 291
+    },
+    {
+      "id": "s0006",
+      "text": "She did not want to perform competence at the door.",
+      "startMs": 16532.0,
+      "endMs": 19075.0,
+      "charStart": 292,
+      "charEnd": 343
+    },
+    {
+      "id": "s0007",
+      "text": "She did not want to be impressive.",
+      "startMs": 19284.0,
+      "endMs": 21048.0,
+      "charStart": 344,
+      "charEnd": 378
+    },
+    {
+      "id": "s0008",
+      "text": "She wanted, if she was honest, to walk into her own house and still be wanted.",
+      "startMs": 21559.0,
+      "endMs": 26191.0,
+      "charStart": 379,
+      "charEnd": 457
+    },
+    {
+      "id": "s0009",
+      "text": "Her partner looked up from the stove.",
+      "startMs": 26888.0,
+      "endMs": 28664.0,
+      "charStart": 459,
+      "charEnd": 496
+    },
+    {
+      "id": "s0010",
+      "text": "\"Rough day?\" he said.",
+      "startMs": 29048.0,
+      "endMs": 30835.0,
+      "charStart": 498,
+      "charEnd": 519
+    },
+    {
+      "id": "s0011",
+      "text": "She told the truth—not the polished version, the actual one.",
+      "startMs": 31439.0,
+      "endMs": 35387.0,
+      "charStart": 521,
+      "charEnd": 581
+    },
+    {
+      "id": "s0012",
+      "text": "He listened.",
+      "startMs": 36083.0,
+      "endMs": 36873.0,
+      "charStart": 582,
+      "charEnd": 594
+    },
+    {
+      "id": "s0013",
+      "text": "He did not fix it.",
+      "startMs": 37384.0,
+      "endMs": 38614.0,
+      "charStart": 595,
+      "charEnd": 613
+    },
+    {
+      "id": "s0014",
+      "text": "He did not make it a lesson.",
+      "startMs": 39055.0,
+      "endMs": 40483.0,
+      "charStart": 614,
+      "charEnd": 642
+    },
+    {
+      "id": "s0015",
+      "text": "He handed her a glass of water and said, \"I'm glad you're home.\"",
+      "startMs": 41180.0,
+      "endMs": 44942.0,
+      "charStart": 643,
+      "charEnd": 707
+    },
+    {
+      "id": "s0016",
+      "text": "Something in her shoulders dropped.",
+      "startMs": 45638.0,
+      "endMs": 47484.0,
+      "charStart": 709,
+      "charEnd": 744
+    },
+    {
+      "id": "s0017",
+      "text": "That was belonging, or something close enough that most of us recognize it when it appears: not the feeling that you have earned your place, but the quieter assurance that there is still a place for you here.",
+      "startMs": 47659.0,
+      "endMs": 58699.0,
+      "charStart": 746,
+      "charEnd": 954
+    },
+    {
+      "id": "s0018",
+      "text": "What belonging asks",
+      "startMs": 59512.0,
+      "endMs": 60789.0,
+      "charStart": 956,
+      "charEnd": 975
+    },
+    {
+      "id": "s0019",
+      "text": "Integration showed us how two lives can begin to share weight—how another person's flourishing enters your choices while you remain yourself.",
+      "startMs": 60871.0,
+      "endMs": 69822.0,
+      "charStart": 977,
+      "charEnd": 1118
+    },
+    {
+      "id": "s0020",
+      "text": "Belonging asks a different question: not Can our lives change shape together? but If you really knew me—the tired version, the failed version, the version I am ashamed to bring through the door—would I still have a place with you?",
+      "startMs": 70426.0,
+      "endMs": 86459.0,
+      "charStart": 1119,
+      "charEnd": 1349
+    },
+    {
+      "id": "s0021",
+      "text": "That is the fear underneath belonging—not whether you are useful, not whether you are impressive, but whether you are still wanted when the performance stops.",
+      "startMs": 87272.0,
+      "endMs": 96316.0,
+      "charStart": 1351,
+      "charEnd": 1509
+    },
+    {
+      "id": "s0022",
+      "text": "There is a difference between being loved for what you do and being wanted for who you are when the doing falters.",
+      "startMs": 96920.0,
+      "endMs": 103457.0,
+      "charStart": 1511,
+      "charEnd": 1625
+    },
+    {
+      "id": "s0023",
+      "text": "Between a house that applauds achievement and a house that still feels like home after a terrible day.",
+      "startMs": 104269.0,
+      "endMs": 110469.0,
+      "charStart": 1626,
+      "charEnd": 1728
+    },
+    {
+      "id": "s0024",
+      "text": "Between a relationship that says I love you when you are easy to love and one that says, quietly, There is still a place for you here.",
+      "startMs": 110712.0,
+      "endMs": 118572.0,
+      "charStart": 1729,
+      "charEnd": 1863
+    },
+    {
+      "id": "s0025",
+      "text": "The movements can look identical from the outside.",
+      "startMs": 118897.0,
+      "endMs": 121568.0,
+      "charStart": 1865,
+      "charEnd": 1915
+    },
+    {
+      "id": "s0026",
+      "text": "The casserole, the waiting room, the toast on the table—the same chair, the same gesture.",
+      "startMs": 121684.0,
+      "endMs": 127547.0,
+      "charStart": 1916,
+      "charEnd": 2005
+    },
+    {
+      "id": "s0027",
+      "text": "But belonging is not the same as approval.",
+      "startMs": 127872.0,
+      "endMs": 130809.0,
+      "charStart": 2007,
+      "charEnd": 2049
+    },
+    {
+      "id": "s0028",
+      "text": "Approval says: You did well.",
+      "startMs": 131134.0,
+      "endMs": 133549.0,
+      "charStart": 2050,
+      "charEnd": 2078
+    },
+    {
+      "id": "s0029",
+      "text": "Belonging says: You are still here.",
+      "startMs": 133874.0,
+      "endMs": 136498.0,
+      "charStart": 2079,
+      "charEnd": 2114
+    },
+    {
+      "id": "s0030",
+      "text": "Coming home",
+      "startMs": 136823.0,
+      "endMs": 137705.0,
+      "charStart": 2116,
+      "charEnd": 2127
+    },
+    {
+      "id": "s0031",
+      "text": "Belonging is not becoming.",
+      "startMs": 138088.0,
+      "endMs": 140097.0,
+      "charStart": 2129,
+      "charEnd": 2155
+    },
+    {
+      "id": "s0032",
+      "text": "It is coming home.",
+      "startMs": 140422.0,
+      "endMs": 141758.0,
+      "charStart": 2157,
+      "charEnd": 2175
+    },
+    {
+      "id": "s0033",
+      "text": "A child fails a class and dreads the drive home—not because the parents are cruel, but because failure has taught them that love sometimes arrives with conditions attached.",
+      "startMs": 142570.0,
+      "endMs": 152741.0,
+      "charStart": 2177,
+      "charEnd": 2349
+    },
+    {
+      "id": "s0034",
+      "text": "Then they walk through the door and the first thing they hear is not a lecture.",
+      "startMs": 153251.0,
+      "endMs": 157954.0,
+      "charStart": 2350,
+      "charEnd": 2429
+    },
+    {
+      "id": "s0035",
+      "text": "It is Come here.",
+      "startMs": 158337.0,
+      "endMs": 160125.0,
+      "charStart": 2430,
+      "charEnd": 2446
+    },
+    {
+      "id": "s0036",
+      "text": "It is food on the table.",
+      "startMs": 160450.0,
+      "endMs": 161878.0,
+      "charStart": 2447,
+      "charEnd": 2471
+    },
+    {
+      "id": "s0037",
+      "text": "It is the ordinary relief of a place that has not been revoked.",
+      "startMs": 162261.0,
+      "endMs": 165895.0,
+      "charStart": 2472,
+      "charEnd": 2535
+    },
+    {
+      "id": "s0038",
+      "text": "A person returns to a family gathering after an embarrassing mistake—the wrong words at the wrong time, the story everyone will remember longer than they will.",
+      "startMs": 166499.0,
+      "endMs": 175903.0,
+      "charStart": 2537,
+      "charEnd": 2696
+    },
+    {
+      "id": "s0039",
+      "text": "They brace for the subtle exile: the shorter conversation, the look that says We are still polite, but you have moved one ring outward.",
+      "startMs": 176228.0,
+      "endMs": 185620.0,
+      "charStart": 2697,
+      "charEnd": 2832
+    },
+    {
+      "id": "s0040",
+      "text": "Then an aunt catches their eye across the room and makes space on the couch without making a speech about it.",
+      "startMs": 186061.0,
+      "endMs": 191565.0,
+      "charStart": 2833,
+      "charEnd": 2942
+    },
+    {
+      "id": "s0041",
+      "text": "Nothing is named.",
+      "startMs": 191809.0,
+      "endMs": 192830.0,
+      "charStart": 2943,
+      "charEnd": 2960
+    },
+    {
+      "id": "s0042",
+      "text": "The place is simply still there.",
+      "startMs": 193039.0,
+      "endMs": 194908.0,
+      "charStart": 2961,
+      "charEnd": 2993
+    },
+    {
+      "id": "s0043",
+      "text": "A friendship that has survived since high school can absorb months of drift—not because nothing changed, but because twenty years of return have taught both people that silence is not always exile.",
+      "startMs": 195419.0,
+      "endMs": 207726.0,
+      "charStart": 2995,
+      "charEnd": 3192
+    },
+    {
+      "id": "s0044",
+      "text": "A friend finally shows up at the door with nothing to offer but awkwardness.",
+      "startMs": 208329.0,
+      "endMs": 212625.0,
+      "charStart": 3193,
+      "charEnd": 3269
+    },
+    {
+      "id": "s0045",
+      "text": "The friend opens it as if no time had been required to earn re-entry.",
+      "startMs": 213066.0,
+      "endMs": 217315.0,
+      "charStart": 3270,
+      "charEnd": 3339
+    },
+    {
+      "id": "s0046",
+      "text": "Get in here, they say.",
+      "startMs": 217919.0,
+      "endMs": 219568.0,
+      "charStart": 3340,
+      "charEnd": 3362
+    },
+    {
+      "id": "s0047",
+      "text": "I was starting to wonder where you went.",
+      "startMs": 219951.0,
+      "endMs": 221821.0,
+      "charStart": 3363,
+      "charEnd": 3403
+    },
+    {
+      "id": "s0048",
+      "text": "In each case, something more than kindness is happening.",
+      "startMs": 222424.0,
+      "endMs": 225710.0,
+      "charStart": 3405,
+      "charEnd": 3461
+    },
+    {
+      "id": "s0049",
+      "text": "Kindness can be offered to strangers.",
+      "startMs": 225954.0,
+      "endMs": 228102.0,
+      "charStart": 3463,
+      "charEnd": 3500
+    },
+    {
+      "id": "s0050",
+      "text": "Belonging is what happens when a particular person discovers that their place in a particular bond has survived the version of themselves they were afraid to bring.",
+      "startMs": 228427.0,
+      "endMs": 237158.0,
+      "charStart": 3502,
+      "charEnd": 3666
+    },
+    {
+      "id": "s0051",
+      "text": "The fear of being fully known",
+      "startMs": 238110.0,
+      "endMs": 239828.0,
+      "charStart": 3668,
+      "charEnd": 3697
+    },
+    {
+      "id": "s0052",
+      "text": "Some of the loneliest people are not unloved.",
+      "startMs": 241128.0,
+      "endMs": 243961.0,
+      "charStart": 3699,
+      "charEnd": 3744
+    },
+    {
+      "id": "s0053",
+      "text": "They are loved conditionally without knowing it—or loved generously in public and evaluated privately.",
+      "startMs": 244240.0,
+      "endMs": 250579.0,
+      "charStart": 3746,
+      "charEnd": 3848
+    },
+    {
+      "id": "s0054",
+      "text": "They have learned to offer the edited self because the unedited self once cost them something.",
+      "startMs": 251182.0,
+      "endMs": 256709.0,
+      "charStart": 3849,
+      "charEnd": 3943
+    },
+    {
+      "id": "s0055",
+      "text": "They are competent, helpful, admired.",
+      "startMs": 256953.0,
+      "endMs": 259286.0,
+      "charStart": 3944,
+      "charEnd": 3981
+    },
+    {
+      "id": "s0056",
+      "text": "They are also tired of wondering whether anyone would still want them if the competence slipped.",
+      "startMs": 259530.0,
+      "endMs": 264523.0,
+      "charStart": 3982,
+      "charEnd": 4078
+    },
+    {
+      "id": "s0057",
+      "text": "That loneliness has a specific shape.",
+      "startMs": 265033.0,
+      "endMs": 267367.0,
+      "charStart": 4080,
+      "charEnd": 4117
+    },
+    {
+      "id": "s0058",
+      "text": "It is not the loneliness of being alone.",
+      "startMs": 267692.0,
+      "endMs": 269758.0,
+      "charStart": 4119,
+      "charEnd": 4159
+    },
+    {
+      "id": "s0059",
+      "text": "It is the loneliness of being received only in part.",
+      "startMs": 269932.0,
+      "endMs": 273160.0,
+      "charStart": 4161,
+      "charEnd": 4213
+    },
+    {
+      "id": "s0060",
+      "text": "Some people have felt it—the sense that you are welcome when you are strong, entertaining, useful, or undemanding, and less welcome when you are messy, needy, wrong, or simply more than the room has patience for.",
+      "startMs": 273369.0,
+      "endMs": 285838.0,
+      "charStart": 4215,
+      "charEnd": 4427
+    },
+    {
+      "id": "s0061",
+      "text": "Some people learn to arrive already managed, already smaller, already translated into a version easier to keep.",
+      "startMs": 286280.0,
+      "endMs": 293083.0,
+      "charStart": 4429,
+      "charEnd": 4540
+    },
+    {
+      "id": "s0062",
+      "text": "Belonging protects against that particular harm.",
+      "startMs": 293594.0,
+      "endMs": 296322.0,
+      "charStart": 4542,
+      "charEnd": 4590
+    },
+    {
+      "id": "s0063",
+      "text": "Not by pretending people never disappoint one another.",
+      "startMs": 296647.0,
+      "endMs": 299411.0,
+      "charStart": 4592,
+      "charEnd": 4646
+    },
+    {
+      "id": "s0064",
+      "text": "Not by removing every consequence.",
+      "startMs": 299852.0,
+      "endMs": 302070.0,
+      "charStart": 4648,
+      "charEnd": 4682
+    },
+    {
+      "id": "s0065",
+      "text": "By insisting, in the texture of a relationship, that a person's place is not only a reward for their best day.",
+      "startMs": 302244.0,
+      "endMs": 309430.0,
+      "charStart": 4684,
+      "charEnd": 4794
+    },
+    {
+      "id": "s0066",
+      "text": "Stay.",
+      "startMs": 309941.0,
+      "endMs": 310719.0,
+      "charStart": 4796,
+      "charEnd": 4801
+    },
+    {
+      "id": "s0067",
+      "text": "Not stay because you have performed well enough.",
+      "startMs": 311160.0,
+      "endMs": 313819.0,
+      "charStart": 4803,
+      "charEnd": 4851
+    },
+    {
+      "id": "s0068",
+      "text": "Stay because this is your place.",
+      "startMs": 314144.0,
+      "endMs": 316303.0,
+      "charStart": 4853,
+      "charEnd": 4885
+    },
+    {
+      "id": "s0069",
+      "text": "When belonging is missing",
+      "startMs": 316745.0,
+      "endMs": 318532.0,
+      "charStart": 4887,
+      "charEnd": 4912
+    },
+    {
+      "id": "s0070",
+      "text": "Some of the saddest rooms are not loveless.",
+      "startMs": 319043.0,
+      "endMs": 322038.0,
+      "charStart": 4914,
+      "charEnd": 4957
+    },
+    {
+      "id": "s0071",
+      "text": "They are conditional.",
+      "startMs": 322154.0,
+      "endMs": 323350.0,
+      "charStart": 4958,
+      "charEnd": 4979
+    },
+    {
+      "id": "s0072",
+      "text": "A child who learns that affection follows achievement.",
+      "startMs": 323594.0,
+      "endMs": 326845.0,
+      "charStart": 4981,
+      "charEnd": 5035
+    },
+    {
+      "id": "s0073",
+      "text": "A partner who is cherished when attractive, agreeable, or successful and quietly corrected when they are not.",
+      "startMs": 327054.0,
+      "endMs": 334194.0,
+      "charStart": 5037,
+      "charEnd": 5146
+    },
+    {
+      "id": "s0074",
+      "text": "A friend who is included when they are fun and forgotten when they are struggling.",
+      "startMs": 334368.0,
+      "endMs": 338699.0,
+      "charStart": 5148,
+      "charEnd": 5230
+    },
+    {
+      "id": "s0075",
+      "text": "A parent who is honored for sacrifice and not seen for need.",
+      "startMs": 339302.0,
+      "endMs": 343772.0,
+      "charStart": 5232,
+      "charEnd": 5292
+    },
+    {
+      "id": "s0076",
+      "text": "In each case, something real may still be present—history, loyalty, attachment, duty.",
+      "startMs": 344283.0,
+      "endMs": 351574.0,
+      "charStart": 5294,
+      "charEnd": 5379
+    },
+    {
+      "id": "s0077",
+      "text": "But the bond begins to teach a lesson love should not have to teach: Your place here is something you must keep earning.",
+      "startMs": 352085.0,
+      "endMs": 359294.0,
+      "charStart": 5380,
+      "charEnd": 5500
+    },
+    {
+      "id": "s0078",
+      "text": "That is not belonging.",
+      "startMs": 359573.0,
+      "endMs": 361036.0,
+      "charStart": 5502,
+      "charEnd": 5524
+    },
+    {
+      "id": "s0079",
+      "text": "That is probation.",
+      "startMs": 361245.0,
+      "endMs": 362475.0,
+      "charStart": 5526,
+      "charEnd": 5544
+    },
+    {
+      "id": "s0080",
+      "text": "Belonging does not mean there are no standards, no repair, no truth-telling, no hard conversations.",
+      "startMs": 362719.0,
+      "endMs": 369198.0,
+      "charStart": 5546,
+      "charEnd": 5645
+    },
+    {
+      "id": "s0081",
+      "text": "It does not mean every behavior is welcomed without consequence.",
+      "startMs": 369523.0,
+      "endMs": 373145.0,
+      "charStart": 5646,
+      "charEnd": 5710
+    },
+    {
+      "id": "s0082",
+      "text": "It means the person is not treated as replaceable the moment they become difficult to love.",
+      "startMs": 373528.0,
+      "endMs": 378706.0,
+      "charStart": 5711,
+      "charEnd": 5802
+    },
+    {
+      "id": "s0083",
+      "text": "You can belong somewhere and still need to grow.",
+      "startMs": 379147.0,
+      "endMs": 381934.0,
+      "charStart": 5804,
+      "charEnd": 5852
+    },
+    {
+      "id": "s0084",
+      "text": "You can belong somewhere and still do harm.",
+      "startMs": 382259.0,
+      "endMs": 384918.0,
+      "charStart": 5854,
+      "charEnd": 5897
+    },
+    {
+      "id": "s0085",
+      "text": "You can belong somewhere and still leave, if the room has become unsafe.",
+      "startMs": 385162.0,
+      "endMs": 389481.0,
+      "charStart": 5899,
+      "charEnd": 5971
+    },
+    {
+      "id": "s0086",
+      "text": "Belonging is not a trap dressed as acceptance.",
+      "startMs": 389991.0,
+      "endMs": 393266.0,
+      "charStart": 5973,
+      "charEnd": 6019
+    },
+    {
+      "id": "s0087",
+      "text": "It is the assurance that love is not only a performance review.",
+      "startMs": 393591.0,
+      "endMs": 397387.0,
+      "charStart": 6021,
+      "charEnd": 6084
+    },
+    {
+      "id": "s0088",
+      "text": "Not the opposite of freedom",
+      "startMs": 397712.0,
+      "endMs": 399303.0,
+      "charStart": 6086,
+      "charEnd": 6113
+    },
+    {
+      "id": "s0089",
+      "text": "Belonging and freedom are easy to confuse because both can sound like permission.",
+      "startMs": 399999.0,
+      "endMs": 405258.0,
+      "charStart": 6115,
+      "charEnd": 6196
+    },
+    {
+      "id": "s0090",
+      "text": "But they answer different fears.",
+      "startMs": 405467.0,
+      "endMs": 407464.0,
+      "charStart": 6198,
+      "charEnd": 6230
+    },
+    {
+      "id": "s0091",
+      "text": "Belonging protects against abandonment.",
+      "startMs": 407789.0,
+      "endMs": 410726.0,
+      "charStart": 6232,
+      "charEnd": 6271
+    },
+    {
+      "id": "s0092",
+      "text": "Freedom protects against possession.",
+      "startMs": 410970.0,
+      "endMs": 413675.0,
+      "charStart": 6273,
+      "charEnd": 6309
+    },
+    {
+      "id": "s0093",
+      "text": "One says: You still have a place.",
+      "startMs": 414059.0,
+      "endMs": 416543.0,
+      "charStart": 6311,
+      "charEnd": 6344
+    },
+    {
+      "id": "s0094",
+      "text": "The other says: You still have a self.",
+      "startMs": 416868.0,
+      "endMs": 419446.0,
+      "charStart": 6346,
+      "charEnd": 6384
+    },
+    {
+      "id": "s0095",
+      "text": "One answers the person who is afraid of being cast out if they are fully known.",
+      "startMs": 419771.0,
+      "endMs": 424647.0,
+      "charStart": 6386,
+      "charEnd": 6465
+    },
+    {
+      "id": "s0096",
+      "text": "The other answers the person who is afraid of disappearing inside someone else's needs.",
+      "startMs": 424972.0,
+      "endMs": 430986.0,
+      "charStart": 6467,
+      "charEnd": 6554
+    },
+    {
+      "id": "s0097",
+      "text": "We need both.",
+      "startMs": 431369.0,
+      "endMs": 432496.0,
+      "charStart": 6556,
+      "charEnd": 6569
+    },
+    {
+      "id": "s0098",
+      "text": "Integration can make two lives share weight so beautifully that a person begins to wonder whether they are allowed to remain themselves inside the sharing.",
+      "startMs": 432879.0,
+      "endMs": 442190.0,
+      "charStart": 6571,
+      "charEnd": 6726
+    },
+    {
+      "id": "s0099",
+      "text": "Belonging answers first, I think—not by solving every question about growth, but by naming the fear underneath so many disguised performances of competence: If you knew me, would I still be wanted?",
+      "startMs": 443003.0,
+      "endMs": 456958.0,
+      "charStart": 6727,
+      "charEnd": 6924
+    },
+    {
+      "id": "s0100",
+      "text": "Yes.",
+      "startMs": 457562.0,
+      "endMs": 458165.0,
+      "charStart": 6926,
+      "charEnd": 6930
+    },
+    {
+      "id": "s0101",
+      "text": "Still here.",
+      "startMs": 458374.0,
+      "endMs": 459222.0,
+      "charStart": 6932,
+      "charEnd": 6943
+    },
+    {
+      "id": "s0102",
+      "text": "Still a place at the table when the day has gone badly and you have nothing impressive to offer.",
+      "startMs": 459547.0,
+      "endMs": 464679.0,
+      "charStart": 6945,
+      "charEnd": 7041
+    }
+  ]
+}

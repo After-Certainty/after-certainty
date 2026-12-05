@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "front-matter-introduction",
   "sourcePath": "front-matter/introduction.md",
-  "sourceHash": "sha256:1a02db4a1f335ef7e6ec651c7c5b811040afeb26d1f33ffe4f3434651b163a89",
-  "spokenTextHash": "sha256:b165abeb4856b8044d111a8405328d6c3b16136a98770819e87af38d5c033616",
-  "generationHash": "sha256:bdb26018fbcf469a672eeffe494efb70e1045ee63a2eea0fc9b9ea4d0e8cac3c",
+  "sourceHash": "sha256:9f84f6690f5c363cf63caf41f67d52c0718a0750dbd710ed96dec343e84e7641",
+  "spokenTextHash": "sha256:933d7f849f33c6d07755b0247ca494cf07289d4cef6454046a1474f2b3fa6a19",
+  "generationHash": "sha256:c29940bc746e50f0d88a444e4b52d1e3458d52b838e5a1a7ec51955c3eff4316",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 2618,
+  "spokenCharacters": 3045,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 654.5,
+    "amount": 761.25,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 654.5,
+    "amount": 761.25,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/front-matter-introduction.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/front-matter-introduction.mp3",
-  "audioSha256": "sha256:808d24bff85cc26290e1a33bb3fb2a3d3957517cde4423b39d9354b7aa17e532",
-  "generatedAt": "2026-09-05T15:10:19Z"
+  "audioSha256": "sha256:9a6bab77b48a2ba0a1fc87049b47edb237300360cb0984d6ae5d47ddc35ece0c",
+  "generatedAt": "2026-12-05T14:43:32Z"
 }

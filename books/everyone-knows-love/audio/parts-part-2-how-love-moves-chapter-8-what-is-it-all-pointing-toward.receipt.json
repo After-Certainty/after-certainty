@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-8-what-is-it-all-pointing-toward",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-2-how-love-moves-chapter-8-what-is-it-all-pointing-toward",
+  "sourcePath": "parts/part-2-how-love-moves/chapter-8-what-is-it-all-pointing-toward.md",
+  "sourceHash": "sha256:3ed08ae6a17c960c3dce6d4d9e03d3a4f9f6cc1535c8c9e4c4e8e6af51bf79f0",
+  "spokenTextHash": "sha256:80c11a9132cda13e56d51e4bb9185cb7221c8bae3767f912d8646947e4674b3c",
+  "generationHash": "sha256:86fc01f6f0d60f19420ec67fea1e8e57c7b63cd7be32e79dd0e4bd447a1e4a7b",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 3308,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 827.0,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 827.0,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-8-what-is-it-all-pointing-toward.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-8-what-is-it-all-pointing-toward.mp3",
+  "audioSha256": "sha256:369df55ef72a9188bb37f873639cacb0ca024b67267d5aaa546f95cd989fa68b",
+  "generatedAt": "2026-12-05T14:41:38Z"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-18-friendship",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-4-love-in-human-life-chapter-18-friendship",
+  "sourcePath": "parts/part-4-love-in-human-life/chapter-18-friendship.md",
+  "sourceHash": "sha256:5f6b4b8b1aa7ecdef4d491adab6782544e3101e842ed0603e12916673876b964",
+  "spokenTextHash": "sha256:1c9c01f15c979e7bfa532d694ac0c540809739b523d1aecb22a8af96be1c3470",
+  "generationHash": "sha256:97acd65ab0286477f8cba86422c63412f97618951ef227ff978e09d141fd51bc",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 4532,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1133.0,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1133.0,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-18-friendship.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-18-friendship.mp3",
+  "audioSha256": "sha256:c3a36e715f39c66374997206b442c1556eabc973c812ae00913646a044e3f37d",
+  "generatedAt": "2026-12-05T14:42:50Z"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-5-the-mystery-remains-chapter-20-humanitys-long-conversation-about-love",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-5-the-mystery-remains-chapter-20-humanitys-long-conversation-about-love",
+  "sourcePath": "parts/part-5-the-mystery-remains/chapter-20-humanitys-long-conversation-about-love.md",
+  "sourceHash": "sha256:8f2d8f7959f27cdcdcfa2b512f8818755cb26260f2a7829f59611cb5b479b5cd",
+  "spokenTextHash": "sha256:e61836993db2aec27b1fad764fb8efa8b542de5ebef2d22b3191eb7f106fa77b",
+  "generationHash": "sha256:592d344c6ace7a22e6f76e4fa1befa28d85d40b2f15d2f331a9c68804fbbe623",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 6044,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1511.0,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1511.0,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-5-the-mystery-remains-chapter-20-humanitys-long-conversation-about-love.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-5-the-mystery-remains-chapter-20-humanitys-long-conversation-about-love.mp3",
+  "audioSha256": "sha256:4ee56ae1f4dc5cc091428978215707ea274d80658257a5e72d6351d281d2421f",
+  "generatedAt": "2026-12-05T14:43:07Z"
+}

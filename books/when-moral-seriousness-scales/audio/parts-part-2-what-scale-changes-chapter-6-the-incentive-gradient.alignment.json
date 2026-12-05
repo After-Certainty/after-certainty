@@ -1,544 +1,936 @@
 {
   "schemaVersion": 1,
   "unitId": "chapter-when-moral-seriousness-scales-parts-part-2-what-scale-changes-chapter-6-the-incentive-gradient",
-  "generationHash": "sha256:5bdb3cbbeec937fb0ec7dfa3c1db9640a1caaa184ac7956b85a55a8a59162930",
+  "generationHash": "sha256:598eca8e9e70deaff3677c4e46e574a7c3af9e4200004923dbce7645dee05878",
   "granularity": "segment-only",
   "segments": [
     {
       "id": "s0001",
       "text": "Chapter 6: The Incentive Gradient",
       "startMs": 0.0,
-      "endMs": 3228.0,
+      "endMs": 2635.0,
       "charStart": 0,
       "charEnd": 33
     },
     {
       "id": "s0002",
-      "text": "The Incentive Gradient",
-      "startMs": 4342.0,
-      "endMs": 5747.0,
-      "charStart": 34,
-      "charEnd": 56
+      "text": "The Route That Could Be Approved Today",
+      "startMs": 3018.0,
+      "endMs": 4899.0,
+      "charStart": 35,
+      "charEnd": 73
     },
     {
       "id": "s0003",
-      "text": "Distance stretches consequence.",
-      "startMs": 5817.0,
-      "endMs": 8220.0,
-      "charStart": 58,
-      "charEnd": 89
+      "text": "The regional meal network had a problem worth solving.",
+      "startMs": 6199.0,
+      "endMs": 8986.0,
+      "charStart": 75,
+      "charEnd": 129
     },
     {
       "id": "s0004",
-      "text": "Asymmetry distributes it unevenly.",
-      "startMs": 8429.0,
-      "endMs": 11285.0,
-      "charStart": 90,
-      "charEnd": 124
+      "text": "Deliveries reached some neighborhood programs late, while other vans returned with unused capacity.",
+      "startMs": 9264.0,
+      "endMs": 14582.0,
+      "charStart": 130,
+      "charEnd": 229
     },
     {
       "id": "s0005",
-      "text": "Over time, these shifts begin to alter incentives.",
-      "startMs": 11285.0,
-      "endMs": 15534.0,
-      "charStart": 124,
-      "charEnd": 174
+      "text": "Coordinators spent mornings on the phone rearranging stops.",
+      "startMs": 14756.0,
+      "endMs": 17960.0,
+      "charStart": 230,
+      "charEnd": 289
     },
     {
       "id": "s0006",
-      "text": "Under thinned reciprocity, actions that tolerate displacement move faster.",
-      "startMs": 16254.0,
-      "endMs": 21455.0,
-      "charStart": 177,
-      "charEnd": 251
+      "text": "Families arrived for pickups that had been postponed.",
+      "startMs": 18134.0,
+      "endMs": 20654.0,
+      "charStart": 290,
+      "charEnd": 343
     },
     {
       "id": "s0007",
-      "text": "An incentive gradient emerges: speed accumulates advantage over deliberation.",
-      "startMs": 21455.0,
-      "endMs": 28073.0,
-      "charStart": 251,
-      "charEnd": 328
+      "text": "Volunteers stayed after their shifts because food that was meant to be distributed at 4:00 PM did not arrive until 5:30 PM.",
+      "startMs": 20805.0,
+      "endMs": 28560.0,
+      "charStart": 344,
+      "charEnd": 467
     },
     {
       "id": "s0008",
-      "text": "Moral seriousness does not become irrational.",
-      "startMs": 28920.0,
-      "endMs": 31718.0,
-      "charStart": 330,
-      "charEnd": 375
+      "text": "The operations team had built a new routing schedule.",
+      "startMs": 29257.0,
+      "endMs": 32124.0,
+      "charStart": 469,
+      "charEnd": 522
     },
     {
       "id": "s0009",
-      "text": "It becomes slower.",
-      "startMs": 31718.0,
-      "endMs": 33053.0,
-      "charStart": 375,
-      "charEnd": 393
+      "text": "It reduced the number of daily decisions each site had to make.",
+      "startMs": 32368.0,
+      "endMs": 35770.0,
+      "charStart": 523,
+      "charEnd": 586
     },
     {
       "id": "s0010",
-      "text": "The gradient is not ideological.",
-      "startMs": 33344.0,
-      "endMs": 35735.0,
-      "charStart": 396,
-      "charEnd": 428
-    },
-    {
-      "id": "s0011",
-      "text": "It is structural.",
-      "startMs": 35805.0,
-      "endMs": 36943.0,
-      "charStart": 429,
-      "charEnd": 446
-    },
-    {
-      "id": "s0012",
-      "text": "Speed Under Low Constraint",
-      "startMs": 37326.0,
-      "endMs": 39102.0,
-      "charStart": 448,
-      "charEnd": 474
-    },
-    {
-      "id": "s0013",
-      "text": "When exposure to consequence is uneven, some actors experience less friction.",
-      "startMs": 39706.0,
-      "endMs": 44779.0,
-      "charStart": 476,
-      "charEnd": 553
-    },
-    {
-      "id": "s0014",
-      "text": "Decisions can be made with reduced relational cost.",
-      "startMs": 45058.0,
-      "endMs": 48065.0,
-      "charStart": 554,
-      "charEnd": 605
-    },
-    {
-      "id": "s0015",
-      "text": "Feedback arrives later.",
-      "startMs": 48065.0,
-      "endMs": 49563.0,
-      "charStart": 605,
+      "text": "Drivers would receive stable assignments.",
+      "startMs": 36095.0,
+      "endMs": 38452.0,
+      "charStart": 587,
       "charEnd": 628
     },
     {
+      "id": "s0011",
+      "text": "Kitchens could prepare for predictable arrival times.",
+      "startMs": 38626.0,
+      "endMs": 41424.0,
+      "charStart": 629,
+      "charEnd": 682
+    },
+    {
+      "id": "s0012",
+      "text": "The regional director, Amir, had waited months for a plan that could be explained to funders and used across the network.",
+      "startMs": 41935.0,
+      "endMs": 48727.0,
+      "charStart": 683,
+      "charEnd": 804
+    },
+    {
+      "id": "s0013",
+      "text": "On Wednesday afternoon, the proposal was ready for approval.",
+      "startMs": 49238.0,
+      "endMs": 52663.0,
+      "charStart": 806,
+      "charEnd": 866
+    },
+    {
+      "id": "s0014",
+      "text": "If Amir signed it before the end of the week, dispatch could begin training drivers on Monday.",
+      "startMs": 53046.0,
+      "endMs": 57876.0,
+      "charStart": 867,
+      "charEnd": 961
+    },
+    {
+      "id": "s0015",
+      "text": "Nina, who managed one of the neighborhood sites, asked for a delay.",
+      "startMs": 58259.0,
+      "endMs": 61916.0,
+      "charStart": 963,
+      "charEnd": 1030
+    },
+    {
       "id": "s0016",
-      "text": "Correction requires more coordination.",
-      "startMs": 49946.0,
-      "endMs": 52326.0,
-      "charStart": 630,
-      "charEnd": 668
+      "text": "Her site served people who worked irregular shifts and used a limited bus route.",
+      "startMs": 62125.0,
+      "endMs": 66595.0,
+      "charStart": 1032,
+      "charEnd": 1112
     },
     {
       "id": "s0017",
-      "text": "Low constraint permits speed.",
-      "startMs": 52570.0,
-      "endMs": 54508.0,
-      "charStart": 670,
-      "charEnd": 699
+      "text": "The proposal paired deliveries with fixed staffing and pickup windows.",
+      "startMs": 66920.0,
+      "endMs": 70914.0,
+      "charStart": 1113,
+      "charEnd": 1183
     },
     {
       "id": "s0018",
-      "text": "Speed compounds.",
-      "startMs": 54682.0,
-      "endMs": 56041.0,
-      "charStart": 701,
-      "charEnd": 717
+      "text": "It would bring the site's final delivery earlier, which suited drivers and volunteers, but it would also move the last public pickup to an earlier hour.",
+      "startMs": 71193.0,
+      "endMs": 79517.0,
+      "charStart": 1184,
+      "charEnd": 1336
     },
     {
       "id": "s0019",
-      "text": "Early action shapes context.",
-      "startMs": 56250.0,
-      "endMs": 58328.0,
-      "charStart": 718,
-      "charEnd": 746
+      "text": "Nina had already heard from several households that would struggle to arrive before then.",
+      "startMs": 80121.0,
+      "endMs": 84567.0,
+      "charStart": 1337,
+      "charEnd": 1426
     },
     {
       "id": "s0020",
-      "text": "Context shapes options.",
-      "startMs": 58653.0,
-      "endMs": 60638.0,
-      "charStart": 747,
-      "charEnd": 770
+      "text": "She did not know how many families would be affected.",
+      "startMs": 84892.0,
+      "endMs": 87575.0,
+      "charStart": 1428,
+      "charEnd": 1481
     },
     {
       "id": "s0021",
-      "text": "Options narrow for those who respond more slowly.",
-      "startMs": 61021.0,
-      "endMs": 64098.0,
-      "charStart": 771,
-      "charEnd": 820
+      "text": "The records showed completed pickups, not people who arrived after closing or stopped coming because the hours did not fit.",
+      "startMs": 87900.0,
+      "endMs": 94564.0,
+      "charStart": 1482,
+      "charEnd": 1605
     },
     {
       "id": "s0022",
-      "text": "Acceleration does not require aggression.",
-      "startMs": 64307.0,
-      "endMs": 66722.0,
-      "charStart": 822,
-      "charEnd": 863
+      "text": "The network had no field for that absence.",
+      "startMs": 94889.0,
+      "endMs": 97350.0,
+      "charStart": 1606,
+      "charEnd": 1648
     },
     {
       "id": "s0023",
-      "text": "It requires insulation.",
-      "startMs": 66931.0,
-      "endMs": 68661.0,
-      "charStart": 864,
-      "charEnd": 887
+      "text": "Amir did not dismiss her concern.",
+      "startMs": 97954.0,
+      "endMs": 99939.0,
+      "charStart": 1650,
+      "charEnd": 1683
     },
     {
       "id": "s0024",
-      "text": "In systems where some actors can move without immediate correction,",
-      "startMs": 68939.0,
-      "endMs": 72399.0,
-      "charStart": 889,
-      "charEnd": 956
+      "text": "He asked whether she had an alternative schedule that would keep the vans within their permitted hours and preserve the earlier deliveries at other sites.",
+      "startMs": 100322.0,
+      "endMs": 107845.0,
+      "charStart": 1684,
+      "charEnd": 1838
     },
     {
       "id": "s0025",
-      "text": "velocity itself becomes influence.",
-      "startMs": 72573.0,
-      "endMs": 74883.0,
-      "charStart": 957,
-      "charEnd": 991
+      "text": "Not yet, she said.",
+      "startMs": 108287.0,
+      "endMs": 109796.0,
+      "charStart": 1840,
+      "charEnd": 1858
     },
     {
       "id": "s0026",
-      "text": "Deliberation Under High Constraint",
-      "startMs": 75266.0,
-      "endMs": 78029.0,
-      "charStart": 993,
-      "charEnd": 1027
+      "text": "She needed to speak with the people using the service and the volunteers who would have to staff any exception.",
+      "startMs": 110005.0,
+      "endMs": 115345.0,
+      "charStart": 1859,
+      "charEnd": 1970
     },
     {
       "id": "s0027",
-      "text": "Restraint operates differently.",
-      "startMs": 78273.0,
-      "endMs": 80166.0,
-      "charStart": 1029,
-      "charEnd": 1060
+      "text": "The request was reasonable.",
+      "startMs": 115949.0,
+      "endMs": 117307.0,
+      "charStart": 1972,
+      "charEnd": 1999
     },
     {
       "id": "s0028",
-      "text": "It absorbs cost rather than displacing it.",
-      "startMs": 80166.0,
-      "endMs": 83022.0,
-      "charStart": 1060,
-      "charEnd": 1102
+      "text": "So was Amir's reluctance to hold a network-wide improvement while one site gathered information it did not yet have.",
+      "startMs": 117748.0,
+      "endMs": 123983.0,
+      "charStart": 2000,
+      "charEnd": 2116
     },
     {
       "id": "s0029",
-      "text": "It slows decision in order to account for consequence.",
-      "startMs": 83498.0,
-      "endMs": 86377.0,
-      "charStart": 1104,
-      "charEnd": 1158
+      "text": "Other sites were waiting on the new plan; keeping the old one would continue imposing costs that were already known.",
+      "startMs": 124494.0,
+      "endMs": 130751.0,
+      "charStart": 2117,
+      "charEnd": 2233
     },
     {
       "id": "s0030",
-      "text": "It requires consultation, revision, and often self-limitation.",
-      "startMs": 86377.0,
-      "endMs": 90429.0,
-      "charStart": 1158,
-      "charEnd": 1220
-    },
-    {
-      "id": "s0031",
-      "text": "High constraint encourages deliberation.",
-      "startMs": 91114.0,
-      "endMs": 93807.0,
-      "charStart": 1223,
-      "charEnd": 1263
-    },
-    {
-      "id": "s0032",
-      "text": "Deliberation is not weakness.",
-      "startMs": 94190.0,
-      "endMs": 96199.0,
-      "charStart": 1265,
-      "charEnd": 1294
-    },
-    {
-      "id": "s0033",
-      "text": "It is structural attentiveness.",
-      "startMs": 96327.0,
-      "endMs": 98208.0,
-      "charStart": 1295,
-      "charEnd": 1326
-    },
-    {
-      "id": "s0034",
-      "text": "But in environments where speed shapes outcomes, deliberation appears comparatively slow.",
-      "startMs": 98208.0,
-      "endMs": 103850.0,
-      "charStart": 1326,
-      "charEnd": 1415
-    },
-    {
-      "id": "s0035",
-      "text": "When constraint is uneven, deliberation bears more friction than",
-      "startMs": 104419.0,
-      "endMs": 108169.0,
-      "charStart": 1418,
-      "charEnd": 1482
-    },
-    {
-      "id": "s0036",
-      "text": "acceleration.",
-      "startMs": 108215.0,
-      "endMs": 109167.0,
-      "charStart": 1483,
-      "charEnd": 1496
-    },
-    {
-      "id": "s0037",
-      "text": "The asymmetry becomes visible in tempo rather than intent.",
-      "startMs": 109341.0,
-      "endMs": 113672.0,
-      "charStart": 1498,
-      "charEnd": 1556
-    },
-    {
-      "id": "s0038",
-      "text": "Alignment Scales Faster Than Persuasion",
-      "startMs": 114113.0,
-      "endMs": 116981.0,
-      "charStart": 1558,
-      "charEnd": 1597
-    },
-    {
-      "id": "s0039",
-      "text": "In large systems, coordination requires simplification.",
-      "startMs": 117677.0,
-      "endMs": 121799.0,
-      "charStart": 1599,
-      "charEnd": 1654
-    },
-    {
-      "id": "s0040",
-      "text": "Alignment scales more easily than persuasion.",
-      "startMs": 121799.0,
-      "endMs": 124701.0,
-      "charStart": 1654,
-      "charEnd": 1699
-    },
-    {
-      "id": "s0041",
-      "text": "Directives travel faster than dialogue.",
-      "startMs": 125061.0,
-      "endMs": 127452.0,
-      "charStart": 1701,
-      "charEnd": 1740
-    },
-    {
-      "id": "s0042",
-      "text": "Compliance requires less time than consensus.",
-      "startMs": 127626.0,
-      "endMs": 130924.0,
-      "charStart": 1741,
-      "charEnd": 1786
-    },
-    {
-      "id": "s0043",
-      "text": "Persuasion demands encounter.",
-      "startMs": 131075.0,
-      "endMs": 132979.0,
-      "charStart": 1788,
-      "charEnd": 1817
-    },
-    {
-      "id": "s0044",
-      "text": "Alignment demands instruction.",
-      "startMs": 133153.0,
-      "endMs": 135138.0,
-      "charStart": 1818,
-      "charEnd": 1848
-    },
-    {
-      "id": "s0045",
-      "text": "As scale increases, structures favor mechanisms that reduce complexity quickly.",
-      "startMs": 135254.0,
-      "endMs": 140142.0,
-      "charStart": 1850,
-      "charEnd": 1929
-    },
-    {
-      "id": "s0046",
-      "text": "These mechanisms are not inherently coercive.",
-      "startMs": 140293.0,
-      "endMs": 143057.0,
-      "charStart": 1930,
-      "charEnd": 1975
-    },
-    {
-      "id": "s0047",
-      "text": "They are efficient.",
-      "startMs": 143057.0,
-      "endMs": 144241.0,
-      "charStart": 1975,
-      "charEnd": 1994
-    },
-    {
-      "id": "s0048",
-      "text": "But efficiency reshapes incentive.",
-      "startMs": 144682.0,
-      "endMs": 147561.0,
-      "charStart": 1997,
-      "charEnd": 2031
-    },
-    {
-      "id": "s0049",
-      "text": "Actors who rely on alignment can coordinate at speed.",
-      "startMs": 147770.0,
-      "endMs": 150905.0,
-      "charStart": 2033,
-      "charEnd": 2086
-    },
-    {
-      "id": "s0050",
-      "text": "Actors who rely on persuasion must move through conversation, dissent, and correction.",
-      "startMs": 150905.0,
-      "endMs": 156338.0,
-      "charStart": 2086,
-      "charEnd": 2172
-    },
-    {
-      "id": "s0051",
-      "text": "The gradient widens.",
-      "startMs": 156814.0,
-      "endMs": 158393.0,
-      "charStart": 2175,
-      "charEnd": 2195
-    },
-    {
-      "id": "s0052",
-      "text": "Restraint Relative to Acceleration",
-      "startMs": 158835.0,
-      "endMs": 161319.0,
-      "charStart": 2197,
-      "charEnd": 2231
-    },
-    {
-      "id": "s0053",
-      "text": "The incentive gradient does not eliminate moral seriousness.",
-      "startMs": 161760.0,
-      "endMs": 165359.0,
-      "charStart": 2233,
+      "text": "The spreadsheet showed a route that could be approved now.",
+      "startMs": 130995.0,
+      "endMs": 133816.0,
+      "charStart": 2235,
       "charEnd": 2293
     },
     {
+      "id": "s0031",
+      "text": "Nina was asking for time to learn what the spreadsheet could not show.",
+      "startMs": 134141.0,
+      "endMs": 137578.0,
+      "charStart": 2294,
+      "charEnd": 2364
+    },
+    {
+      "id": "s0032",
+      "text": "By Friday, approve the schedule and delay the schedule no longer described equal kinds of work.",
+      "startMs": 137903.0,
+      "endMs": 143244.0,
+      "charStart": 2366,
+      "charEnd": 2461
+    },
+    {
+      "id": "s0033",
+      "text": "Approval required a signature and a training notice.",
+      "startMs": 143627.0,
+      "endMs": 146715.0,
+      "charStart": 2462,
+      "charEnd": 2514
+    },
+    {
+      "id": "s0034",
+      "text": "Delay required Nina to explain whom she needed to consult, Amir to make a case for an altered rollout, dispatch to recalculate routes, and finance to account for the cost of running two processes at once.",
+      "startMs": 147098.0,
+      "endMs": 159880.0,
+      "charStart": 2515,
+      "charEnd": 2719
+    },
+    {
+      "id": "s0035",
+      "text": "Nobody had ordered the organization to ignore local consequence.",
+      "startMs": 160159.0,
+      "endMs": 163921.0,
+      "charStart": 2721,
+      "charEnd": 2785
+    },
+    {
+      "id": "s0036",
+      "text": "The organization had made one kind of action easier to complete than another.",
+      "startMs": 164164.0,
+      "endMs": 168634.0,
+      "charStart": 2786,
+      "charEnd": 2863
+    },
+    {
+      "id": "s0037",
+      "text": "Why Speed Accumulates Advantage",
+      "startMs": 168913.0,
+      "endMs": 171130.0,
+      "charStart": 2865,
+      "charEnd": 2896
+    },
+    {
+      "id": "s0038",
+      "text": "Distance stretches consequence.",
+      "startMs": 171339.0,
+      "endMs": 173382.0,
+      "charStart": 2898,
+      "charEnd": 2929
+    },
+    {
+      "id": "s0039",
+      "text": "Asymmetry distributes it unevenly.",
+      "startMs": 173591.0,
+      "endMs": 176157.0,
+      "charStart": 2930,
+      "charEnd": 2964
+    },
+    {
+      "id": "s0040",
+      "text": "Together they change the pace at which different choices can be made.",
+      "startMs": 176308.0,
+      "endMs": 179791.0,
+      "charStart": 2965,
+      "charEnd": 3034
+    },
+    {
+      "id": "s0041",
+      "text": "Amir could authorize a common schedule through one decision.",
+      "startMs": 180116.0,
+      "endMs": 183448.0,
+      "charStart": 3036,
+      "charEnd": 3096
+    },
+    {
+      "id": "s0042",
+      "text": "That authority was necessary: a network cannot renegotiate every van route with every household each morning.",
+      "startMs": 183727.0,
+      "endMs": 190206.0,
+      "charStart": 3097,
+      "charEnd": 3206
+    },
+    {
+      "id": "s0043",
+      "text": "But if the change left someone unable to collect food, the cost would appear first at the neighborhood door.",
+      "startMs": 190484.0,
+      "endMs": 196127.0,
+      "charStart": 3207,
+      "charEnd": 3315
+    },
+    {
+      "id": "s0044",
+      "text": "Nina would hear the complaint, improvise a workaround, or watch a bag go uncollected.",
+      "startMs": 196405.0,
+      "endMs": 201549.0,
+      "charStart": 3316,
+      "charEnd": 3401
+    },
+    {
+      "id": "s0045",
+      "text": "The people who designed the schedule would receive their first clear evidence in aggregate: an unusual count of missed pickups, perhaps, or a report after several weeks.",
+      "startMs": 201758.0,
+      "endMs": 211243.0,
+      "charStart": 3403,
+      "charEnd": 3572
+    },
+    {
+      "id": "s0046",
+      "text": "Nina would see the particular person before a report existed.",
+      "startMs": 211568.0,
+      "endMs": 214912.0,
+      "charStart": 3573,
+      "charEnd": 3634
+    },
+    {
+      "id": "s0047",
+      "text": "That delay does not make Amir indifferent.",
+      "startMs": 215295.0,
+      "endMs": 217698.0,
+      "charStart": 3636,
+      "charEnd": 3678
+    },
+    {
+      "id": "s0048",
+      "text": "It means his decisions and Nina's corrections travel through different paths.",
+      "startMs": 218023.0,
+      "endMs": 222157.0,
+      "charStart": 3679,
+      "charEnd": 3756
+    },
+    {
+      "id": "s0049",
+      "text": "He can finish an approval while she is still establishing what approval would require other people to absorb.",
+      "startMs": 222400.0,
+      "endMs": 227869.0,
+      "charStart": 3757,
+      "charEnd": 3866
+    },
+    {
+      "id": "s0050",
+      "text": "This is the incentive gradient: when some actors can move before bearing a decision's full cost, speed can gain a practical advantage over judgment that stays exposed to consequence.",
+      "startMs": 228472.0,
+      "endMs": 239235.0,
+      "charStart": 3868,
+      "charEnd": 4050
+    },
+    {
+      "id": "s0051",
+      "text": "The advantage grows when the fast decision sets the timetable, budget, or available options for everyone who follows.",
+      "startMs": 239479.0,
+      "endMs": 246061.0,
+      "charStart": 4051,
+      "charEnd": 4168
+    },
+    {
+      "id": "s0052",
+      "text": "The gradient is not a division between good people who hesitate and bad people who act.",
+      "startMs": 246386.0,
+      "endMs": 251135.0,
+      "charStart": 4170,
+      "charEnd": 4257
+    },
+    {
+      "id": "s0053",
+      "text": "Amir has a duty to the sites still receiving late deliveries.",
+      "startMs": 251576.0,
+      "endMs": 255245.0,
+      "charStart": 4258,
+      "charEnd": 4319
+    },
+    {
       "id": "s0054",
-      "text": "It changes its comparative advantage.",
-      "startMs": 165359.0,
-      "endMs": 167879.0,
-      "charStart": 2293,
-      "charEnd": 2330
+      "text": "Nina could be wrong about the size of the problem or about the best remedy.",
+      "startMs": 255941.0,
+      "endMs": 259819.0,
+      "charStart": 4320,
+      "charEnd": 4395
     },
     {
       "id": "s0055",
-      "text": "Restraint, under uneven constraint, becomes relatively slower.",
-      "startMs": 168262.0,
-      "endMs": 172407.0,
-      "charStart": 2333,
-      "charEnd": 2395
+      "text": "Delay can preserve a harmful status quo as easily as it can prevent new harm.",
+      "startMs": 260202.0,
+      "endMs": 264835.0,
+      "charStart": 4396,
+      "charEnd": 4473
     },
     {
       "id": "s0056",
-      "text": "Its benefits remain long-term and relational.",
-      "startMs": 172407.0,
-      "endMs": 175181.0,
-      "charStart": 2395,
-      "charEnd": 2440
+      "text": "What matters is whose uncertainty the process allows time to resolve—and whose it treats as an acceptable cost of moving.",
+      "startMs": 265532.0,
+      "endMs": 273055.0,
+      "charStart": 4475,
+      "charEnd": 4596
     },
     {
       "id": "s0057",
-      "text": "Its costs become immediate and visible.",
-      "startMs": 175181.0,
-      "endMs": 177747.0,
-      "charStart": 2440,
-      "charEnd": 2479
+      "text": "Deliberation Has Its Own Bill",
+      "startMs": 273752.0,
+      "endMs": 275621.0,
+      "charStart": 4598,
+      "charEnd": 4627
     },
     {
       "id": "s0058",
-      "text": "Acceleration, by contrast, produces immediate gain with deferred cost.",
-      "startMs": 177747.0,
-      "endMs": 182554.0,
-      "charStart": 2479,
-      "charEnd": 2549
+      "text": "It would be easy to praise Nina for requesting more consultation.",
+      "startMs": 276317.0,
+      "endMs": 279858.0,
+      "charStart": 4629,
+      "charEnd": 4694
     },
     {
       "id": "s0059",
-      "text": "Over time, systems may begin to reward movement over reflection.",
-      "startMs": 183273.0,
-      "endMs": 187221.0,
-      "charStart": 2554,
-      "charEnd": 2618
+      "text": "But listening is not free.",
+      "startMs": 280241.0,
+      "endMs": 281704.0,
+      "charStart": 4695,
+      "charEnd": 4721
     },
     {
       "id": "s0060",
-      "text": "Not because reflection is irrational, but because the structure favors velocity.",
-      "startMs": 187221.0,
-      "endMs": 192015.0,
-      "charStart": 2618,
-      "charEnd": 2698
+      "text": "She has to find people who work at hours when she does not.",
+      "startMs": 281948.0,
+      "endMs": 285187.0,
+      "charStart": 4722,
+      "charEnd": 4781
     },
     {
       "id": "s0061",
-      "text": "The gradient does not determine outcomes.",
-      "startMs": 192538.0,
-      "endMs": 195022.0,
-      "charStart": 2701,
-      "charEnd": 2742
+      "text": "Someone must translate their experiences into options dispatch can actually use.",
+      "startMs": 285431.0,
+      "endMs": 290110.0,
+      "charStart": 4782,
+      "charEnd": 4862
     },
     {
       "id": "s0062",
-      "text": "It introduces pressure.",
-      "startMs": 195150.0,
-      "endMs": 196787.0,
-      "charStart": 2743,
-      "charEnd": 2766
+      "text": "Volunteers may be asked to cover another evening.",
+      "startMs": 290388.0,
+      "endMs": 292884.0,
+      "charStart": 4863,
+      "charEnd": 4912
     },
     {
       "id": "s0063",
-      "text": "Where moral seriousness once operated within reinforcing density, it now",
-      "startMs": 197298.0,
-      "endMs": 201640.0,
-      "charStart": 2768,
-      "charEnd": 2840
+      "text": "While the network waits, families elsewhere will keep experiencing unreliable arrivals.",
+      "startMs": 293093.0,
+      "endMs": 298225.0,
+      "charStart": 4913,
+      "charEnd": 5000
     },
     {
       "id": "s0064",
-      "text": "operates within comparative disadvantage.",
-      "startMs": 201721.0,
-      "endMs": 204159.0,
-      "charStart": 2841,
-      "charEnd": 2882
+      "text": "These are not arguments against deliberation.",
+      "startMs": 298399.0,
+      "endMs": 300837.0,
+      "charStart": 5002,
+      "charEnd": 5047
     },
     {
       "id": "s0065",
-      "text": "This does not mean restraint disappears.",
-      "startMs": 204287.0,
-      "endMs": 206504.0,
-      "charStart": 2884,
-      "charEnd": 2924
+      "text": "They are its conditions.",
+      "startMs": 300953.0,
+      "endMs": 302439.0,
+      "charStart": 5048,
+      "charEnd": 5072
     },
     {
       "id": "s0066",
-      "text": "It means it must be sustained against drift.",
-      "startMs": 206504.0,
-      "endMs": 208768.0,
-      "charStart": 2924,
-      "charEnd": 2968
+      "text": "Restraint becomes difficult at scale partly because the benefits often arrive later than the bill.",
+      "startMs": 302764.0,
+      "endMs": 307699.0,
+      "charStart": 5074,
+      "charEnd": 5172
     },
     {
       "id": "s0067",
-      "text": "The next question is what happens when that drift becomes perceptible.",
-      "startMs": 209209.0,
-      "endMs": 213435.0,
-      "charStart": 2971,
-      "charEnd": 3041
+      "text": "A route left unchanged produces immediate, countable delays.",
+      "startMs": 308024.0,
+      "endMs": 311983.0,
+      "charStart": 5173,
+      "charEnd": 5233
+    },
+    {
+      "id": "s0068",
+      "text": "A household kept from losing access by a better-designed exception may never register as a failure avoided.",
+      "startMs": 312262.0,
+      "endMs": 318682.0,
+      "charStart": 5234,
+      "charEnd": 5341
+    },
+    {
+      "id": "s0069",
+      "text": "The organization may therefore reward Amir for implementing an improvement on time while evaluating Nina's caution as additional work.",
+      "startMs": 319065.0,
+      "endMs": 326623.0,
+      "charStart": 5343,
+      "charEnd": 5477
+    },
+    {
+      "id": "s0070",
+      "text": "His progress is visible in the implementation calendar.",
+      "startMs": 327320.0,
+      "endMs": 330176.0,
+      "charStart": 5478,
+      "charEnd": 5533
+    },
+    {
+      "id": "s0071",
+      "text": "Hers is visible mainly in what has not yet happened.",
+      "startMs": 330559.0,
+      "endMs": 333311.0,
+      "charStart": 5534,
+      "charEnd": 5586
+    },
+    {
+      "id": "s0072",
+      "text": "If Nina insists that every site must be fully understood before anything changes, she risks making responsible judgment indistinguishable from indefinite postponement.",
+      "startMs": 333694.0,
+      "endMs": 343110.0,
+      "charStart": 5588,
+      "charEnd": 5755
+    },
+    {
+      "id": "s0073",
+      "text": "If Amir insists that incomplete evidence is no reason to pause, he risks building a system in which the people most affected can object only after the costs have become routine.",
+      "startMs": 343713.0,
+      "endMs": 353884.0,
+      "charStart": 5756,
+      "charEnd": 5933
+    },
+    {
+      "id": "s0074",
+      "text": "Both need a way to make their reasoning consequential without pretending that either speed or care settles the question alone.",
+      "startMs": 354209.0,
+      "endMs": 361836.0,
+      "charStart": 5935,
+      "charEnd": 6061
+    },
+    {
+      "id": "s0075",
+      "text": "Alignment and the Missing Question",
+      "startMs": 362219.0,
+      "endMs": 364332.0,
+      "charStart": 6063,
+      "charEnd": 6097
+    },
+    {
+      "id": "s0076",
+      "text": "A regional network needs common decisions.",
+      "startMs": 364716.0,
+      "endMs": 367386.0,
+      "charStart": 6099,
+      "charEnd": 6141
+    },
+    {
+      "id": "s0077",
+      "text": "One dispatch plan gives kitchens and drivers shared expectations.",
+      "startMs": 367630.0,
+      "endMs": 371496.0,
+      "charStart": 6142,
+      "charEnd": 6207
+    },
+    {
+      "id": "s0078",
+      "text": "People can coordinate without reconstructing the reasons for each turn of a route.",
+      "startMs": 371670.0,
+      "endMs": 375884.0,
+      "charStart": 6208,
+      "charEnd": 6290
+    },
+    {
+      "id": "s0079",
+      "text": "Alignment saves time that can be used for the work itself.",
+      "startMs": 376163.0,
+      "endMs": 379518.0,
+      "charStart": 6291,
+      "charEnd": 6349
+    },
+    {
+      "id": "s0080",
+      "text": "But alignment can also hide a missing question.",
+      "startMs": 379646.0,
+      "endMs": 382293.0,
+      "charStart": 6351,
+      "charEnd": 6398
+    },
+    {
+      "id": "s0081",
+      "text": "The proposed route answers When can the food reach each site?",
+      "startMs": 382502.0,
+      "endMs": 386728.0,
+      "charStart": 6399,
+      "charEnd": 6460
+    },
+    {
+      "id": "s0082",
+      "text": "It does not, by itself, answer When can the people who need the food reach it?",
+      "startMs": 386844.0,
+      "endMs": 391767.0,
+      "charStart": 6461,
+      "charEnd": 6539
+    },
+    {
+      "id": "s0083",
+      "text": "Nina's objection crosses a boundary between two responsibilities.",
+      "startMs": 391941.0,
+      "endMs": 395679.0,
+      "charStart": 6541,
+      "charEnd": 6606
+    },
+    {
+      "id": "s0084",
+      "text": "Logistics can answer the first question well.",
+      "startMs": 395923.0,
+      "endMs": 398292.0,
+      "charStart": 6607,
+      "charEnd": 6652
+    },
+    {
+      "id": "s0085",
+      "text": "Local staff and households hold information necessary for the second.",
+      "startMs": 398536.0,
+      "endMs": 402541.0,
+      "charStart": 6653,
+      "charEnd": 6722
+    },
+    {
+      "id": "s0086",
+      "text": "Neither group owns the whole answer.",
+      "startMs": 402866.0,
+      "endMs": 404887.0,
+      "charStart": 6723,
+      "charEnd": 6759
+    },
+    {
+      "id": "s0087",
+      "text": "Persuasion across that boundary takes more time than issuing the route.",
+      "startMs": 405397.0,
+      "endMs": 409147.0,
+      "charStart": 6761,
+      "charEnd": 6832
+    },
+    {
+      "id": "s0088",
+      "text": "It demands that one group make its constraints legible to another, and that the receiving group have a way to revise the plan.",
+      "startMs": 409322.0,
+      "endMs": 415893.0,
+      "charStart": 6833,
+      "charEnd": 6959
+    },
+    {
+      "id": "s0089",
+      "text": "As organizations grow, formal authority makes directives travel farther than the conversations that originally gave them meaning.",
+      "startMs": 416404.0,
+      "endMs": 423846.0,
+      "charStart": 6960,
+      "charEnd": 7089
+    },
+    {
+      "id": "s0090",
+      "text": "The danger is not a centralized schedule.",
+      "startMs": 424090.0,
+      "endMs": 426249.0,
+      "charStart": 7091,
+      "charEnd": 7132
+    },
+    {
+      "id": "s0091",
+      "text": "The network needs one.",
+      "startMs": 426528.0,
+      "endMs": 427909.0,
+      "charStart": 7133,
+      "charEnd": 7155
+    },
+    {
+      "id": "s0092",
+      "text": "The danger is treating the absence of a workable objection as evidence that the schedule is already adequate, when the process has not made room for anyone to formulate that objection.",
+      "startMs": 428234.0,
+      "endMs": 437685.0,
+      "charStart": 7156,
+      "charEnd": 7340
+    },
+    {
+      "id": "s0093",
+      "text": "Choosing Where the Delay Belongs",
+      "startMs": 438010.0,
+      "endMs": 439868.0,
+      "charStart": 7342,
+      "charEnd": 7374
+    },
+    {
+      "id": "s0094",
+      "text": "Amir and Nina eventually agreed on a narrower decision.",
+      "startMs": 440193.0,
+      "endMs": 443409.0,
+      "charStart": 7376,
+      "charEnd": 7431
+    },
+    {
+      "id": "s0095",
+      "text": "The new schedule would begin at sites whose pickup windows were unaffected, while Nina's site kept its existing route for a four-week trial.",
+      "startMs": 443618.0,
+      "endMs": 451094.0,
+      "charStart": 7432,
+      "charEnd": 7572
+    },
+    {
+      "id": "s0096",
+      "text": "Dispatch would calculate the actual extra cost rather than assuming it was either trivial or intolerable.",
+      "startMs": 451419.0,
+      "endMs": 457398.0,
+      "charStart": 7573,
+      "charEnd": 7678
+    },
+    {
+      "id": "s0097",
+      "text": "Nina would ask households what alternatives they could use—not merely whether they preferred later hours—and return with a proposal the network could evaluate within four weeks.",
+      "startMs": 458002.0,
+      "endMs": 467301.0,
+      "charStart": 7679,
+      "charEnd": 7856
+    },
+    {
+      "id": "s0098",
+      "text": "Some people elsewhere would still wait longer than they wanted.",
+      "startMs": 467685.0,
+      "endMs": 470773.0,
+      "charStart": 7858,
+      "charEnd": 7921
+    },
+    {
+      "id": "s0099",
+      "text": "Nina's volunteers would still carry uncertainty about their shifts.",
+      "startMs": 471098.0,
+      "endMs": 474860.0,
+      "charStart": 7922,
+      "charEnd": 7989
+    },
+    {
+      "id": "s0100",
+      "text": "The compromise did not produce an arrangement that cost nothing.",
+      "startMs": 475185.0,
+      "endMs": 478470.0,
+      "charStart": 7990,
+      "charEnd": 8054
+    },
+    {
+      "id": "s0101",
+      "text": "It did change who was required to carry the work of finding out.",
+      "startMs": 478644.0,
+      "endMs": 482197.0,
+      "charStart": 8056,
+      "charEnd": 8120
+    },
+    {
+      "id": "s0102",
+      "text": "The regional office accepted part of the burden of running two schedules, instead of leaving the entire cost of the rollout's uncertainty to local recipients and volunteers.",
+      "startMs": 482406.0,
+      "endMs": 491473.0,
+      "charStart": 8122,
+      "charEnd": 8295
+    },
+    {
+      "id": "s0103",
+      "text": "Nina accepted a deadline for evidence and a responsibility to propose an option that could work beyond her own site.",
+      "startMs": 491798.0,
+      "endMs": 498416.0,
+      "charStart": 8296,
+      "charEnd": 8412
+    },
+    {
+      "id": "s0104",
+      "text": "Amir kept authority to make the final decision, but not the convenience of assuming the first schedule exhausted what mattered.",
+      "startMs": 499229.0,
+      "endMs": 506079.0,
+      "charStart": 8413,
+      "charEnd": 8540
+    },
+    {
+      "id": "s0105",
+      "text": "That is one possible response to an incentive gradient: change the process so that the quicker choice has to answer to information that would otherwise arrive too late.",
+      "startMs": 506589.0,
+      "endMs": 515900.0,
+      "charStart": 8542,
+      "charEnd": 8710
+    },
+    {
+      "id": "s0106",
+      "text": "It is not a universal recipe.",
+      "startMs": 516342.0,
+      "endMs": 518188.0,
+      "charStart": 8711,
+      "charEnd": 8740
+    },
+    {
+      "id": "s0107",
+      "text": "Some decisions genuinely cannot wait.",
+      "startMs": 518513.0,
+      "endMs": 520916.0,
+      "charStart": 8741,
+      "charEnd": 8778
+    },
+    {
+      "id": "s0108",
+      "text": "Some objections are mistaken or strategically offered to prevent any change.",
+      "startMs": 521299.0,
+      "endMs": 525665.0,
+      "charStart": 8779,
+      "charEnd": 8855
+    },
+    {
+      "id": "s0109",
+      "text": "Institutions still need to act under incomplete information.",
+      "startMs": 525990.0,
+      "endMs": 529496.0,
+      "charStart": 8856,
+      "charEnd": 8916
+    },
+    {
+      "id": "s0110",
+      "text": "The gradient does not determine outcomes.",
+      "startMs": 529821.0,
+      "endMs": 532085.0,
+      "charStart": 8918,
+      "charEnd": 8959
+    },
+    {
+      "id": "s0111",
+      "text": "It changes the cost of choosing among them.",
+      "startMs": 532294.0,
+      "endMs": 534593.0,
+      "charStart": 8960,
+      "charEnd": 9003
+    },
+    {
+      "id": "s0112",
+      "text": "At human scale, the people who set a closing hour may encounter the person who misses it.",
+      "startMs": 534802.0,
+      "endMs": 540050.0,
+      "charStart": 9005,
+      "charEnd": 9094
+    },
+    {
+      "id": "s0113",
+      "text": "At regional scale, those encounters require deliberate routes back into the decision.",
+      "startMs": 540294.0,
+      "endMs": 544880.0,
+      "charStart": 9095,
+      "charEnd": 9180
+    },
+    {
+      "id": "s0114",
+      "text": "Without them, fast action tends to become the baseline and restraint the exception that must be explained.",
+      "startMs": 545054.0,
+      "endMs": 550418.0,
+      "charStart": 9181,
+      "charEnd": 9287
+    },
+    {
+      "id": "s0115",
+      "text": "The next pressure point arrives when even a temporary request for restraint begins to feel like a competitive disadvantage.",
+      "startMs": 550592.0,
+      "endMs": 557209.0,
+      "charStart": 9289,
+      "charEnd": 9412
+    },
+    {
+      "id": "s0116",
+      "text": "At that moment, people may start abandoning what they judge necessary, not because they no longer believe in it, but because they are afraid of being the only ones who still pay for it.",
+      "startMs": 557488.0,
+      "endMs": 567775.0,
+      "charStart": 9413,
+      "charEnd": 9598
     }
   ]
 }

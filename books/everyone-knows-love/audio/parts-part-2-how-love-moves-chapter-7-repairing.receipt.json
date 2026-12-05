@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-7-repairing",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-2-how-love-moves-chapter-7-repairing",
+  "sourcePath": "parts/part-2-how-love-moves/chapter-7-repairing.md",
+  "sourceHash": "sha256:096e70cbb12aa7252e6964363f5eee131fad36ae43d52f4d7361f9ba58d72179",
+  "spokenTextHash": "sha256:f77bc789632281d25d0dc220a85b80234d8b26cdae56ca01f673420a6d6c39ef",
+  "generationHash": "sha256:a3142b2d92539324ba2c07286125cf69042961c6d0909ed2cc809791d164e747",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 6467,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1616.75,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1616.75,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-7-repairing.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-7-repairing.mp3",
+  "audioSha256": "sha256:5ff375b4c5d4e8ce06ca1ddd1d05ea71b35ad289208ba368d2ca0672efa0bd2d",
+  "generatedAt": "2026-12-05T14:41:31Z"
+}

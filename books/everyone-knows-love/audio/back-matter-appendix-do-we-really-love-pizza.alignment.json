@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-back-matter-appendix-do-we-really-love-pizza",
+  "generationHash": "sha256:c93c815cb864b054aa8434de4b3e5db7301714e0549c77a7a0a2c673eb06edc6",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Appendix — Do We Really Love Pizza?",
+      "startMs": 0.0,
+      "endMs": 3657.0,
+      "charStart": 0,
+      "charEnd": 35
+    },
+    {
+      "id": "s0002",
+      "text": "At this point a reasonable objection appears.",
+      "startMs": 4354.0,
+      "endMs": 7326.0,
+      "charStart": 37,
+      "charEnd": 82
+    },
+    {
+      "id": "s0003",
+      "text": "\"All of this sounds thoughtful,\" someone says, \"but I also love pizza.\" Fair enough.",
+      "startMs": 7837.0,
+      "endMs": 15047.0,
+      "charStart": 83,
+      "charEnd": 167
+    },
+    {
+      "id": "s0004",
+      "text": "English is generous with the word love.",
+      "startMs": 15430.0,
+      "endMs": 17752.0,
+      "charStart": 169,
+      "charEnd": 208
+    },
+    {
+      "id": "s0005",
+      "text": "We love spouses, children, parents, dogs, music, autumn mornings, old books, mountains, chocolate, and pizza.",
+      "startMs": 18077.0,
+      "endMs": 26355.0,
+      "charStart": 209,
+      "charEnd": 318
+    },
+    {
+      "id": "s0006",
+      "text": "Surely those cannot all be the same phenomenon.",
+      "startMs": 26796.0,
+      "endMs": 29384.0,
+      "charStart": 319,
+      "charEnd": 366
+    },
+    {
+      "id": "s0007",
+      "text": "Or can they?",
+      "startMs": 29710.0,
+      "endMs": 30615.0,
+      "charStart": 368,
+      "charEnd": 380
+    },
+    {
+      "id": "s0008",
+      "text": "This book has explored one particular kind of love: the kind that grows between lives.",
+      "startMs": 31567.0,
+      "endMs": 37651.0,
+      "charStart": 382,
+      "charEnd": 468
+    },
+    {
+      "id": "s0009",
+      "text": "Before we leave the subject, it is worth asking how far those patterns travel.",
+      "startMs": 38162.0,
+      "endMs": 43177.0,
+      "charStart": 469,
+      "charEnd": 547
+    },
+    {
+      "id": "s0010",
+      "text": "The four movements—and pizza",
+      "startMs": 43560.0,
+      "endMs": 45592.0,
+      "charStart": 549,
+      "charEnd": 577
+    },
+    {
+      "id": "s0011",
+      "text": "The book began with seeing, giving, staying, repair.",
+      "startMs": 46544.0,
+      "endMs": 51501.0,
+      "charStart": 579,
+      "charEnd": 631
+    },
+    {
+      "id": "s0012",
+      "text": "Pizza can survive pieces of the joke: I spend money on it; I share it with people; it has remained through many memorable evenings, mostly because I finished eating it.",
+      "startMs": 52198.0,
+      "endMs": 63507.0,
+      "charStart": 632,
+      "charEnd": 800
+    },
+    {
+      "id": "s0013",
+      "text": "But pizza has no inner life to see, no shared harm to mend, no self to stay beside when the night goes wrong.",
+      "startMs": 63832.0,
+      "endMs": 71622.0,
+      "charStart": 801,
+      "charEnd": 910
+    },
+    {
+      "id": "s0014",
+      "text": "Whatever love of pizza is, it is not what we have been watching.",
+      "startMs": 72435.0,
+      "endMs": 76196.0,
+      "charStart": 911,
+      "charEnd": 975
+    },
+    {
+      "id": "s0015",
+      "text": "By now you probably see the game.",
+      "startMs": 76799.0,
+      "endMs": 78854.0,
+      "charStart": 977,
+      "charEnd": 1010
+    },
+    {
+      "id": "s0016",
+      "text": "Trust, connection, integration, belonging, freedom—each names something a bond between lives can carry over time.",
+      "startMs": 79238.0,
+      "endMs": 88456.0,
+      "charStart": 1011,
+      "charEnd": 1124
+    },
+    {
+      "id": "s0017",
+      "text": "Pizza can flirt with the edges (\"I trust my favorite pizza place\"; stuffed crust has occasionally negotiated from a position of strength), but the experiment has done its work.",
+      "startMs": 88839.0,
+      "endMs": 99834.0,
+      "charStart": 1125,
+      "charEnd": 1301
+    },
+    {
+      "id": "s0018",
+      "text": "Some people genuinely experience profound attachment toward places, objects, or works of art—reminders that human affection is more varied than ordinary language suggests.",
+      "startMs": 100345.0,
+      "endMs": 111815.0,
+      "charStart": 1303,
+      "charEnd": 1474
+    },
+    {
+      "id": "s0019",
+      "text": "Many people love dogs, and most of the patterns survive: dogs have inner lives, surprise us, trust us, and their joy changes our own.",
+      "startMs": 112326.0,
+      "endMs": 121939.0,
+      "charStart": 1475,
+      "charEnd": 1608
+    },
+    {
+      "id": "s0020",
+      "text": "Self-love is stranger still, and much of what we explored may apply there too—not merely as metaphor.",
+      "startMs": 122752.0,
+      "endMs": 129381.0,
+      "charStart": 1609,
+      "charEnd": 1710
+    },
+    {
+      "id": "s0021",
+      "text": "Perhaps the problem is not pizza—perhaps the problem is English.",
+      "startMs": 129892.0,
+      "endMs": 134304.0,
+      "charStart": 1712,
+      "charEnd": 1776
+    },
+    {
+      "id": "s0022",
+      "text": "The language asks one word to do remarkable work.",
+      "startMs": 135117.0,
+      "endMs": 138379.0,
+      "charStart": 1777,
+      "charEnd": 1826
+    },
+    {
+      "id": "s0023",
+      "text": "We love our children, our friends, our hometown, jazz, hiking, pizza.",
+      "startMs": 138820.0,
+      "endMs": 144265.0,
+      "charStart": 1827,
+      "charEnd": 1896
+    },
+    {
+      "id": "s0024",
+      "text": "These are clearly not identical experiences, yet neither are they entirely unrelated.",
+      "startMs": 144590.0,
+      "endMs": 149653.0,
+      "charStart": 1897,
+      "charEnd": 1982
+    },
+    {
+      "id": "s0025",
+      "text": "There is something common among them—a kind of delight, attachment, appreciation, or care—that the language gathers beneath one small word.",
+      "startMs": 149978.0,
+      "endMs": 159370.0,
+      "charStart": 1983,
+      "charEnd": 2122
+    },
+    {
+      "id": "s0026",
+      "text": "This book has explored one region of that landscape: the love that grows between lives.",
+      "startMs": 159974.0,
+      "endMs": 165327.0,
+      "charStart": 2124,
+      "charEnd": 2211
+    },
+    {
+      "id": "s0027",
+      "text": "That is enough work for one book.",
+      "startMs": 165710.0,
+      "endMs": 167707.0,
+      "charStart": 2212,
+      "charEnd": 2245
+    },
+    {
+      "id": "s0028",
+      "text": "So, do we really love pizza?",
+      "startMs": 168032.0,
+      "endMs": 170435.0,
+      "charStart": 2247,
+      "charEnd": 2275
+    },
+    {
+      "id": "s0029",
+      "text": "I think we do—just not in the way this book has meant, and perhaps that is all right.",
+      "startMs": 170946.0,
+      "endMs": 175880.0,
+      "charStart": 2276,
+      "charEnd": 2361
+    },
+    {
+      "id": "s0030",
+      "text": "Words often carry families of meanings rather than single definitions; we recognize them by resemblance more than precision.",
+      "startMs": 176205.0,
+      "endMs": 184170.0,
+      "charStart": 2362,
+      "charEnd": 2486
+    },
+    {
+      "id": "s0031",
+      "text": "Love may be one of those words.",
+      "startMs": 184774.0,
+      "endMs": 186759.0,
+      "charStart": 2487,
+      "charEnd": 2518
+    },
+    {
+      "id": "s0032",
+      "text": "I have not solved that mystery; I have only narrowed the question.",
+      "startMs": 187142.0,
+      "endMs": 190788.0,
+      "charStart": 2519,
+      "charEnd": 2585
+    },
+    {
+      "id": "s0033",
+      "text": "If this appendix has accomplished anything, I hope it is this: the next time someone tells you they love pizza, you will probably smile; the next time someone tells you they love another human being, you may notice that something altogether different has entered the room.",
+      "startMs": 191171.0,
+      "endMs": 206112.0,
+      "charStart": 2587,
+      "charEnd": 2859
+    },
+    {
+      "id": "s0034",
+      "text": "Only on Tuesdays.",
+      "startMs": 206437.0,
+      "endMs": 207958.0,
+      "charStart": 2861,
+      "charEnd": 2878
+    }
+  ]
+}

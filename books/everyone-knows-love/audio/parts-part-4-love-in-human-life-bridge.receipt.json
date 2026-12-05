@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-bridge",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-4-love-in-human-life-bridge",
+  "sourcePath": "parts/part-4-love-in-human-life/bridge.md",
+  "sourceHash": "sha256:e513985be5b317ee2ee201ce38f5c364d040add1748775d7577136065ad8af00",
+  "spokenTextHash": "sha256:1aea98a8b98adbce6c60bec1cc0ede45527650c7590d028a0246a862e130e128",
+  "generationHash": "sha256:5bc0974d4f8a59690d7c2f875527564ad4707e57e041e58999d7eddb96ece270",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 541,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 135.25,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 135.25,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-bridge.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-bridge.mp3",
+  "audioSha256": "sha256:6b0b7396715b83f718fae443783eec522e9d857b0e165fe4e92c19eefd6d33c3",
+  "generatedAt": "2026-12-05T14:42:26Z"
+}

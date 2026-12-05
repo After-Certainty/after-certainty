@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "parts-part-1-the-human-scale-model-bridge",
   "sourcePath": "parts/part-1-the-human-scale-model/bridge.md",
-  "sourceHash": "sha256:2cf940260821e8bfb705315c08fa0b85bff48d0b1ff60dbcada6cf074286be9f",
-  "spokenTextHash": "sha256:1036c571ca9244e5dde184a489df58f2f3a3c07575742defd6495410cc3be1a1",
-  "generationHash": "sha256:ae44ac3ca200929ba48534c005ee2f01eb06ac4813a06768c7c1c1d391c22c65",
+  "sourceHash": "sha256:e2ffc336d871848e534d09a59f0ff823b2b4e1023249b8e3ecd348473a7335df",
+  "spokenTextHash": "sha256:9ddda3a952a9ebd4f481d05347baa8f5f2cf448a3d23175f58ed494f7c192c13",
+  "generationHash": "sha256:d57b8fa4c0e0d889aac3869cf571fbd380faca2777e48db6b853e82cd2224296",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 684,
+  "spokenCharacters": 908,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 171.0,
+    "amount": 227.0,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 171.0,
+    "amount": 227.0,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/parts-part-1-the-human-scale-model-bridge.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/parts-part-1-the-human-scale-model-bridge.mp3",
-  "audioSha256": "sha256:d1c55deaa37179a0ccc268d84c773ac190ffd648182b9604e5a59630973dabc5",
-  "generatedAt": "2026-09-05T15:10:26Z"
+  "audioSha256": "sha256:22c1856cc5386c096935bf306e5c7db3e721b84c3cefecd072d965e78ac3a565",
+  "generatedAt": "2026-12-05T14:43:36Z"
 }

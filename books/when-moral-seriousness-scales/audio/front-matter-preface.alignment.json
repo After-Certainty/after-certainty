@@ -1,432 +1,432 @@
 {
   "schemaVersion": 1,
   "unitId": "chapter-when-moral-seriousness-scales-front-matter-preface",
-  "generationHash": "sha256:2696ad0b6359e77d0b81277b3c87e74fe037b5338c3c4400505bc2081a654016",
+  "generationHash": "sha256:6a735a33b141a5215d137eb7e9591ad791c925fd9276e5e69357315b95293b23",
   "granularity": "segment-only",
   "segments": [
     {
       "id": "s0001",
       "text": "Preface",
       "startMs": 0.0,
-      "endMs": 801.0,
+      "endMs": 778.0,
       "charStart": 0,
       "charEnd": 7
     },
     {
       "id": "s0002",
       "text": "Why This Book Exists",
-      "startMs": 1916.0,
-      "endMs": 3506.0,
+      "startMs": 1475.0,
+      "endMs": 2961.0,
       "charStart": 9,
       "charEnd": 29
     },
     {
       "id": "s0003",
       "text": "I began writing about leadership as a form of self-therapy—an attempt to clarify how I wanted to act when I had uneven responsibility over others.",
-      "startMs": 4621.0,
-      "endMs": 13270.0,
+      "startMs": 3657.0,
+      "endMs": 12434.0,
       "charStart": 31,
       "charEnd": 177
     },
     {
       "id": "s0004",
       "text": "I was not trying to build a theory.",
-      "startMs": 14082.0,
-      "endMs": 15905.0,
+      "startMs": 12759.0,
+      "endMs": 14838.0,
       "charStart": 178,
       "charEnd": 213
     },
     {
       "id": "s0005",
       "text": "I was trying to answer a practical question: What kind of authority can I live with?",
-      "startMs": 15905.0,
-      "endMs": 20793.0,
+      "startMs": 14838.0,
+      "endMs": 20132.0,
       "charStart": 213,
       "charEnd": 297
     },
     {
       "id": "s0006",
       "text": "At human scale, the principles felt coherent.",
-      "startMs": 21571.0,
-      "endMs": 24810.0,
+      "startMs": 21003.0,
+      "endMs": 24218.0,
       "charStart": 300,
       "charEnd": 345
     },
     {
       "id": "s0007",
       "text": "Absorb harm where possible.",
-      "startMs": 24810.0,
-      "endMs": 27468.0,
+      "startMs": 24218.0,
+      "endMs": 26610.0,
       "charStart": 345,
       "charEnd": 372
     },
     {
       "id": "s0008",
       "text": "Limit authority deliberately.",
-      "startMs": 28351.0,
-      "endMs": 30011.0,
+      "startMs": 27028.0,
+      "endMs": 28735.0,
       "charStart": 374,
       "charEnd": 403
     },
     {
       "id": "s0009",
       "text": "Preserve contestability.",
-      "startMs": 30522.0,
-      "endMs": 32135.0,
+      "startMs": 29013.0,
+      "endMs": 30627.0,
       "charStart": 404,
       "charEnd": 428
     },
     {
       "id": "s0010",
       "text": "Keep decision and consequence close.",
-      "startMs": 32135.0,
-      "endMs": 34887.0,
+      "startMs": 30627.0,
+      "endMs": 33448.0,
       "charStart": 428,
       "charEnd": 464
     },
     {
       "id": "s0011",
       "text": "Do not hide behind structure when judgment is required.",
-      "startMs": 34887.0,
-      "endMs": 38324.0,
+      "startMs": 33448.0,
+      "endMs": 36641.0,
       "charStart": 464,
       "charEnd": 519
     },
     {
       "id": "s0012",
       "text": "These commitments did not remove difficulty, but they made it navigable.",
-      "startMs": 38324.0,
-      "endMs": 42770.0,
+      "startMs": 36641.0,
+      "endMs": 40890.0,
       "charStart": 519,
       "charEnd": 591
     },
     {
       "id": "s0013",
       "text": "They offered a moral orientation I could practice.",
-      "startMs": 42770.0,
-      "endMs": 46602.0,
+      "startMs": 40890.0,
+      "endMs": 43955.0,
       "charStart": 591,
       "charEnd": 641
     },
     {
       "id": "s0014",
       "text": "Over time, I began applying that same orientation to larger systems—organizations, institutions, public discourse, political leadership.",
-      "startMs": 47983.0,
-      "endMs": 57178.0,
+      "startMs": 44756.0,
+      "endMs": 54218.0,
       "charStart": 647,
       "charEnd": 783
     },
     {
       "id": "s0015",
       "text": "That is where friction emerged.",
-      "startMs": 57561.0,
-      "endMs": 59511.0,
+      "startMs": 54729.0,
+      "endMs": 56970.0,
       "charStart": 784,
       "charEnd": 815
     },
     {
       "id": "s0016",
       "text": "The human-scale model did not collapse, but it no longer explained everything I was seeing.",
-      "startMs": 59511.0,
-      "endMs": 64887.0,
+      "startMs": 56970.0,
+      "endMs": 62380.0,
       "charStart": 815,
       "charEnd": 906
     },
     {
       "id": "s0017",
       "text": "Sometimes restraint built trust.",
-      "startMs": 65502.0,
-      "endMs": 67499.0,
+      "startMs": 62879.0,
+      "endMs": 65202.0,
       "charStart": 908,
       "charEnd": 940
     },
     {
       "id": "s0018",
       "text": "Sometimes it seemed to lose ground to actors moving faster under fewer constraints.",
-      "startMs": 67499.0,
-      "endMs": 72270.0,
+      "startMs": 65202.0,
+      "endMs": 70252.0,
       "charStart": 940,
       "charEnd": 1023
     },
     {
       "id": "s0019",
       "text": "Sometimes moral seriousness stabilized a system.",
-      "startMs": 72270.0,
-      "endMs": 75498.0,
+      "startMs": 70252.0,
+      "endMs": 73607.0,
       "charStart": 1023,
       "charEnd": 1071
     },
     {
       "id": "s0020",
       "text": "Sometimes it appeared structurally disadvantaged.",
-      "startMs": 75498.0,
-      "endMs": 78331.0,
+      "startMs": 73607.0,
+      "endMs": 76475.0,
       "charStart": 1071,
       "charEnd": 1120
     },
     {
       "id": "s0021",
       "text": "My dissatisfaction was not with moral seriousness itself.",
-      "startMs": 79004.0,
-      "endMs": 82499.0,
+      "startMs": 76998.0,
+      "endMs": 80516.0,
       "charStart": 1125,
       "charEnd": 1182
     },
     {
       "id": "s0022",
       "text": "It was with the assumption that its stabilizing effects would extend predictably across scale.",
-      "startMs": 82499.0,
-      "endMs": 88060.0,
+      "startMs": 80516.0,
+      "endMs": 86228.0,
       "charStart": 1182,
       "charEnd": 1276
     },
     {
       "id": "s0023",
       "text": "This book is an attempt to understand that tension.",
-      "startMs": 88478.0,
-      "endMs": 91566.0,
+      "startMs": 86588.0,
+      "endMs": 90094.0,
       "charStart": 1279,
       "charEnd": 1330
     },
     {
       "id": "s0024",
       "text": "It does not argue that moral seriousness fails.",
-      "startMs": 91891.0,
-      "endMs": 94759.0,
+      "startMs": 90303.0,
+      "endMs": 93136.0,
       "charStart": 1332,
       "charEnd": 1379
     },
     {
       "id": "s0025",
       "text": "It does not claim that escalation is inevitable.",
-      "startMs": 94759.0,
-      "endMs": 97673.0,
+      "startMs": 93136.0,
+      "endMs": 96247.0,
       "charStart": 1379,
       "charEnd": 1427
     },
     {
       "id": "s0026",
       "text": "It does not suggest that restraint is naive or that dominance is necessary.",
-      "startMs": 97673.0,
-      "endMs": 102015.0,
+      "startMs": 96247.0,
+      "endMs": 100148.0,
       "charStart": 1427,
       "charEnd": 1502
     },
     {
       "id": "s0027",
       "text": "It asks a narrower question: Under what structural conditions does moral seriousness retain force, and under what conditions does it encounter pressure?",
-      "startMs": 102015.0,
-      "endMs": 111129.0,
+      "startMs": 100148.0,
+      "endMs": 110156.0,
       "charStart": 1502,
       "charEnd": 1654
     },
     {
       "id": "s0028",
-      "text": "At small scale, proximity and reciprocity do much of the work.",
-      "startMs": 111605.0,
-      "endMs": 115715.0,
+      "text": "At small scale, proximity and reciprocity can do some of the work.",
+      "startMs": 111003.0,
+      "endMs": 115078.0,
       "charStart": 1659,
-      "charEnd": 1721
+      "charEnd": 1725
     },
     {
       "id": "s0029",
-      "text": "Harm is visible.",
-      "startMs": 115715.0,
-      "endMs": 117259.0,
-      "charStart": 1721,
-      "charEnd": 1737
+      "text": "Harm may be more visible, and authority may be easier to question.",
+      "startMs": 115403.0,
+      "endMs": 119281.0,
+      "charStart": 1726,
+      "charEnd": 1792
     },
     {
       "id": "s0030",
-      "text": "Authority remains contestable.",
-      "startMs": 117630.0,
-      "endMs": 119581.0,
-      "charStart": 1739,
-      "charEnd": 1769
+      "text": "But close relationships can also conceal unequal dependence, make dissent costly, and leave familiar arrangements unchallenged.",
+      "startMs": 119664.0,
+      "endMs": 127361.0,
+      "charStart": 1793,
+      "charEnd": 1920
     },
     {
       "id": "s0031",
-      "text": "Feedback arrives quickly enough to correct excess before it hardens.",
-      "startMs": 119581.0,
-      "endMs": 123528.0,
-      "charStart": 1769,
-      "charEnd": 1837
+      "text": "At larger scale, distance intervenes.",
+      "startMs": 127361.0,
+      "endMs": 130043.0,
+      "charStart": 1920,
+      "charEnd": 1957
     },
     {
       "id": "s0032",
-      "text": "At larger scale, distance intervenes.",
-      "startMs": 123528.0,
-      "endMs": 126210.0,
-      "charStart": 1837,
-      "charEnd": 1874
+      "text": "Consequence becomes abstract.",
+      "startMs": 130403.0,
+      "endMs": 132191.0,
+      "charStart": 1959,
+      "charEnd": 1988
     },
     {
       "id": "s0033",
-      "text": "Consequence becomes abstract.",
-      "startMs": 126617.0,
-      "endMs": 128614.0,
-      "charStart": 1877,
-      "charEnd": 1906
+      "text": "Reciprocity thins.",
+      "startMs": 132435.0,
+      "endMs": 133851.0,
+      "charStart": 1989,
+      "charEnd": 2007
     },
     {
       "id": "s0034",
-      "text": "Reciprocity thins.",
-      "startMs": 128939.0,
-      "endMs": 130553.0,
-      "charStart": 1907,
-      "charEnd": 1925
+      "text": "Incentives shift.",
+      "startMs": 133851.0,
+      "endMs": 135221.0,
+      "charStart": 2007,
+      "charEnd": 2024
     },
     {
       "id": "s0035",
-      "text": "Incentives shift.",
-      "startMs": 130553.0,
-      "endMs": 132097.0,
-      "charStart": 1925,
-      "charEnd": 1942
+      "text": "None of this eliminates judgment.",
+      "startMs": 135883.0,
+      "endMs": 137903.0,
+      "charStart": 2026,
+      "charEnd": 2059
     },
     {
       "id": "s0036",
-      "text": "None of this eliminates judgment.",
-      "startMs": 132503.0,
-      "endMs": 134256.0,
-      "charStart": 1944,
-      "charEnd": 1977
+      "text": "It changes the environment in which judgment operates.",
+      "startMs": 137903.0,
+      "endMs": 140957.0,
+      "charStart": 2059,
+      "charEnd": 2113
     },
     {
       "id": "s0037",
-      "text": "It changes the environment in which judgment operates.",
-      "startMs": 134256.0,
-      "endMs": 137194.0,
-      "charStart": 1977,
-      "charEnd": 2031
+      "text": "Public conversation about leadership often oscillates between two poles.",
+      "startMs": 141804.0,
+      "endMs": 146018.0,
+      "charStart": 2116,
+      "charEnd": 2188
     },
     {
       "id": "s0038",
-      "text": "Public conversation about leadership often oscillates between two poles.",
-      "startMs": 137751.0,
-      "endMs": 141571.0,
-      "charStart": 2034,
-      "charEnd": 2106
+      "text": "One assumes that good intentions and restraint will naturally stabilize systems.",
+      "startMs": 146018.0,
+      "endMs": 150743.0,
+      "charStart": 2188,
+      "charEnd": 2268
     },
     {
       "id": "s0039",
-      "text": "One assumes that good intentions and restraint will naturally stabilize systems.",
-      "startMs": 141571.0,
-      "endMs": 146087.0,
-      "charStart": 2106,
-      "charEnd": 2186
+      "text": "The other assumes that power inevitably corrodes and escalation is unavoidable.",
+      "startMs": 150743.0,
+      "endMs": 155875.0,
+      "charStart": 2268,
+      "charEnd": 2347
     },
     {
       "id": "s0040",
-      "text": "The other assumes that power inevitably corrodes and escalation is unavoidable.",
-      "startMs": 146087.0,
-      "endMs": 151521.0,
-      "charStart": 2186,
-      "charEnd": 2265
+      "text": "Both feel incomplete.",
+      "startMs": 156316.0,
+      "endMs": 158000.0,
+      "charStart": 2350,
+      "charEnd": 2371
     },
     {
       "id": "s0041",
-      "text": "Both feel incomplete.",
-      "startMs": 152159.0,
-      "endMs": 153738.0,
-      "charStart": 2268,
-      "charEnd": 2289
+      "text": "Both flatten structural complexity into moral certainty.",
+      "startMs": 158000.0,
+      "endMs": 161889.0,
+      "charStart": 2371,
+      "charEnd": 2427
     },
     {
       "id": "s0042",
-      "text": "Both flatten structural complexity into moral certainty.",
-      "startMs": 153738.0,
-      "endMs": 157395.0,
-      "charStart": 2289,
-      "charEnd": 2345
+      "text": "This book grows out of that dissatisfaction.",
+      "startMs": 162980.0,
+      "endMs": 165673.0,
+      "charStart": 2430,
+      "charEnd": 2474
     },
     {
       "id": "s0043",
-      "text": "This book grows out of that dissatisfaction.",
-      "startMs": 157987.0,
-      "endMs": 160890.0,
-      "charStart": 2348,
-      "charEnd": 2392
+      "text": "It is not written to resolve debates about power.",
+      "startMs": 165824.0,
+      "endMs": 169087.0,
+      "charStart": 2476,
+      "charEnd": 2525
     },
     {
       "id": "s0044",
-      "text": "It is not written to resolve debates about power.",
-      "startMs": 161273.0,
-      "endMs": 164164.0,
-      "charStart": 2394,
-      "charEnd": 2443
+      "text": "It is written to deepen my understanding of why human-scale solutions do not always translate cleanly into larger environments.",
+      "startMs": 169087.0,
+      "endMs": 176924.0,
+      "charStart": 2525,
+      "charEnd": 2652
     },
     {
       "id": "s0045",
-      "text": "It is written to deepen my understanding of why human-scale solutions do not always translate cleanly into larger environments.",
-      "startMs": 164164.0,
-      "endMs": 171652.0,
-      "charStart": 2443,
-      "charEnd": 2570
+      "text": "It is written in defense of judgment—not as a technique or formula, but as a practice whose costs are distributed unevenly and whose conditions change as systems grow.",
+      "startMs": 177516.0,
+      "endMs": 188615.0,
+      "charStart": 2654,
+      "charEnd": 2821
     },
     {
       "id": "s0046",
-      "text": "It is written in defense of judgment—not as a technique or formula, but as a practice that becomes more costly, and perhaps more necessary, as systems grow.",
-      "startMs": 171652.0,
-      "endMs": 182148.0,
-      "charStart": 2570,
-      "charEnd": 2726
+      "text": "Structural pressure is real.",
+      "startMs": 189126.0,
+      "endMs": 190937.0,
+      "charStart": 2823,
+      "charEnd": 2851
     },
     {
       "id": "s0047",
-      "text": "Structural pressure is real.",
-      "startMs": 182949.0,
-      "endMs": 184772.0,
-      "charStart": 2730,
-      "charEnd": 2758
+      "text": "Asymmetry is real.",
+      "startMs": 191181.0,
+      "endMs": 192714.0,
+      "charStart": 2852,
+      "charEnd": 2870
     },
     {
       "id": "s0048",
-      "text": "Asymmetry is real.",
-      "startMs": 184923.0,
-      "endMs": 186421.0,
-      "charStart": 2759,
-      "charEnd": 2777
+      "text": "Acceleration is real.",
+      "startMs": 192957.0,
+      "endMs": 194675.0,
+      "charStart": 2871,
+      "charEnd": 2892
     },
     {
       "id": "s0049",
-      "text": "Acceleration is real.",
-      "startMs": 186514.0,
-      "endMs": 188209.0,
-      "charStart": 2778,
-      "charEnd": 2799
+      "text": "But inevitability is a different claim, and one I do not accept.",
+      "startMs": 195117.0,
+      "endMs": 199110.0,
+      "charStart": 2893,
+      "charEnd": 2957
     },
     {
       "id": "s0050",
-      "text": "But inevitability is a different claim, and one I do not accept.",
-      "startMs": 188301.0,
-      "endMs": 192191.0,
-      "charStart": 2800,
-      "charEnd": 2864
+      "text": "Human systems remain contingent on the judgments of the people within them.",
+      "startMs": 199110.0,
+      "endMs": 203592.0,
+      "charStart": 2957,
+      "charEnd": 3032
     },
     {
       "id": "s0051",
-      "text": "Human systems remain contingent on the judgments of the people within them.",
-      "startMs": 192191.0,
-      "endMs": 196301.0,
-      "charStart": 2864,
-      "charEnd": 2939
+      "text": "The question is not whether scale determines our actions, but whether we understand the conditions under which we act.",
+      "startMs": 203592.0,
+      "endMs": 210290.0,
+      "charStart": 3032,
+      "charEnd": 3150
     },
     {
       "id": "s0052",
-      "text": "The question is not whether scale determines our actions, but whether we understand the conditions under which we act.",
-      "startMs": 196301.0,
-      "endMs": 202884.0,
-      "charStart": 2939,
-      "charEnd": 3057
+      "text": "The two invented meal-program settings that recur in the chapters are a way of examining those conditions without pretending that competing obligations have tidy solutions.",
+      "startMs": 210906.0,
+      "endMs": 220995.0,
+      "charStart": 3154,
+      "charEnd": 3326
     },
     {
       "id": "s0053",
-      "text": "This book is my attempt to think more clearly within those conditions.",
-      "startMs": 203592.0,
-      "endMs": 207400.0,
-      "charStart": 3061,
-      "charEnd": 3131
+      "text": "This book is my attempt to think more clearly within them.",
+      "startMs": 221378.0,
+      "endMs": 224489.0,
+      "charStart": 3327,
+      "charEnd": 3385
     }
   ]
 }
