@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-back-matter-other-observers",
+  "generationHash": "sha256:25903a3cb9206d473242947731885f0ee42e3b2aaf42765c2640320ab3fb19c2",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Further Reading — Other Observers",
+      "startMs": 0.0,
+      "endMs": 2635.0,
+      "charStart": 0,
+      "charEnd": 33
+    },
+    {
+      "id": "s0002",
+      "text": "This book is an essay, not a dissertation.",
+      "startMs": 3936.0,
+      "endMs": 6594.0,
+      "charStart": 35,
+      "charEnd": 77
+    },
+    {
+      "id": "s0003",
+      "text": "The chapters ask you to look alongside the author—not to evaluate footnotes.",
+      "startMs": 7036.0,
+      "endMs": 12110.0,
+      "charStart": 78,
+      "charEnd": 154
+    },
+    {
+      "id": "s0004",
+      "text": "For that reason, there are no citations in the body of the text.",
+      "startMs": 12922.0,
+      "endMs": 16974.0,
+      "charStart": 155,
+      "charEnd": 219
+    },
+    {
+      "id": "s0005",
+      "text": "But the conversation about love did not begin with this book, and it will not end here.",
+      "startMs": 17299.0,
+      "endMs": 22222.0,
+      "charStart": 221,
+      "charEnd": 308
+    },
+    {
+      "id": "s0006",
+      "text": "If you would like to keep looking, these observers may be useful companions—not part of the argument, but part of the longer conversation.",
+      "startMs": 22605.0,
+      "endMs": 31324.0,
+      "charStart": 309,
+      "charEnd": 447
+    },
+    {
+      "id": "s0007",
+      "text": "Seeing the world differently",
+      "startMs": 31928.0,
+      "endMs": 33391.0,
+      "charStart": 449,
+      "charEnd": 477
+    },
+    {
+      "id": "s0008",
+      "text": "- Rebecca Solnit — The Faraway Nearby or A Field Guide to Getting Lost — on following questions through observation rather than rushing to conclusions.",
+      "startMs": 33565.0,
+      "endMs": 43573.0,
+      "charStart": 479,
+      "charEnd": 630
+    },
+    {
+      "id": "s0009",
+      "text": "Her work helped shape the observational style of this book more than any single argument about love.",
+      "startMs": 44014.0,
+      "endMs": 50260.0,
+      "charStart": 631,
+      "charEnd": 731
+    },
+    {
+      "id": "s0010",
+      "text": "Recognition before explanation",
+      "startMs": 51374.0,
+      "endMs": 53685.0,
+      "charStart": 733,
+      "charEnd": 763
+    },
+    {
+      "id": "s0011",
+      "text": "- Gerd Gigerenzer — Gut Feelings — on recognizing patterns before we can explain them - Michael Polanyi — Personal Knowledge — on knowing more than we can say - John Vervaeke — Awakening from the Meaning Crisis (lecture series and related work) — on meaning, relevance realization, and participatory knowing.",
+      "startMs": 53859.0,
+      "endMs": 82536.0,
+      "charStart": 765,
+      "charEnd": 1073
+    },
+    {
+      "id": "s0012",
+      "text": "Some of this book's questions about recognition and attention resonate with that territory, even where the paths diverge.",
+      "startMs": 83650.0,
+      "endMs": 91348.0,
+      "charStart": 1074,
+      "charEnd": 1195
+    },
+    {
+      "id": "s0013",
+      "text": "Seeing another person",
+      "startMs": 92648.0,
+      "endMs": 93821.0,
+      "charStart": 1197,
+      "charEnd": 1218
+    },
+    {
+      "id": "s0014",
+      "text": "- Martin Buber — I and Thou — on encounter that treats the other as person, not object",
+      "startMs": 93995.0,
+      "endMs": 102563.0,
+      "charStart": 1220,
+      "charEnd": 1306
+    },
+    {
+      "id": "s0015",
+      "text": "- Iris Murdoch — The Sovereignty of Good — her claim that loving attention is a moral act shaped many of the questions in this book, even where we ultimately take different paths",
+      "startMs": 102737.0,
+      "endMs": 116181.0,
+      "charStart": 1307,
+      "charEnd": 1485
+    },
+    {
+      "id": "s0016",
+      "text": "- Simone Weil — Waiting for God (essays) — on attention as love's prerequisite",
+      "startMs": 116390.0,
+      "endMs": 124773.0,
+      "charStart": 1486,
+      "charEnd": 1564
+    },
+    {
+      "id": "s0017",
+      "text": "Love in ordinary life",
+      "startMs": 125376.0,
+      "endMs": 126828.0,
+      "charStart": 1566,
+      "charEnd": 1587
+    },
+    {
+      "id": "s0018",
+      "text": "- bell hooks — All About Love — on love as practice, not sentiment",
+      "startMs": 126920.0,
+      "endMs": 133689.0,
+      "charStart": 1589,
+      "charEnd": 1655
+    },
+    {
+      "id": "s0019",
+      "text": "- Leo Buscaglia — Love",
+      "startMs": 133863.0,
+      "endMs": 137427.0,
+      "charStart": 1656,
+      "charEnd": 1678
+    },
+    {
+      "id": "s0020",
+      "text": "- Fred Rogers (interviews and writings) — on noticing children, naming feelings, staying present",
+      "startMs": 137543.0,
+      "endMs": 146576.0,
+      "charStart": 1679,
+      "charEnd": 1775
+    },
+    {
+      "id": "s0021",
+      "text": "Attachment, trust, and repair",
+      "startMs": 147691.0,
+      "endMs": 150349.0,
+      "charStart": 1777,
+      "charEnd": 1806
+    },
+    {
+      "id": "s0022",
+      "text": "- John Bowlby — Attachment",
+      "startMs": 150558.0,
+      "endMs": 154064.0,
+      "charStart": 1808,
+      "charEnd": 1834
+    },
+    {
+      "id": "s0023",
+      "text": "- Sue Johnson — Hold Me Tight — on emotional attunement and repair in close relationships",
+      "startMs": 154308.0,
+      "endMs": 162586.0,
+      "charStart": 1835,
+      "charEnd": 1924
+    },
+    {
+      "id": "s0024",
+      "text": "- Brené Brown — Atlas of the Heart — contemporary language for connection, trust, and emotional experience",
+      "startMs": 162865.0,
+      "endMs": 173337.0,
+      "charStart": 1925,
+      "charEnd": 2031
+    },
+    {
+      "id": "s0025",
+      "text": "Meaning, suffering, and what matters",
+      "startMs": 174451.0,
+      "endMs": 177180.0,
+      "charStart": 2033,
+      "charEnd": 2069
+    },
+    {
+      "id": "s0026",
+      "text": "- Viktor Frankl — Man's Search for Meaning — on what remains when explanation fails",
+      "startMs": 177505.0,
+      "endMs": 185574.0,
+      "charStart": 2071,
+      "charEnd": 2154
+    },
+    {
+      "id": "s0027",
+      "text": "- Elisabeth Kübler-Ross — On Death and Dying",
+      "startMs": 185818.0,
+      "endMs": 190856.0,
+      "charStart": 2155,
+      "charEnd": 2199
+    },
+    {
+      "id": "s0028",
+      "text": "Humanity's long conversation",
+      "startMs": 191808.0,
+      "endMs": 193585.0,
+      "charStart": 2201,
+      "charEnd": 2229
+    },
+    {
+      "id": "s0029",
+      "text": "- C.S.",
+      "startMs": 193759.0,
+      "endMs": 195001.0,
+      "charStart": 2231,
+      "charEnd": 2237
+    },
+    {
+      "id": "s0030",
+      "text": "Lewis — The Four Loves — on the many faces of one word - Erich Fromm — The Art of Loving - Paul Tillich — Love, Power, and Justice",
+      "startMs": 195001.0,
+      "endMs": 209154.0,
+      "charStart": 2237,
+      "charEnd": 2367
+    },
+    {
+      "id": "s0031",
+      "text": "Curious readers may also find expanded notes and sources by chapter at after-certainty.com (when available).",
+      "startMs": 210547.0,
+      "endMs": 218871.0,
+      "charStart": 2370,
+      "charEnd": 2478
+    },
+    {
+      "id": "s0032",
+      "text": "Those notes are for readers who want to go deeper—not because the book requires them.",
+      "startMs": 219312.0,
+      "endMs": 224212.0,
+      "charStart": 2479,
+      "charEnd": 2564
+    }
+  ]
+}

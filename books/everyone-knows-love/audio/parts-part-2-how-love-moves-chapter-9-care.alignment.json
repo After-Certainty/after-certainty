@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-9-care",
+  "generationHash": "sha256:7eda2e941ce05ac49256694f5744689952d735ac74a81d1855ecf28556aaffd1",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Care",
+      "startMs": 0.0,
+      "endMs": 650.0,
+      "charStart": 0,
+      "charEnd": 4
+    },
+    {
+      "id": "s0002",
+      "text": "The question is why.",
+      "startMs": 1033.0,
+      "endMs": 3169.0,
+      "charStart": 6,
+      "charEnd": 26
+    },
+    {
+      "id": "s0003",
+      "text": "The last chapter left that question open—not whether seeing, giving, staying, and repairing belong together, but what connects them.",
+      "startMs": 3552.0,
+      "endMs": 13340.0,
+      "charStart": 28,
+      "charEnd": 160
+    },
+    {
+      "id": "s0004",
+      "text": "Why the same movements, aimed at different people, do not land with the same force.",
+      "startMs": 13781.0,
+      "endMs": 18437.0,
+      "charStart": 161,
+      "charEnd": 244
+    },
+    {
+      "id": "s0005",
+      "text": "Why one life can become weight-bearing inside another, while a hundred other lives remain, in some honest sense, outside the door.",
+      "startMs": 18680.0,
+      "endMs": 26227.0,
+      "charStart": 245,
+      "charEnd": 375
+    },
+    {
+      "id": "s0006",
+      "text": "A teenager called home from college on a Wednesday sounding flattened.",
+      "startMs": 26924.0,
+      "endMs": 30593.0,
+      "charStart": 377,
+      "charEnd": 447
+    },
+    {
+      "id": "s0007",
+      "text": "Nothing dramatic—a lab grade, a tired roommate, the ordinary loneliness of a first year that is supposed to be the best time of your life.",
+      "startMs": 31034.0,
+      "endMs": 39242.0,
+      "charStart": 448,
+      "charEnd": 586
+    },
+    {
+      "id": "s0008",
+      "text": "A parent offered the usual things.",
+      "startMs": 39683.0,
+      "endMs": 41692.0,
+      "charStart": 587,
+      "charEnd": 621
+    },
+    {
+      "id": "s0009",
+      "text": "The teenager said yeah.",
+      "startMs": 42017.0,
+      "endMs": 43398.0,
+      "charStart": 622,
+      "charEnd": 645
+    },
+    {
+      "id": "s0010",
+      "text": "They hung up.",
+      "startMs": 43549.0,
+      "endMs": 44327.0,
+      "charStart": 646,
+      "charEnd": 659
+    },
+    {
+      "id": "s0011",
+      "text": "A parent sat at the kitchen table longer than the call had taken.",
+      "startMs": 44710.0,
+      "endMs": 48031.0,
+      "charStart": 661,
+      "charEnd": 726
+    },
+    {
+      "id": "s0012",
+      "text": "His week had entered hers.",
+      "startMs": 48240.0,
+      "endMs": 49900.0,
+      "charStart": 728,
+      "charEnd": 754
+    },
+    {
+      "id": "s0013",
+      "text": "Not humanity in general.",
+      "startMs": 50051.0,
+      "endMs": 51537.0,
+      "charStart": 756,
+      "charEnd": 780
+    },
+    {
+      "id": "s0014",
+      "text": "Him.",
+      "startMs": 51688.0,
+      "endMs": 52199.0,
+      "charStart": 781,
+      "charEnd": 785
+    },
+    {
+      "id": "s0015",
+      "text": "Why this person",
+      "startMs": 52803.0,
+      "endMs": 54033.0,
+      "charStart": 787,
+      "charEnd": 802
+    },
+    {
+      "id": "s0016",
+      "text": "That is the part no one can explain cleanly.",
+      "startMs": 54846.0,
+      "endMs": 58062.0,
+      "charStart": 804,
+      "charEnd": 848
+    },
+    {
+      "id": "s0017",
+      "text": "Why him?",
+      "startMs": 58236.0,
+      "endMs": 59107.0,
+      "charStart": 850,
+      "charEnd": 858
+    },
+    {
+      "id": "s0018",
+      "text": "You have read about other people's children with sympathy.",
+      "startMs": 59351.0,
+      "endMs": 62021.0,
+      "charStart": 860,
+      "charEnd": 918
+    },
+    {
+      "id": "s0019",
+      "text": "You have felt sad for strangers on the news.",
+      "startMs": 62137.0,
+      "endMs": 64621.0,
+      "charStart": 919,
+      "charEnd": 963
+    },
+    {
+      "id": "s0020",
+      "text": "You have wished acquaintances well and meant it.",
+      "startMs": 65434.0,
+      "endMs": 68174.0,
+      "charStart": 964,
+      "charEnd": 1012
+    },
+    {
+      "id": "s0021",
+      "text": "None of that is false.",
+      "startMs": 68615.0,
+      "endMs": 69788.0,
+      "charStart": 1013,
+      "charEnd": 1035
+    },
+    {
+      "id": "s0022",
+      "text": "It is also not the same.",
+      "startMs": 70485.0,
+      "endMs": 72307.0,
+      "charStart": 1037,
+      "charEnd": 1061
+    },
+    {
+      "id": "s0023",
+      "text": "When their child's week goes badly, a parent's own week changes shape.",
+      "startMs": 73120.0,
+      "endMs": 77613.0,
+      "charStart": 1063,
+      "charEnd": 1133
+    },
+    {
+      "id": "s0024",
+      "text": "Not because they decide to let it.",
+      "startMs": 77938.0,
+      "endMs": 79738.0,
+      "charStart": 1134,
+      "charEnd": 1168
+    },
+    {
+      "id": "s0025",
+      "text": "Because something in them has already rearranged around his voice.",
+      "startMs": 79947.0,
+      "endMs": 83360.0,
+      "charStart": 1169,
+      "charEnd": 1235
+    },
+    {
+      "id": "s0026",
+      "text": "A teacher they have never met gives him a grade they resent on his behalf.",
+      "startMs": 84172.0,
+      "endMs": 87771.0,
+      "charStart": 1236,
+      "charEnd": 1310
+    },
+    {
+      "id": "s0027",
+      "text": "A roommate they have never met becomes, for an hour, someone they are quietly arguing with in their head.",
+      "startMs": 88468.0,
+      "endMs": 93878.0,
+      "charStart": 1311,
+      "charEnd": 1416
+    },
+    {
+      "id": "s0028",
+      "text": "When a different young person has a bad week—someone else's child, someone you like but do not carry—the news lands differently.",
+      "startMs": 94389.0,
+      "endMs": 101773.0,
+      "charStart": 1418,
+      "charEnd": 1546
+    },
+    {
+      "id": "s0029",
+      "text": "You hope they are all right.",
+      "startMs": 102214.0,
+      "endMs": 103642.0,
+      "charStart": 1547,
+      "charEnd": 1575
+    },
+    {
+      "id": "s0030",
+      "text": "You may even pray for them.",
+      "startMs": 104083.0,
+      "endMs": 105442.0,
+      "charStart": 1576,
+      "charEnd": 1603
+    },
+    {
+      "id": "s0031",
+      "text": "Then you make dinner.",
+      "startMs": 105825.0,
+      "endMs": 106858.0,
+      "charStart": 1604,
+      "charEnd": 1625
+    },
+    {
+      "id": "s0032",
+      "text": "That distance is not something to be proud of.",
+      "startMs": 107241.0,
+      "endMs": 109726.0,
+      "charStart": 1627,
+      "charEnd": 1673
+    },
+    {
+      "id": "s0033",
+      "text": "It is not always something to be ashamed of either.",
+      "startMs": 110051.0,
+      "endMs": 112466.0,
+      "charStart": 1674,
+      "charEnd": 1725
+    },
+    {
+      "id": "s0034",
+      "text": "It is the truth about how this works between people.",
+      "startMs": 113279.0,
+      "endMs": 115984.0,
+      "charStart": 1726,
+      "charEnd": 1778
+    },
+    {
+      "id": "s0035",
+      "text": "Why this person?",
+      "startMs": 116425.0,
+      "endMs": 117725.0,
+      "charStart": 1780,
+      "charEnd": 1796
+    },
+    {
+      "id": "s0036",
+      "text": "Why does a parent's Sunday call stay with them in a way a pleasant conversation with a colleague does not?",
+      "startMs": 118329.0,
+      "endMs": 124030.0,
+      "charStart": 1798,
+      "charEnd": 1904
+    },
+    {
+      "id": "s0037",
+      "text": "Why does a partner's bad morning become their bad morning before they have exchanged more than a look?",
+      "startMs": 124633.0,
+      "endMs": 129812.0,
+      "charStart": 1906,
+      "charEnd": 2008
+    },
+    {
+      "id": "s0038",
+      "text": "Why does one friend's silence settle in the house like a change of pressure, while another friend's silence might not register at all until the next time they meet?",
+      "startMs": 130195.0,
+      "endMs": 138299.0,
+      "charStart": 2010,
+      "charEnd": 2174
+    },
+    {
+      "id": "s0039",
+      "text": "You have your own list.",
+      "startMs": 138577.0,
+      "endMs": 139854.0,
+      "charStart": 2176,
+      "charEnd": 2199
+    },
+    {
+      "id": "s0040",
+      "text": "A child.",
+      "startMs": 139970.0,
+      "endMs": 140713.0,
+      "charStart": 2200,
+      "charEnd": 2208
+    },
+    {
+      "id": "s0041",
+      "text": "A parent.",
+      "startMs": 140760.0,
+      "endMs": 141503.0,
+      "charStart": 2209,
+      "charEnd": 2218
+    },
+    {
+      "id": "s0042",
+      "text": "A spouse.",
+      "startMs": 141526.0,
+      "endMs": 142292.0,
+      "charStart": 2219,
+      "charEnd": 2228
+    },
+    {
+      "id": "s0043",
+      "text": "A friend who has become, without ceremony, part of your inner furniture.",
+      "startMs": 142501.0,
+      "endMs": 146449.0,
+      "charStart": 2229,
+      "charEnd": 2301
+    },
+    {
+      "id": "s0044",
+      "text": "Someone whose good news you celebrate before you have heard the details.",
+      "startMs": 146692.0,
+      "endMs": 149966.0,
+      "charStart": 2302,
+      "charEnd": 2374
+    },
+    {
+      "id": "s0045",
+      "text": "Someone whose pain you do not merely understand—you feel it in the body, as if the day itself has grown a new nerve.",
+      "startMs": 150141.0,
+      "endMs": 156608.0,
+      "charStart": 2375,
+      "charEnd": 2491
+    },
+    {
+      "id": "s0046",
+      "text": "We have spent four chapters watching people answer one another's lives.",
+      "startMs": 156851.0,
+      "endMs": 160741.0,
+      "charStart": 2493,
+      "charEnd": 2564
+    },
+    {
+      "id": "s0047",
+      "text": "The stranger question is why only some lives become answerable.",
+      "startMs": 160950.0,
+      "endMs": 164746.0,
+      "charStart": 2566,
+      "charEnd": 2629
+    },
+    {
+      "id": "s0048",
+      "text": "When a life enters yours",
+      "startMs": 165071.0,
+      "endMs": 166476.0,
+      "charStart": 2631,
+      "charEnd": 2655
+    },
+    {
+      "id": "s0049",
+      "text": "There is a difference between knowing about someone's trouble and carrying it.",
+      "startMs": 166720.0,
+      "endMs": 170667.0,
+      "charStart": 2657,
+      "charEnd": 2735
+    },
+    {
+      "id": "s0050",
+      "text": "You can hear that a person lost a job and feel appropriate concern.",
+      "startMs": 171108.0,
+      "endMs": 174928.0,
+      "charStart": 2737,
+      "charEnd": 2804
+    },
+    {
+      "id": "s0051",
+      "text": "You can also hear that your sister lost a job and find yourself staring at the ceiling at midnight, rehearsing conversations you may never have, angry at an employer you have never met.",
+      "startMs": 175253.0,
+      "endMs": 185064.0,
+      "charStart": 2805,
+      "charEnd": 2990
+    },
+    {
+      "id": "s0052",
+      "text": "Same fact.",
+      "startMs": 185238.0,
+      "endMs": 185993.0,
+      "charStart": 2992,
+      "charEnd": 3002
+    },
+    {
+      "id": "s0053",
+      "text": "Different weight.",
+      "startMs": 186167.0,
+      "endMs": 186945.0,
+      "charStart": 3003,
+      "charEnd": 3020
+    },
+    {
+      "id": "s0054",
+      "text": "Their good week improves yours—not always visibly, not always fairly, but often enough that you recognize the pattern.",
+      "startMs": 187154.0,
+      "endMs": 193864.0,
+      "charStart": 3022,
+      "charEnd": 3140
+    },
+    {
+      "id": "s0055",
+      "text": "Their good day can brighten your kitchen without announcement.",
+      "startMs": 194108.0,
+      "endMs": 197127.0,
+      "charStart": 3141,
+      "charEnd": 3203
+    },
+    {
+      "id": "s0056",
+      "text": "Their hard season can make your own pleasures feel slightly indecent, as if joy needed permission while someone you love is struggling.",
+      "startMs": 197510.0,
+      "endMs": 205137.0,
+      "charStart": 3204,
+      "charEnd": 3339
+    },
+    {
+      "id": "s0057",
+      "text": "Their pain is not merely information—it is weight.",
+      "startMs": 205521.0,
+      "endMs": 208957.0,
+      "charStart": 3341,
+      "charEnd": 3391
+    },
+    {
+      "id": "s0058",
+      "text": "I do not know how that happens.",
+      "startMs": 209561.0,
+      "endMs": 211209.0,
+      "charStart": 3393,
+      "charEnd": 3424
+    },
+    {
+      "id": "s0059",
+      "text": "I only know that once it has happened, the four movements we have been watching make a different kind of sense.",
+      "startMs": 211906.0,
+      "endMs": 217606.0,
+      "charStart": 3425,
+      "charEnd": 3536
+    },
+    {
+      "id": "s0060",
+      "text": "You see that person more clearly.",
+      "startMs": 218117.0,
+      "endMs": 219882.0,
+      "charStart": 3537,
+      "charEnd": 3570
+    },
+    {
+      "id": "s0061",
+      "text": "You spend for them.",
+      "startMs": 220091.0,
+      "endMs": 221159.0,
+      "charStart": 3571,
+      "charEnd": 3590
+    },
+    {
+      "id": "s0062",
+      "text": "You stay.",
+      "startMs": 221484.0,
+      "endMs": 222192.0,
+      "charStart": 3591,
+      "charEnd": 3600
+    },
+    {
+      "id": "s0063",
+      "text": "You turn back after harm.",
+      "startMs": 222471.0,
+      "endMs": 223945.0,
+      "charStart": 3601,
+      "charEnd": 3626
+    },
+    {
+      "id": "s0064",
+      "text": "You are answering a life that has already entered yours.",
+      "startMs": 224224.0,
+      "endMs": 227045.0,
+      "charStart": 3627,
+      "charEnd": 3683
+    },
+    {
+      "id": "s0065",
+      "text": "But none of those movements explains the prior mystery.",
+      "startMs": 227370.0,
+      "endMs": 230168.0,
+      "charStart": 3685,
+      "charEnd": 3740
+    },
+    {
+      "id": "s0066",
+      "text": "Why did that life enter at all?",
+      "startMs": 230319.0,
+      "endMs": 232397.0,
+      "charStart": 3742,
+      "charEnd": 3773
+    },
+    {
+      "id": "s0067",
+      "text": "A word we use anyway",
+      "startMs": 233094.0,
+      "endMs": 234382.0,
+      "charStart": 3775,
+      "charEnd": 3795
+    },
+    {
+      "id": "s0068",
+      "text": "We reach for a word anyway, and the one we use most often is care—I care about you, Take care, Who will care for him?",
+      "startMs": 234766.0,
+      "endMs": 242045.0,
+      "charStart": 3797,
+      "charEnd": 3914
+    },
+    {
+      "id": "s0069",
+      "text": "We say these sentences constantly and rarely pause to ask what we mean.",
+      "startMs": 242429.0,
+      "endMs": 246422.0,
+      "charStart": 3915,
+      "charEnd": 3986
+    },
+    {
+      "id": "s0070",
+      "text": "I am not sure anyone can define care without lying a little.",
+      "startMs": 246933.0,
+      "endMs": 250196.0,
+      "charStart": 3988,
+      "charEnd": 4048
+    },
+    {
+      "id": "s0071",
+      "text": "You know it when you see it—or when you feel its absence.",
+      "startMs": 250579.0,
+      "endMs": 253702.0,
+      "charStart": 4049,
+      "charEnd": 4106
+    },
+    {
+      "id": "s0072",
+      "text": "You know the difference between a person who is managing you and a person who has noticed that your week went wrong.",
+      "startMs": 254085.0,
+      "endMs": 259390.0,
+      "charStart": 4107,
+      "charEnd": 4223
+    },
+    {
+      "id": "s0073",
+      "text": "You know what it feels like when another person's good or trouble begins to change the shape of your own choices—not instead of your life, but inside it.",
+      "startMs": 259715.0,
+      "endMs": 267982.0,
+      "charStart": 4224,
+      "charEnd": 4377
+    },
+    {
+      "id": "s0074",
+      "text": "Maybe that is care, or maybe it is only one face of something larger we keep calling love.",
+      "startMs": 268365.0,
+      "endMs": 273531.0,
+      "charStart": 4379,
+      "charEnd": 4469
+    },
+    {
+      "id": "s0075",
+      "text": "I do not know.",
+      "startMs": 273740.0,
+      "endMs": 274460.0,
+      "charStart": 4470,
+      "charEnd": 4484
+    },
+    {
+      "id": "s0076",
+      "text": "What we know is more specific and less dignified: certain people have become non-optional inside your life.",
+      "startMs": 274785.0,
+      "endMs": 281205.0,
+      "charStart": 4486,
+      "charEnd": 4593
+    },
+    {
+      "id": "s0077",
+      "text": "Not because you chose wisely every time.",
+      "startMs": 281588.0,
+      "endMs": 283643.0,
+      "charStart": 4594,
+      "charEnd": 4634
+    },
+    {
+      "id": "s0078",
+      "text": "Not because you are especially good.",
+      "startMs": 283817.0,
+      "endMs": 285652.0,
+      "charStart": 4635,
+      "charEnd": 4671
+    },
+    {
+      "id": "s0079",
+      "text": "Because something happened—slowly, suddenly, through years or through one true conversation—and now their existence is part of yours.",
+      "startMs": 286349.0,
+      "endMs": 295463.0,
+      "charStart": 4672,
+      "charEnd": 4805
+    },
+    {
+      "id": "s0080",
+      "text": "Perhaps we should leave the word there a while—not as an answer, but as a placeholder for a mystery we have not earned the right to solve.",
+      "startMs": 296159.0,
+      "endMs": 303833.0,
+      "charStart": 4807,
+      "charEnd": 4945
+    },
+    {
+      "id": "s0081",
+      "text": "What we recognize anyway",
+      "startMs": 304217.0,
+      "endMs": 305482.0,
+      "charStart": 4947,
+      "charEnd": 4971
+    },
+    {
+      "id": "s0082",
+      "text": "Even without a definition, we recognize the counterfeits—the relative who asks after your health so they can deliver a lecture; the partner whose concern arrives with conditions; the friend who says I care and never returns the call; the parent whose attention feels like surveillance.",
+      "startMs": 305923.0,
+      "endMs": 321841.0,
+      "charStart": 4973,
+      "charEnd": 5258
+    },
+    {
+      "id": "s0083",
+      "text": "We learned that by looking—the same gesture, different stories underneath.",
+      "startMs": 322351.0,
+      "endMs": 326357.0,
+      "charStart": 5259,
+      "charEnd": 5333
+    },
+    {
+      "id": "s0084",
+      "text": "The question stays",
+      "startMs": 326961.0,
+      "endMs": 327866.0,
+      "charStart": 5335,
+      "charEnd": 5353
+    },
+    {
+      "id": "s0085",
+      "text": "I do not know where particularity comes from, or why attachment chooses the people it chooses.",
+      "startMs": 327924.0,
+      "endMs": 333741.0,
+      "charStart": 5355,
+      "charEnd": 5449
+    },
+    {
+      "id": "s0086",
+      "text": "I know only that the mystery is not abstract—it arrives on a Wednesday phone call, sits at the kitchen table after you hang up, and asks, quietly, why this person, and not only people in general.",
+      "startMs": 334182.0,
+      "endMs": 346071.0,
+      "charStart": 5450,
+      "charEnd": 5645
+    },
+    {
+      "id": "s0087",
+      "text": "It may be enough to stay with that strangeness: another person's life can enter your own.",
+      "startMs": 346768.0,
+      "endMs": 351307.0,
+      "charStart": 5647,
+      "charEnd": 5736
+    },
+    {
+      "id": "s0088",
+      "text": "You rarely know why.",
+      "startMs": 351911.0,
+      "endMs": 353211.0,
+      "charStart": 5737,
+      "charEnd": 5757
+    },
+    {
+      "id": "s0089",
+      "text": "You answer anyway.",
+      "startMs": 353385.0,
+      "endMs": 354616.0,
+      "charStart": 5758,
+      "charEnd": 5776
+    }
+  ]
+}

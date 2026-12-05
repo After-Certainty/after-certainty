@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-18-friendship",
+  "generationHash": "sha256:97acd65ab0286477f8cba86422c63412f97618951ef227ff978e09d141fd51bc",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Friendship",
+      "startMs": 0.0,
+      "endMs": 650.0,
+      "charStart": 0,
+      "charEnd": 10
+    },
+    {
+      "id": "s0002",
+      "text": "A woman ran into someone she had not seen in years at the grocery store.",
+      "startMs": 975.0,
+      "endMs": 4876.0,
+      "charStart": 12,
+      "charEnd": 84
+    },
+    {
+      "id": "s0003",
+      "text": "They had been close once—long talks, shared crises, the easy shorthand of people who had watched each other's lives change shape.",
+      "startMs": 5201.0,
+      "endMs": 13607.0,
+      "charStart": 86,
+      "charEnd": 215
+    },
+    {
+      "id": "s0004",
+      "text": "Then work, then distance, then the slow drift that no one announces.",
+      "startMs": 14210.0,
+      "endMs": 19957.0,
+      "charStart": 216,
+      "charEnd": 284
+    },
+    {
+      "id": "s0005",
+      "text": "Each of them had meant to call.",
+      "startMs": 20468.0,
+      "endMs": 22152.0,
+      "charStart": 285,
+      "charEnd": 316
+    },
+    {
+      "id": "s0006",
+      "text": "Each had felt, at odd moments, a small shame about not calling.",
+      "startMs": 22755.0,
+      "endMs": 27155.0,
+      "charStart": 317,
+      "charEnd": 380
+    },
+    {
+      "id": "s0007",
+      "text": "In the cereal aisle they stopped, awkward at first, then one of them laughed and said, \"This is ridiculous.",
+      "startMs": 27968.0,
+      "endMs": 35143.0,
+      "charStart": 382,
+      "charEnd": 489
+    },
+    {
+      "id": "s0008",
+      "text": "We're doing the thing where we pretend we weren't important to each other.\"",
+      "startMs": 35352.0,
+      "endMs": 39055.0,
+      "charStart": 490,
+      "charEnd": 565
+    },
+    {
+      "id": "s0009",
+      "text": "They talked for twenty minutes beside the carts.",
+      "startMs": 39868.0,
+      "endMs": 42434.0,
+      "charStart": 567,
+      "charEnd": 615
+    },
+    {
+      "id": "s0010",
+      "text": "Not about everything they had missed—there was too much for that—but about enough.",
+      "startMs": 42875.0,
+      "endMs": 47810.0,
+      "charStart": 616,
+      "charEnd": 698
+    },
+    {
+      "id": "s0011",
+      "text": "A hard month at work.",
+      "startMs": 48506.0,
+      "endMs": 50062.0,
+      "charStart": 699,
+      "charEnd": 720
+    },
+    {
+      "id": "s0012",
+      "text": "A parent's health scare.",
+      "startMs": 50236.0,
+      "endMs": 51664.0,
+      "charStart": 721,
+      "charEnd": 745
+    },
+    {
+      "id": "s0013",
+      "text": "The ordinary weather of lives that had kept moving while the friendship sat quietly in the background, still there, still real, still waiting to be picked up.",
+      "startMs": 51873.0,
+      "endMs": 61149.0,
+      "charStart": 746,
+      "charEnd": 904
+    },
+    {
+      "id": "s0014",
+      "text": "Nothing was repaired because nothing had exactly broken.",
+      "startMs": 61533.0,
+      "endMs": 64656.0,
+      "charStart": 906,
+      "charEnd": 962
+    },
+    {
+      "id": "s0015",
+      "text": "Something was simply resumed.",
+      "startMs": 64981.0,
+      "endMs": 66688.0,
+      "charStart": 963,
+      "charEnd": 992
+    },
+    {
+      "id": "s0016",
+      "text": "That was friendship, or something close enough that most of us recognize it: how often a bond can survive interruption without demanding explanation.",
+      "startMs": 67129.0,
+      "endMs": 75616.0,
+      "charStart": 994,
+      "charEnd": 1143
+    },
+    {
+      "id": "s0017",
+      "text": "A marriage can hold this resumption too—not only friends beside the cereal aisle.",
+      "startMs": 76312.0,
+      "endMs": 81060.0,
+      "charStart": 1144,
+      "charEnd": 1225
+    },
+    {
+      "id": "s0018",
+      "text": "Welcome back",
+      "startMs": 82012.0,
+      "endMs": 82872.0,
+      "charStart": 1227,
+      "charEnd": 1239
+    },
+    {
+      "id": "s0019",
+      "text": "How can two people stop talking for years and still feel like friends?",
+      "startMs": 84172.0,
+      "endMs": 88456.0,
+      "charStart": 1241,
+      "charEnd": 1311
+    },
+    {
+      "id": "s0020",
+      "text": "Life happens.",
+      "startMs": 88897.0,
+      "endMs": 90058.0,
+      "charStart": 1313,
+      "charEnd": 1326
+    },
+    {
+      "id": "s0021",
+      "text": "Children happen.",
+      "startMs": 90337.0,
+      "endMs": 91626.0,
+      "charStart": 1327,
+      "charEnd": 1343
+    },
+    {
+      "id": "s0022",
+      "text": "Jobs happen.",
+      "startMs": 91951.0,
+      "endMs": 92984.0,
+      "charStart": 1344,
+      "charEnd": 1356
+    },
+    {
+      "id": "s0023",
+      "text": "Moves happen.",
+      "startMs": 93228.0,
+      "endMs": 94249.0,
+      "charStart": 1357,
+      "charEnd": 1370
+    },
+    {
+      "id": "s0024",
+      "text": "Years happen.",
+      "startMs": 94493.0,
+      "endMs": 95585.0,
+      "charStart": 1371,
+      "charEnd": 1384
+    },
+    {
+      "id": "s0025",
+      "text": "And somehow real friendship often says Welcome back instead of Where have you been?",
+      "startMs": 96026.0,
+      "endMs": 101598.0,
+      "charStart": 1385,
+      "charEnd": 1468
+    },
+    {
+      "id": "s0026",
+      "text": "The college roommate you have not seen since graduation.",
+      "startMs": 102039.0,
+      "endMs": 105093.0,
+      "charStart": 1470,
+      "charEnd": 1526
+    },
+    {
+      "id": "s0027",
+      "text": "The coworker from another city.",
+      "startMs": 105244.0,
+      "endMs": 107113.0,
+      "charStart": 1527,
+      "charEnd": 1558
+    },
+    {
+      "id": "s0028",
+      "text": "The person you kayak with once a summer.",
+      "startMs": 107264.0,
+      "endMs": 110027.0,
+      "charStart": 1559,
+      "charEnd": 1599
+    },
+    {
+      "id": "s0029",
+      "text": "Two friends in their eighties who meet for coffee every Thursday—not because they have much news, but because forty years of Thursdays have made the ritual easier than explaining why they still need it.",
+      "startMs": 110236.0,
+      "endMs": 121462.0,
+      "charStart": 1600,
+      "charEnd": 1802
+    },
+    {
+      "id": "s0030",
+      "text": "They know how each other takes sugar.",
+      "startMs": 121845.0,
+      "endMs": 124063.0,
+      "charStart": 1803,
+      "charEnd": 1840
+    },
+    {
+      "id": "s0031",
+      "text": "They know which pauses mean grief and which mean arthritis.",
+      "startMs": 124342.0,
+      "endMs": 127952.0,
+      "charStart": 1841,
+      "charEnd": 1900
+    },
+    {
+      "id": "s0032",
+      "text": "The friendship has outlasted almost everyone else they used to call.",
+      "startMs": 128126.0,
+      "endMs": 131958.0,
+      "charStart": 1901,
+      "charEnd": 1969
+    },
+    {
+      "id": "s0033",
+      "text": "You start talking—and within minutes you are back.",
+      "startMs": 132655.0,
+      "endMs": 135952.0,
+      "charStart": 1971,
+      "charEnd": 2021
+    },
+    {
+      "id": "s0034",
+      "text": "Not because nothing changed.",
+      "startMs": 136335.0,
+      "endMs": 137995.0,
+      "charStart": 2022,
+      "charEnd": 2050
+    },
+    {
+      "id": "s0035",
+      "text": "Because the bond was built to tolerate drift.",
+      "startMs": 138274.0,
+      "endMs": 141455.0,
+      "charStart": 2051,
+      "charEnd": 2096
+    },
+    {
+      "id": "s0036",
+      "text": "You have seen other relationships ask for more after long silence.",
+      "startMs": 142152.0,
+      "endMs": 146006.0,
+      "charStart": 2098,
+      "charEnd": 2164
+    },
+    {
+      "id": "s0037",
+      "text": "Friendship, at its best, can sometimes pick up where it left off—the bond sitting quietly in the background for seasons, still waiting beside the cereal aisle.",
+      "startMs": 146610.0,
+      "endMs": 156176.0,
+      "charStart": 2165,
+      "charEnd": 2324
+    },
+    {
+      "id": "s0038",
+      "text": "When you pick it back up",
+      "startMs": 156989.0,
+      "endMs": 158069.0,
+      "charStart": 2326,
+      "charEnd": 2350
+    },
+    {
+      "id": "s0039",
+      "text": "Someone says three words at the reunion and both of you laugh while everyone else waits for the punch line.",
+      "startMs": 158278.0,
+      "endMs": 163757.0,
+      "charStart": 2352,
+      "charEnd": 2459
+    },
+    {
+      "id": "s0040",
+      "text": "Half-finished stories.",
+      "startMs": 164198.0,
+      "endMs": 165731.0,
+      "charStart": 2460,
+      "charEnd": 2482
+    },
+    {
+      "id": "s0041",
+      "text": "Nicknames from a summer nobody else remembers.",
+      "startMs": 166114.0,
+      "endMs": 168877.0,
+      "charStart": 2483,
+      "charEnd": 2529
+    },
+    {
+      "id": "s0042",
+      "text": "Words that only mean something inside that friendship—you built a small world together, and twenty minutes beside the carts is enough to step back inside it.",
+      "startMs": 169260.0,
+      "endMs": 179013.0,
+      "charStart": 2530,
+      "charEnd": 2687
+    },
+    {
+      "id": "s0043",
+      "text": "When friendship deepens",
+      "startMs": 180127.0,
+      "endMs": 181590.0,
+      "charStart": 2689,
+      "charEnd": 2712
+    },
+    {
+      "id": "s0044",
+      "text": "When friendship deepens, you remember what your friend is actually facing—not only the version they post or the version they offer in public.",
+      "startMs": 182287.0,
+      "endMs": 190077.0,
+      "charStart": 2714,
+      "charEnd": 2855
+    },
+    {
+      "id": "s0045",
+      "text": "You return the call late but you return it.",
+      "startMs": 190402.0,
+      "endMs": 192922.0,
+      "charStart": 2856,
+      "charEnd": 2899
+    },
+    {
+      "id": "s0046",
+      "text": "You keep a confidence.",
+      "startMs": 193200.0,
+      "endMs": 194593.0,
+      "charStart": 2900,
+      "charEnd": 2922
+    },
+    {
+      "id": "s0047",
+      "text": "You tell the truth without using it as a weapon.",
+      "startMs": 194802.0,
+      "endMs": 197357.0,
+      "charStart": 2923,
+      "charEnd": 2971
+    },
+    {
+      "id": "s0048",
+      "text": "You show up when showing up is inconvenient, without keeping score.",
+      "startMs": 197798.0,
+      "endMs": 201699.0,
+      "charStart": 2972,
+      "charEnd": 3039
+    },
+    {
+      "id": "s0049",
+      "text": "Get in here at the door after too many months away—no lecture, no inventory of absence, just the door held open.",
+      "startMs": 202024.0,
+      "endMs": 209547.0,
+      "charStart": 3041,
+      "charEnd": 3153
+    },
+    {
+      "id": "s0050",
+      "text": "One person may carry more for a season.",
+      "startMs": 210058.0,
+      "endMs": 212275.0,
+      "charStart": 3154,
+      "charEnd": 3193
+    },
+    {
+      "id": "s0051",
+      "text": "Another season may reverse that.",
+      "startMs": 212600.0,
+      "endMs": 214806.0,
+      "charStart": 3194,
+      "charEnd": 3226
+    },
+    {
+      "id": "s0052",
+      "text": "When friendship thins",
+      "startMs": 215921.0,
+      "endMs": 217210.0,
+      "charStart": 3228,
+      "charEnd": 3249
+    },
+    {
+      "id": "s0053",
+      "text": "Friendships can also become performative, competitive, or conditional—the friend who is excellent in crisis and absent in ordinary weather, the friend who keeps score, the friend whose loyalty arrives with expectations attached, the friend who wants the version of you that is easy to admire.",
+      "startMs": 217593.0,
+      "endMs": 235426.0,
+      "charStart": 3251,
+      "charEnd": 3543
+    },
+    {
+      "id": "s0054",
+      "text": "The same gestures can come from generosity or strategy.",
+      "startMs": 236238.0,
+      "endMs": 239895.0,
+      "charStart": 3544,
+      "charEnd": 3599
+    },
+    {
+      "id": "s0055",
+      "text": "The difference is not always visible from outside.",
+      "startMs": 240278.0,
+      "endMs": 243205.0,
+      "charStart": 3600,
+      "charEnd": 3650
+    },
+    {
+      "id": "s0056",
+      "text": "It is often felt from within.",
+      "startMs": 243414.0,
+      "endMs": 245225.0,
+      "charStart": 3651,
+      "charEnd": 3680
+    },
+    {
+      "id": "s0057",
+      "text": "You may have had a friendship that deepened your life without becoming central, and another that became central without ever becoming simple.",
+      "startMs": 245608.0,
+      "endMs": 253630.0,
+      "charStart": 3682,
+      "charEnd": 3823
+    },
+    {
+      "id": "s0058",
+      "text": "Both can be real.",
+      "startMs": 254071.0,
+      "endMs": 255221.0,
+      "charStart": 3824,
+      "charEnd": 3841
+    },
+    {
+      "id": "s0059",
+      "text": "Both can matter.",
+      "startMs": 255546.0,
+      "endMs": 256707.0,
+      "charStart": 3842,
+      "charEnd": 3858
+    },
+    {
+      "id": "s0060",
+      "text": "You cannot fully explain why one friendship becomes indispensable and another remains pleasant.",
+      "startMs": 257032.0,
+      "endMs": 262861.0,
+      "charStart": 3859,
+      "charEnd": 3954
+    },
+    {
+      "id": "s0061",
+      "text": "You can only notice what happens when someone says Want to grab coffee? after years of not calling—and the answer is yes without a trial.",
+      "startMs": 263557.0,
+      "endMs": 272125.0,
+      "charStart": 3955,
+      "charEnd": 4092
+    },
+    {
+      "id": "s0062",
+      "text": "This voice, this shorthand",
+      "startMs": 272938.0,
+      "endMs": 274831.0,
+      "charStart": 4094,
+      "charEnd": 4120
+    },
+    {
+      "id": "s0063",
+      "text": "None of this explains why you became friends with this person rather than the person beside them in the cereal aisle.",
+      "startMs": 275527.0,
+      "endMs": 281774.0,
+      "charStart": 4122,
+      "charEnd": 4239
+    },
+    {
+      "id": "s0064",
+      "text": "Friendship lives inside particularity—this voice, this willingness to resume after drift, this twenty minutes beside the carts that felt, for a moment, like coming home.",
+      "startMs": 282726.0,
+      "endMs": 295020.0,
+      "charStart": 4240,
+      "charEnd": 4409
+    },
+    {
+      "id": "s0065",
+      "text": "Some friendships cannot survive long silence; others simply wait, and pick up again when someone says Want to grab coffee?",
+      "startMs": 295404.0,
+      "endMs": 303484.0,
+      "charStart": 4410,
+      "charEnd": 4532
+    }
+  ]
+}

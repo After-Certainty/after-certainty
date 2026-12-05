@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-15-the-self-within-love",
+  "generationHash": "sha256:7bc94dc216a7e13939c225714ec991078f6acc073eb9166f67f86ae12fedc78a",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "The Self Within Love",
+      "startMs": 0.0,
+      "endMs": 1765.0,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "id": "s0002",
+      "text": "Someone realized one spring that they could not remember the last time they had done something alone without feeling guilty about it.",
+      "startMs": 2880.0,
+      "endMs": 9718.0,
+      "charStart": 22,
+      "charEnd": 155
+    },
+    {
+      "id": "s0003",
+      "text": "Not a dramatic breakdown.",
+      "startMs": 10530.0,
+      "endMs": 12225.0,
+      "charStart": 157,
+      "charEnd": 182
+    },
+    {
+      "id": "s0004",
+      "text": "The quieter kind—always available, always useful, always answering someone else's text before they had finished a thought of their own.",
+      "startMs": 12666.0,
+      "endMs": 20747.0,
+      "charStart": 183,
+      "charEnd": 318
+    },
+    {
+      "id": "s0005",
+      "text": "They loved the people they loved.",
+      "startMs": 21026.0,
+      "endMs": 22977.0,
+      "charStart": 319,
+      "charEnd": 352
+    },
+    {
+      "id": "s0006",
+      "text": "They were not disappearing in any way dramatic enough to name.",
+      "startMs": 23360.0,
+      "endMs": 26982.0,
+      "charStart": 353,
+      "charEnd": 415
+    },
+    {
+      "id": "s0007",
+      "text": "They were simply becoming thin inside their own life.",
+      "startMs": 27156.0,
+      "endMs": 30523.0,
+      "charStart": 416,
+      "charEnd": 469
+    },
+    {
+      "id": "s0008",
+      "text": "There is a feeling many people recognize—the parent who has become only a parent, the partner who has become only a caretaker, the friend who is excellent in everyone else's crisis and vague in their own, the grown child who still orbits the family weather and calls it devotion, the person who gives beautifully and cannot receive.",
+      "startMs": 30802.0,
+      "endMs": 54242.0,
+      "charStart": 471,
+      "charEnd": 803
+    },
+    {
+      "id": "s0009",
+      "text": "Sometimes the person who answers every text before finishing a thought of their own learned that reflex when someone in the house really needed reaching—not wrong then, but the need has changed and the habit has not.",
+      "startMs": 55357.0,
+      "endMs": 69324.0,
+      "charStart": 805,
+      "charEnd": 1021
+    },
+    {
+      "id": "s0010",
+      "text": "What once protected can begin to organize someone else's day without asking.",
+      "startMs": 70136.0,
+      "endMs": 74804.0,
+      "charStart": 1022,
+      "charEnd": 1098
+    },
+    {
+      "id": "s0011",
+      "text": "None of this means love is absent.",
+      "startMs": 75500.0,
+      "endMs": 77660.0,
+      "charStart": 1100,
+      "charEnd": 1134
+    },
+    {
+      "id": "s0012",
+      "text": "Often it means love has been real for so long that the self doing the loving has gone quiet.",
+      "startMs": 78171.0,
+      "endMs": 84834.0,
+      "charStart": 1135,
+      "charEnd": 1227
+    },
+    {
+      "id": "s0013",
+      "text": "When the self goes missing",
+      "startMs": 85647.0,
+      "endMs": 87412.0,
+      "charStart": 1229,
+      "charEnd": 1255
+    },
+    {
+      "id": "s0014",
+      "text": "Integration, when it is healthy, includes you.",
+      "startMs": 88364.0,
+      "endMs": 92253.0,
+      "charStart": 1257,
+      "charEnd": 1303
+    },
+    {
+      "id": "s0015",
+      "text": "Another person's flourishing begins to matter inside your choices—and you remain yourself.",
+      "startMs": 93205.0,
+      "endMs": 99556.0,
+      "charStart": 1305,
+      "charEnd": 1395
+    },
+    {
+      "id": "s0016",
+      "text": "We said that carefully because the alternative is so common: love that asks you to vanish in stages so slowly you do not notice until you are tired in a way sleep cannot fix.",
+      "startMs": 100368.0,
+      "endMs": 113313.0,
+      "charStart": 1396,
+      "charEnd": 1570
+    },
+    {
+      "id": "s0017",
+      "text": "Martyrdom is not integration; fusion is not connection; exhaustion is not proof.",
+      "startMs": 114614.0,
+      "endMs": 121882.0,
+      "charStart": 1572,
+      "charEnd": 1652
+    },
+    {
+      "id": "s0018",
+      "text": "Some of the most admired people in any family are the ones who have learned to live without needs.",
+      "startMs": 122485.0,
+      "endMs": 129474.0,
+      "charStart": 1654,
+      "charEnd": 1752
+    },
+    {
+      "id": "s0019",
+      "text": "They are praised for selflessness.",
+      "startMs": 129857.0,
+      "endMs": 132435.0,
+      "charStart": 1753,
+      "charEnd": 1787
+    },
+    {
+      "id": "s0020",
+      "text": "They are trusted because they never make trouble.",
+      "startMs": 132760.0,
+      "endMs": 135987.0,
+      "charStart": 1788,
+      "charEnd": 1837
+    },
+    {
+      "id": "s0021",
+      "text": "They are loved, often sincerely, by people who have forgotten to ask whether the person doing the loving is still inside the love.",
+      "startMs": 136591.0,
+      "endMs": 146193.0,
+      "charStart": 1838,
+      "charEnd": 1968
+    },
+    {
+      "id": "s0022",
+      "text": "That is a sorrow easy to miss because it looks like virtue from the outside.",
+      "startMs": 147006.0,
+      "endMs": 152172.0,
+      "charStart": 1970,
+      "charEnd": 2046
+    },
+    {
+      "id": "s0023",
+      "text": "Learning to remain",
+      "startMs": 152985.0,
+      "endMs": 153937.0,
+      "charStart": 2048,
+      "charEnd": 2066
+    },
+    {
+      "id": "s0024",
+      "text": "Learning to love without losing yourself is not a slogan for selfishness.",
+      "startMs": 154750.0,
+      "endMs": 159161.0,
+      "charStart": 2068,
+      "charEnd": 2141
+    },
+    {
+      "id": "s0025",
+      "text": "It is a discipline against a particular kind of harm—the harm of answering everyone else's life so faithfully that your own inner life stops feeling real even to you.",
+      "startMs": 159765.0,
+      "endMs": 171480.0,
+      "charStart": 2143,
+      "charEnd": 2309
+    },
+    {
+      "id": "s0026",
+      "text": "Caring for yourself is not the opposite of caring for someone else.",
+      "startMs": 172432.0,
+      "endMs": 176309.0,
+      "charStart": 2311,
+      "charEnd": 2378
+    },
+    {
+      "id": "s0027",
+      "text": "It is sometimes the only way care remains possible over time.",
+      "startMs": 176751.0,
+      "endMs": 181105.0,
+      "charStart": 2379,
+      "charEnd": 2440
+    },
+    {
+      "id": "s0028",
+      "text": "You cannot pour from a cup you have stopped filling.",
+      "startMs": 181801.0,
+      "endMs": 184890.0,
+      "charStart": 2441,
+      "charEnd": 2493
+    },
+    {
+      "id": "s0029",
+      "text": "You cannot see another person clearly for years if you have trained yourself not to notice your own weather.",
+      "startMs": 185493.0,
+      "endMs": 191658.0,
+      "charStart": 2494,
+      "charEnd": 2602
+    },
+    {
+      "id": "s0030",
+      "text": "You cannot stay freely if staying has become the erasure of the person who stays.",
+      "startMs": 192169.0,
+      "endMs": 197382.0,
+      "charStart": 2603,
+      "charEnd": 2684
+    },
+    {
+      "id": "s0031",
+      "text": "It is observation.",
+      "startMs": 197986.0,
+      "endMs": 199460.0,
+      "charStart": 2686,
+      "charEnd": 2704
+    },
+    {
+      "id": "s0032",
+      "text": "The most loving people I know are not the ones who have eliminated their own needs.",
+      "startMs": 200157.0,
+      "endMs": 205347.0,
+      "charStart": 2706,
+      "charEnd": 2789
+    },
+    {
+      "id": "s0033",
+      "text": "They are the ones who have learned to tell the truth about them—to say I am tired, I am angry, I need an hour, I cannot carry this alone, I love you and I am at my edge—without treating those sentences as betrayal.",
+      "startMs": 205730.0,
+      "endMs": 221008.0,
+      "charStart": 2790,
+      "charEnd": 3004
+    },
+    {
+      "id": "s0034",
+      "text": "Freedom protects that honesty.",
+      "startMs": 221960.0,
+      "endMs": 224120.0,
+      "charStart": 3006,
+      "charEnd": 3036
+    },
+    {
+      "id": "s0035",
+      "text": "Belonging makes room for it.",
+      "startMs": 224503.0,
+      "endMs": 226442.0,
+      "charStart": 3038,
+      "charEnd": 3066
+    },
+    {
+      "id": "s0036",
+      "text": "Integration makes room for it.",
+      "startMs": 226685.0,
+      "endMs": 228740.0,
+      "charStart": 3068,
+      "charEnd": 3098
+    },
+    {
+      "id": "s0037",
+      "text": "Trust is what lets the truth survive.",
+      "startMs": 229019.0,
+      "endMs": 231596.0,
+      "charStart": 3100,
+      "charEnd": 3137
+    },
+    {
+      "id": "s0038",
+      "text": "Connection is what makes the truth matter to someone else.",
+      "startMs": 231875.0,
+      "endMs": 235334.0,
+      "charStart": 3139,
+      "charEnd": 3197
+    },
+    {
+      "id": "s0039",
+      "text": "Not narcissism",
+      "startMs": 235776.0,
+      "endMs": 237331.0,
+      "charStart": 3199,
+      "charEnd": 3213
+    },
+    {
+      "id": "s0040",
+      "text": "The danger on the other side is not hard to name.",
+      "startMs": 237772.0,
+      "endMs": 241337.0,
+      "charStart": 3215,
+      "charEnd": 3264
+    },
+    {
+      "id": "s0041",
+      "text": "A person can protect the self so fiercely that no other life ever becomes weight-bearing inside theirs.",
+      "startMs": 241662.0,
+      "endMs": 248721.0,
+      "charStart": 3266,
+      "charEnd": 3369
+    },
+    {
+      "id": "s0042",
+      "text": "A person can call every limit wisdom and every request an intrusion.",
+      "startMs": 249162.0,
+      "endMs": 254258.0,
+      "charStart": 3370,
+      "charEnd": 3438
+    },
+    {
+      "id": "s0043",
+      "text": "A person can use the language of boundaries to avoid the ordinary cost of love.",
+      "startMs": 255559.0,
+      "endMs": 261097.0,
+      "charStart": 3439,
+      "charEnd": 3518
+    },
+    {
+      "id": "s0044",
+      "text": "That is not health either.",
+      "startMs": 261538.0,
+      "endMs": 263152.0,
+      "charStart": 3520,
+      "charEnd": 3546
+    },
+    {
+      "id": "s0045",
+      "text": "The self within love is not the self above love.",
+      "startMs": 263593.0,
+      "endMs": 267041.0,
+      "charStart": 3548,
+      "charEnd": 3596
+    },
+    {
+      "id": "s0046",
+      "text": "It is the self that remains while love is practiced—the self that chooses the casserole, chooses the waiting room, chooses the return, chooses the stay, and is still there afterward with preferences, limits, fatigue, and a life of its own.",
+      "startMs": 267482.0,
+      "endMs": 285292.0,
+      "charStart": 3597,
+      "charEnd": 3836
+    },
+    {
+      "id": "s0047",
+      "text": "The question may be simpler than a theory: Can you love someone and still know what you need?",
+      "startMs": 286244.0,
+      "endMs": 292397.0,
+      "charStart": 3838,
+      "charEnd": 3931
+    },
+    {
+      "id": "s0048",
+      "text": "Can someone love you and still see you when you are not useful?",
+      "startMs": 293210.0,
+      "endMs": 297645.0,
+      "charStart": 3932,
+      "charEnd": 3995
+    },
+    {
+      "id": "s0049",
+      "text": "Can you integrate without disappearing?",
+      "startMs": 298248.0,
+      "endMs": 300768.0,
+      "charStart": 3996,
+      "charEnd": 4035
+    },
+    {
+      "id": "s0050",
+      "text": "Can you belong without performing?",
+      "startMs": 301209.0,
+      "endMs": 303392.0,
+      "charStart": 4036,
+      "charEnd": 4070
+    },
+    {
+      "id": "s0051",
+      "text": "Can you remain free without becoming indifferent?",
+      "startMs": 303995.0,
+      "endMs": 307780.0,
+      "charStart": 4071,
+      "charEnd": 4120
+    },
+    {
+      "id": "s0052",
+      "text": "If the answer is sometimes yes, you are already closer to the mystery than any definition could take you.",
+      "startMs": 308732.0,
+      "endMs": 316336.0,
+      "charStart": 4122,
+      "charEnd": 4227
+    },
+    {
+      "id": "s0053",
+      "text": "What remains open",
+      "startMs": 317288.0,
+      "endMs": 318647.0,
+      "charStart": 4229,
+      "charEnd": 4246
+    },
+    {
+      "id": "s0054",
+      "text": "We have been noticing what helps certain bonds deepen once a life has already become answerable—not to replace the movements we watched, but to name the ground those movements need.",
+      "startMs": 319599.0,
+      "endMs": 330953.0,
+      "charStart": 4248,
+      "charEnd": 4429
+    },
+    {
+      "id": "s0055",
+      "text": "None of this solves care, or explains why one child's life entered a parent's and another's did not.",
+      "startMs": 331557.0,
+      "endMs": 338999.0,
+      "charStart": 4430,
+      "charEnd": 4530
+    },
+    {
+      "id": "s0056",
+      "text": "Love may be too particular for that—too tied to this person, this Tuesday, this kitchen, this phone call.",
+      "startMs": 339812.0,
+      "endMs": 347846.0,
+      "charStart": 4531,
+      "charEnd": 4636
+    },
+    {
+      "id": "s0057",
+      "text": "Care remains open.",
+      "startMs": 348171.0,
+      "endMs": 350145.0,
+      "charStart": 4638,
+      "charEnd": 4656
+    },
+    {
+      "id": "s0058",
+      "text": "Love is not only what you offer.",
+      "startMs": 351097.0,
+      "endMs": 353454.0,
+      "charStart": 4657,
+      "charEnd": 4689
+    },
+    {
+      "id": "s0059",
+      "text": "It is also who offers it.",
+      "startMs": 353605.0,
+      "endMs": 355857.0,
+      "charStart": 4690,
+      "charEnd": 4715
+    },
+    {
+      "id": "s0060",
+      "text": "Love includes the self that loves—the person who stayed, gave, saw, and returned, still someone when the doing stops.",
+      "startMs": 356461.0,
+      "endMs": 364553.0,
+      "charStart": 4717,
+      "charEnd": 4834
+    }
+  ]
+}

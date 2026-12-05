@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "parts-part-2-what-scale-changes-bridge",
   "sourcePath": "parts/part-2-what-scale-changes/bridge.md",
-  "sourceHash": "sha256:2ba24df311595011d273e1b5c61e4faee04b7b20cf428918dbdfdf4418cd5b1d",
-  "spokenTextHash": "sha256:3c294bc22d830f6fe5448f25932ab488a79f0095064a020848b9c87249bf0e19",
-  "generationHash": "sha256:4ae262bd6b5e19fea69ace7d81137f94fb340f695044104fc3d58063b3ece379",
+  "sourceHash": "sha256:774d546e4d74a99af24e16cfd76cf9b89b02a5f4985ab33d0418bdf5330b0bca",
+  "spokenTextHash": "sha256:02b0481788c5e01211daeb89777c9deed7e89357b0feef7ef87369f3ee3baac5",
+  "generationHash": "sha256:af552eeed1843677ab879b705d2ef218ecbdc4c8436f322def27ad76bf0f7f60",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 851,
+  "spokenCharacters": 939,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 212.75,
+    "amount": 234.75,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 212.75,
+    "amount": 234.75,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/parts-part-2-what-scale-changes-bridge.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/parts-part-2-what-scale-changes-bridge.mp3",
-  "audioSha256": "sha256:23dbf0bd2b6bb5c397b85495076e697addd5bcfad3776a48b53ab6e68386fd58",
-  "generatedAt": "2026-09-05T15:11:05Z"
+  "audioSha256": "sha256:d61d56ada455442ffc80535ab72a0e39ea88567311de70a88f9aeacef0239684",
+  "generatedAt": "2026-12-05T14:43:59Z"
 }

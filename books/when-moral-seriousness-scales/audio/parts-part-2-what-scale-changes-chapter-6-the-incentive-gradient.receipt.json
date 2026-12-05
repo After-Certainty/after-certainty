@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "parts-part-2-what-scale-changes-chapter-6-the-incentive-gradient",
   "sourcePath": "parts/part-2-what-scale-changes/chapter-6-the-incentive-gradient.md",
-  "sourceHash": "sha256:7f2dae3dc6ae396fc2bc01ee3acb5e4eec4bfc474a7ed942a00d67032d227cff",
-  "spokenTextHash": "sha256:500cd67544aeb55456ce59aec5643f21dca198f309b4eb5377791944df22d562",
-  "generationHash": "sha256:5bdb3cbbeec937fb0ec7dfa3c1db9640a1caaa184ac7956b85a55a8a59162930",
+  "sourceHash": "sha256:2c575b03d27c20cee0e59d57b586fe4e8072b78ed274901b743ea5bc38e7ceb4",
+  "spokenTextHash": "sha256:1f353010a22dff192328962bc5f2e38359e7d386755ec28ccabb2413833fb845",
+  "generationHash": "sha256:598eca8e9e70deaff3677c4e46e574a7c3af9e4200004923dbce7645dee05878",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 3041,
+  "spokenCharacters": 9598,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 760.25,
+    "amount": 2399.5,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 760.25,
+    "amount": 2399.5,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/parts-part-2-what-scale-changes-chapter-6-the-incentive-gradient.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/parts-part-2-what-scale-changes-chapter-6-the-incentive-gradient.mp3",
-  "audioSha256": "sha256:aeed409a0a11a5b6aa94f721de4b252601bc7e0c9961873c0db221f180c8f325",
-  "generatedAt": "2026-09-05T15:11:35Z"
+  "audioSha256": "sha256:b362ddc5e837d52b709af735e3a1788247f22f948819e47c5bcaf1a12700603f",
+  "generatedAt": "2026-12-05T14:44:15Z"
 }

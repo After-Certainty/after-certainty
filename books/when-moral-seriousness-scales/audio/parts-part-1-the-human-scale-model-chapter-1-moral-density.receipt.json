@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "parts-part-1-the-human-scale-model-chapter-1-moral-density",
   "sourcePath": "parts/part-1-the-human-scale-model/chapter-1-moral-density.md",
-  "sourceHash": "sha256:49ad09118cc2386cb0d23ed5e32d703dc08e8a8bf6264960ecb6165619ebe1c7",
-  "spokenTextHash": "sha256:2d6cffc0d285dbea4c05154cdeebbc7f2018ab1160f08d3b18b6183b3024fa24",
-  "generationHash": "sha256:47ffc8c370c0093c23865f614aa019dccf93f56dda69b4e62dba2e2e1642e6e3",
+  "sourceHash": "sha256:300c65f4315a2ba9c2205e4ec08b7612cc5b8f07ef13918e168684af5117fec9",
+  "spokenTextHash": "sha256:00770d0ab4a9a372d9c581adf71d59cb85b96b57706b6918d02c18eae2b2c799",
+  "generationHash": "sha256:471e8365433df22c4f8b2312c225cb7010f095d1f5bda5f57c71e0672390547e",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 3845,
+  "spokenCharacters": 10700,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 961.25,
+    "amount": 2675.0,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 961.25,
+    "amount": 2675.0,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/parts-part-1-the-human-scale-model-chapter-1-moral-density.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/parts-part-1-the-human-scale-model-chapter-1-moral-density.mp3",
-  "audioSha256": "sha256:5119576fa9e069c8213da0735b950094829da5261e662af1f8e7970439d2e898",
-  "generatedAt": "2026-09-05T15:10:37Z"
+  "audioSha256": "sha256:30ffce2bdbbc2776dec680284050948a7ba52b15e3060e778b78537e12e6dc04",
+  "generatedAt": "2026-12-05T14:43:50Z"
 }

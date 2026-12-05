@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-bridge",
+  "generationHash": "sha256:5bc0974d4f8a59690d7c2f875527564ad4707e57e041e58999d7eddb96ece270",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Part IV — Love in Human Life",
+      "startMs": 0.0,
+      "endMs": 3239.0,
+      "charStart": 0,
+      "charEnd": 28
+    },
+    {
+      "id": "s0002",
+      "text": "We have watched love move and noticed what helps it endure.",
+      "startMs": 3843.0,
+      "endMs": 7302.0,
+      "charStart": 30,
+      "charEnd": 89
+    },
+    {
+      "id": "s0003",
+      "text": "Now the harder work begins—not in theory, but on Tuesdays.",
+      "startMs": 7906.0,
+      "endMs": 11877.0,
+      "charStart": 90,
+      "charEnd": 148
+    },
+    {
+      "id": "s0004",
+      "text": "Romance, family, friendship, community: the same patterns, lived in different rooms, with different centers of gravity.",
+      "startMs": 12086.0,
+      "endMs": 19411.0,
+      "charStart": 149,
+      "charEnd": 268
+    },
+    {
+      "id": "s0005",
+      "text": "Not four kinds of love—four places where love learns to live.",
+      "startMs": 19736.0,
+      "endMs": 23939.0,
+      "charStart": 269,
+      "charEnd": 330
+    },
+    {
+      "id": "s0006",
+      "text": "The boundaries between them are often porous; a friendship becomes family, a romance deepens into friendship, a street slowly turns strangers into neighbors.",
+      "startMs": 24450.0,
+      "endMs": 34040.0,
+      "charStart": 331,
+      "charEnd": 488
+    },
+    {
+      "id": "s0007",
+      "text": "Not as a formula applied from above, but as terrain.",
+      "startMs": 34318.0,
+      "endMs": 37848.0,
+      "charStart": 489,
+      "charEnd": 541
+    }
+  ]
+}

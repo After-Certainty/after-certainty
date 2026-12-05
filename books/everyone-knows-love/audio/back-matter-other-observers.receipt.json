@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-back-matter-other-observers",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "back-matter-other-observers",
+  "sourcePath": "back-matter/other-observers.md",
+  "sourceHash": "sha256:645df5b090cb26771a3c2942dc878309920fbf9012a7548236bceff738175017",
+  "spokenTextHash": "sha256:dfa86cc0d2f0206a6146816f348d7579e8dbb5ec1a75f2c9e76db6103fd8f7cb",
+  "generationHash": "sha256:25903a3cb9206d473242947731885f0ee42e3b2aaf42765c2640320ab3fb19c2",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 2564,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 641.0,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 641.0,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/back-matter-other-observers.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/back-matter-other-observers.mp3",
+  "audioSha256": "sha256:cbb5383f37753752343117568533503a80f914c2af6c74466ab3222cffd57bb9",
+  "generatedAt": "2026-12-05T14:43:20Z"
+}

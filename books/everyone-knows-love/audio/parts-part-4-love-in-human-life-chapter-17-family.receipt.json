@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-17-family",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-4-love-in-human-life-chapter-17-family",
+  "sourcePath": "parts/part-4-love-in-human-life/chapter-17-family.md",
+  "sourceHash": "sha256:f3c7cf2a0d452eb7e58a389c247a91b8511fd538f6b5dc5a592134ccbf58c804",
+  "spokenTextHash": "sha256:c340aabd1fada4b336e65c27327de0a8433c49b15341f1491438a1230012765c",
+  "generationHash": "sha256:367ba2c172cb408af04ef489c18405db2ed64da9396cd0f0f6e6d143eff6f850",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 5326,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1331.5,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1331.5,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-17-family.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-17-family.mp3",
+  "audioSha256": "sha256:c5dbfd65b19dd441612579776abf0a203b5ffe23650f0de444633890a3575a8c",
+  "generatedAt": "2026-12-05T14:42:43Z"
+}

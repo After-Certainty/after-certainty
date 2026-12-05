@@ -4,9 +4,9 @@
   "editionSlug": "when-trust-stops-tracking-reality",
   "chapterSlug": "parts-part-3-preservation-chapter-8-trust-shapes-interpretation",
   "sourcePath": "parts/part-3-preservation/chapter-8-trust-shapes-interpretation.md",
-  "sourceHash": "sha256:e60253f7e2652416b8eb07952fd11a90af0fd5beb6985cf5271c98731f380308",
-  "spokenTextHash": "sha256:bcd0dbcd94b8c1c9f3840b57ecbcfeb0484993d25992b00ef307498250e55dd4",
-  "generationHash": "sha256:e011a104b890a7878b89dc7d5f27156f5109be938097b3cad1f3c71fe57287e8",
+  "sourceHash": "sha256:c01551eb5951808b2800fc8f5fa22470e4e2318047548bbbbb3d385c4452f990",
+  "spokenTextHash": "sha256:bb2ccc1c074ddaf6bff0b4a42357e2d8d6e6c33c607005140eeb906b4919ae0c",
+  "generationHash": "sha256:e0079532f475971e25f9dec5940ba8918d0356a6eb217493042cf55eff9969fa",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 3615,
+  "spokenCharacters": 3764,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 903.75,
+    "amount": 941.0,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 903.75,
+    "amount": 941.0,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-trust-stops-tracking-reality/audio/parts-part-3-preservation-chapter-8-trust-shapes-interpretation.alignment.json"
   },
   "audioPath": "books/when-trust-stops-tracking-reality/audio/parts-part-3-preservation-chapter-8-trust-shapes-interpretation.mp3",
-  "audioSha256": "sha256:13eb39fce189e7ab6a0300567ac82fce61422b5bcb0566153edb466547551dba",
-  "generatedAt": "2026-10-06T01:42:55Z"
+  "audioSha256": "sha256:b3d55d73136420208c8817ac8bf377b6ee42df97cf8aece1514df6577069986c",
+  "generatedAt": "2026-12-05T14:44:49Z"
 }

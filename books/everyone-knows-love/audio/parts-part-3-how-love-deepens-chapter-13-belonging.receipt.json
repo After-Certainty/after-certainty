@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-13-belonging",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-3-how-love-deepens-chapter-13-belonging",
+  "sourcePath": "parts/part-3-how-love-deepens/chapter-13-belonging.md",
+  "sourceHash": "sha256:24ebd6eb7c8743d3a3fdbbb1e3483e80267e316d227675fba15d18652f3ed0b5",
+  "spokenTextHash": "sha256:4ef5faa4c179f49ed1bca13b576f7d1808a0b9d0f39412211c68a2869389446e",
+  "generationHash": "sha256:dc3eb26c3172dacd8940391e03345151b45230ec8343c20fab2cdf641c4e8ff1",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 7041,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1760.25,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1760.25,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-13-belonging.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-13-belonging.mp3",
+  "audioSha256": "sha256:ea61fd73752a5ebf2a398af542688fe09bca40a3c3a4ee14c81fec33db8a8fc1",
+  "generatedAt": "2026-12-05T14:42:07Z"
+}

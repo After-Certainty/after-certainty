@@ -1,536 +1,1136 @@
 {
   "schemaVersion": 1,
   "unitId": "chapter-when-moral-seriousness-scales-parts-part-1-the-human-scale-model-chapter-1-moral-density",
-  "generationHash": "sha256:47ffc8c370c0093c23865f614aa019dccf93f56dda69b4e62dba2e2e1642e6e3",
+  "generationHash": "sha256:471e8365433df22c4f8b2312c225cb7010f095d1f5bda5f57c71e0672390547e",
   "granularity": "segment-only",
   "segments": [
     {
       "id": "s0001",
       "text": "Chapter 1: Moral Density",
       "startMs": 0.0,
-      "endMs": 2322.0,
+      "endMs": 2508.0,
       "charStart": 0,
       "charEnd": 24
     },
     {
       "id": "s0002",
-      "text": "Moral Density",
-      "startMs": 2764.0,
-      "endMs": 3855.0,
-      "charStart": 25,
-      "charEnd": 38
+      "text": "The Door at Six",
+      "startMs": 2949.0,
+      "endMs": 3889.0,
+      "charStart": 26,
+      "charEnd": 41
     },
     {
       "id": "s0003",
-      "text": "At human scale, harm lands somewhere specific.",
-      "startMs": 4459.0,
-      "endMs": 8058.0,
-      "charStart": 40,
-      "charEnd": 86
+      "text": "The neighborhood meal program had closed at 6:30 PM for years.",
+      "startMs": 4493.0,
+      "endMs": 8835.0,
+      "charStart": 43,
+      "charEnd": 105
     },
     {
       "id": "s0004",
-      "text": "A decision disappoints someone you will see tomorrow.",
-      "startMs": 8662.0,
-      "endMs": 11611.0,
-      "charStart": 88,
-      "charEnd": 141
+      "text": "No one could remember a meeting at which that hour had been chosen.",
+      "startMs": 9439.0,
+      "endMs": 13085.0,
+      "charStart": 106,
+      "charEnd": 173
     },
     {
       "id": "s0005",
-      "text": "A policy strains a team whose faces you know.",
-      "startMs": 11611.0,
-      "endMs": 15070.0,
-      "charStart": 141,
-      "charEnd": 186
+      "text": "It was simply when the last bags went out, the tables were wiped down, and someone turned off the kitchen lights.",
+      "startMs": 13468.0,
+      "endMs": 19993.0,
+      "charStart": 174,
+      "charEnd": 287
     },
     {
       "id": "s0006",
-      "text": "A failure of judgment produces tension within a relationship that must continue.",
-      "startMs": 15070.0,
-      "endMs": 19981.0,
-      "charStart": 186,
-      "charEnd": 266
+      "text": "Elena coordinated the program.",
+      "startMs": 20376.0,
+      "endMs": 22512.0,
+      "charStart": 289,
+      "charEnd": 319
     },
     {
       "id": "s0007",
-      "text": "Authority operates in proximity.",
-      "startMs": 20550.0,
-      "endMs": 22791.0,
-      "charStart": 269,
-      "charEnd": 301
+      "text": "On Tuesdays she arrived before the first volunteer and stayed until the last one left.",
+      "startMs": 22895.0,
+      "endMs": 28247.0,
+      "charStart": 320,
+      "charEnd": 406
     },
     {
       "id": "s0008",
-      "text": "Because consequence remains close, it cannot easily be abstracted or deferred.",
-      "startMs": 22791.0,
-      "endMs": 27505.0,
-      "charStart": 301,
-      "charEnd": 379
+      "text": "She knew which households needed food that could be carried on a bus, which families shared a refrigerator, and which volunteers were quietly doing more than their schedules said.",
+      "startMs": 28630.0,
+      "endMs": 38046.0,
+      "charStart": 407,
+      "charEnd": 586
     },
     {
       "id": "s0009",
-      "text": "This concentration of proximity, visible consequence, and reciprocal",
-      "startMs": 28016.0,
-      "endMs": 32950.0,
-      "charStart": 382,
-      "charEnd": 450
+      "text": "Knowing these things did not give her enough resources to solve them.",
+      "startMs": 38742.0,
+      "endMs": 42051.0,
+      "charStart": 587,
+      "charEnd": 656
     },
     {
       "id": "s0010",
-      "text": "constraint creates what I will call moral density.",
-      "startMs": 33031.0,
-      "endMs": 36468.0,
-      "charStart": 451,
-      "charEnd": 501
+      "text": "It did mean that a change on the sign by the door would not remain a change on a sign for long.",
+      "startMs": 42655.0,
+      "endMs": 47857.0,
+      "charStart": 657,
+      "charEnd": 752
     },
     {
       "id": "s0011",
-      "text": "Moral density is not virtue or sincerity.",
-      "startMs": 36909.0,
-      "endMs": 39730.0,
-      "charStart": 503,
-      "charEnd": 544
+      "text": "The volunteers asked to close at 6:00 PM.",
+      "startMs": 48367.0,
+      "endMs": 51537.0,
+      "charStart": 754,
+      "charEnd": 795
     },
     {
       "id": "s0012",
-      "text": "It is structural.",
-      "startMs": 40009.0,
-      "endMs": 41112.0,
-      "charStart": 545,
-      "charEnd": 562
+      "text": "Several had been staying late every week, and one had stopped taking Tuesday shifts because the cleanup kept interfering with childcare.",
+      "startMs": 51862.0,
+      "endMs": 59281.0,
+      "charStart": 796,
+      "charEnd": 932
     },
     {
       "id": "s0013",
-      "text": "It describes the environment in which authority remains close enough to consequence that displacement becomes difficult.",
-      "startMs": 41112.0,
-      "endMs": 47648.0,
-      "charStart": 562,
-      "charEnd": 682
+      "text": "The food-safety checklist still had to be completed after the final pickup.",
+      "startMs": 59885.0,
+      "endMs": 64122.0,
+      "charStart": 933,
+      "charEnd": 1008
     },
     {
       "id": "s0014",
-      "text": "In dense environments, harm cannot be processed purely as data; it must be encountered.",
-      "startMs": 47648.0,
-      "endMs": 54359.0,
-      "charStart": 682,
-      "charEnd": 769
+      "text": "Closing earlier would allow people to finish before exhaustion turned a useful routine into an obligation they resented.",
+      "startMs": 64447.0,
+      "endMs": 71645.0,
+      "charStart": 1009,
+      "charEnd": 1129
     },
     {
       "id": "s0015",
-      "text": "Proximity",
-      "startMs": 55044.0,
-      "endMs": 55857.0,
-      "charStart": 773,
-      "charEnd": 782
+      "text": "Elena agreed.",
+      "startMs": 72249.0,
+      "endMs": 73561.0,
+      "charStart": 1131,
+      "charEnd": 1144
     },
     {
       "id": "s0016",
-      "text": "Proximity keeps decision and consequence within relational range.",
-      "startMs": 56298.0,
-      "endMs": 60501.0,
-      "charStart": 784,
-      "charEnd": 849
+      "text": "The new hours were posted two weeks before they took effect.",
+      "startMs": 74002.0,
+      "endMs": 77497.0,
+      "charStart": 1145,
+      "charEnd": 1205
     },
     {
       "id": "s0017",
-      "text": "When leaders remain near those affected by their choices, feedback loops tighten.",
-      "startMs": 60501.0,
-      "endMs": 65551.0,
-      "charStart": 849,
-      "charEnd": 930
+      "text": "On the first Tuesday under the new schedule, Mara arrived at 6:08 PM.",
+      "startMs": 78101.0,
+      "endMs": 83035.0,
+      "charStart": 1207,
+      "charEnd": 1276
     },
     {
       "id": "s0018",
-      "text": "They encounter the human effects of decisions directly rather than through summaries or filtered reports.",
-      "startMs": 65551.0,
-      "endMs": 72076.0,
-      "charStart": 930,
-      "charEnd": 1035
+      "text": "She had come straight from a shift that ended later than expected, with her work badge still clipped to her coat.",
+      "startMs": 83639.0,
+      "endMs": 89688.0,
+      "charStart": 1277,
+      "charEnd": 1390
     },
     {
       "id": "s0019",
-      "text": "Proximity does not guarantee moral action.",
-      "startMs": 73039.0,
-      "endMs": 75733.0,
-      "charStart": 1039,
-      "charEnd": 1081
+      "text": "The kitchen was closed.",
+      "startMs": 90291.0,
+      "endMs": 91743.0,
+      "charStart": 1391,
+      "charEnd": 1414
     },
     {
       "id": "s0020",
-      "text": "Leaders can still justify harm.",
-      "startMs": 75733.0,
-      "endMs": 78148.0,
-      "charStart": 1081,
-      "charEnd": 1112
-    },
-    {
-      "id": "s0021",
-      "text": "But it narrows the space in which harm can be disguised as necessity or efficiency.",
-      "startMs": 78148.0,
-      "endMs": 83384.0,
-      "charStart": 1112,
-      "charEnd": 1195
-    },
-    {
-      "id": "s0022",
-      "text": "Presence exposes the cost of action before it calcifies into routine.",
-      "startMs": 83384.0,
-      "endMs": 88133.0,
-      "charStart": 1195,
-      "charEnd": 1264
-    },
-    {
-      "id": "s0023",
-      "text": "Visible Consequence",
-      "startMs": 89642.0,
-      "endMs": 91035.0,
-      "charStart": 1269,
-      "charEnd": 1288
-    },
-    {
-      "id": "s0024",
-      "text": "Moral density depends on consequence that is visible enough to matter.",
-      "startMs": 91987.0,
-      "endMs": 95934.0,
-      "charStart": 1290,
-      "charEnd": 1360
-    },
-    {
-      "id": "s0025",
-      "text": "In small systems, effects are often immediate and legible.",
-      "startMs": 96318.0,
-      "endMs": 99661.0,
-      "charStart": 1361,
-      "charEnd": 1419
-    },
-    {
-      "id": "s0026",
-      "text": "If a decision erodes trust, that erosion appears quickly.",
-      "startMs": 99661.0,
-      "endMs": 103435.0,
-      "charStart": 1419,
+      "text": "The last volunteer had completed the inventory and gone home.",
+      "startMs": 92126.0,
+      "endMs": 95562.0,
+      "charStart": 1415,
       "charEnd": 1476
     },
     {
+      "id": "s0021",
+      "text": "Elena was lifting chairs onto tables.",
+      "startMs": 96259.0,
+      "endMs": 98453.0,
+      "charStart": 1477,
+      "charEnd": 1514
+    },
+    {
+      "id": "s0022",
+      "text": "Mara looked at the sign, then at the bags stacked behind the counter.",
+      "startMs": 98697.0,
+      "endMs": 102517.0,
+      "charStart": 1516,
+      "charEnd": 1585
+    },
+    {
+      "id": "s0023",
+      "text": "“I thought it was six-thirty.”",
+      "startMs": 103213.0,
+      "endMs": 105292.0,
+      "charStart": 1587,
+      "charEnd": 1617
+    },
+    {
+      "id": "s0024",
+      "text": "“It was,” Elena said.",
+      "startMs": 105733.0,
+      "endMs": 108101.0,
+      "charStart": 1619,
+      "charEnd": 1640
+    },
+    {
+      "id": "s0025",
+      "text": "She explained the change.",
+      "startMs": 108542.0,
+      "endMs": 110052.0,
+      "charStart": 1641,
+      "charEnd": 1666
+    },
+    {
+      "id": "s0026",
+      "text": "Mara listened without interrupting.",
+      "startMs": 110655.0,
+      "endMs": 112548.0,
+      "charStart": 1668,
+      "charEnd": 1703
+    },
+    {
       "id": "s0027",
-      "text": "If authority overreaches, resistance surfaces in ways that cannot be ignored.",
-      "startMs": 103435.0,
-      "endMs": 108543.0,
-      "charStart": 1476,
-      "charEnd": 1553
+      "text": "She did not accuse the volunteers of laziness.",
+      "startMs": 112791.0,
+      "endMs": 115264.0,
+      "charStart": 1704,
+      "charEnd": 1750
     },
     {
       "id": "s0028",
-      "text": "Visibility does not eliminate harm.",
-      "startMs": 108915.0,
-      "endMs": 111063.0,
-      "charStart": 1557,
-      "charEnd": 1592
+      "text": "She knew the program ran because other people gave up evenings to keep it open.",
+      "startMs": 115438.0,
+      "endMs": 119351.0,
+      "charStart": 1751,
+      "charEnd": 1830
     },
     {
       "id": "s0029",
-      "text": "It constrains denial.",
-      "startMs": 111190.0,
-      "endMs": 112595.0,
-      "charStart": 1593,
-      "charEnd": 1614
+      "text": "But her shifts changed with little warning.",
+      "startMs": 119560.0,
+      "endMs": 121917.0,
+      "charStart": 1831,
+      "charEnd": 1874
     },
     {
       "id": "s0030",
-      "text": "Where consequence remains visible, moral language retains its testability.",
-      "startMs": 112711.0,
-      "endMs": 117042.0,
-      "charStart": 1616,
-      "charEnd": 1690
+      "text": "The earlier closing time meant that on some weeks she would have to choose between leaving paid work early and getting the food she had counted on.",
+      "startMs": 122126.0,
+      "endMs": 129069.0,
+      "charStart": 1875,
+      "charEnd": 2022
     },
     {
       "id": "s0031",
-      "text": "Claims of fairness, care, or responsibility can be evaluated against lived experience rather than deferred to procedure.",
-      "startMs": 117042.0,
-      "endMs": 124878.0,
-      "charStart": 1690,
-      "charEnd": 1810
+      "text": "Elena could see the reason for the rule and its cost in the same room.",
+      "startMs": 129510.0,
+      "endMs": 133341.0,
+      "charStart": 2024,
+      "charEnd": 2094
     },
     {
       "id": "s0032",
-      "text": "Immediate Correction",
-      "startMs": 125436.0,
-      "endMs": 126573.0,
-      "charStart": 1813,
-      "charEnd": 1833
+      "text": "Neither canceled the other.",
+      "startMs": 133666.0,
+      "endMs": 135210.0,
+      "charStart": 2095,
+      "charEnd": 2122
     },
     {
       "id": "s0033",
-      "text": "Dense systems tend to have shorter feedback loops.",
-      "startMs": 127084.0,
-      "endMs": 129847.0,
-      "charStart": 1835,
-      "charEnd": 1885
+      "text": "Elena could let Mara take a bag that evening.",
+      "startMs": 135814.0,
+      "endMs": 138345.0,
+      "charStart": 2124,
+      "charEnd": 2169
     },
     {
       "id": "s0034",
-      "text": "Excess can be challenged before it embeds itself in structure.",
-      "startMs": 129847.0,
-      "endMs": 133319.0,
-      "charStart": 1885,
-      "charEnd": 1947
+      "text": "She was still there to update the inventory.",
+      "startMs": 138496.0,
+      "endMs": 140597.0,
+      "charStart": 2170,
+      "charEnd": 2214
     },
     {
       "id": "s0035",
-      "text": "Repair, when it occurs, can be direct.",
-      "startMs": 133319.0,
-      "endMs": 136221.0,
-      "charStart": 1947,
-      "charEnd": 1985
+      "text": "But the program depended on volunteers who were entitled to go home; it could not promise that someone would always be available after closing.",
+      "startMs": 140679.0,
+      "endMs": 148004.0,
+      "charStart": 2215,
+      "charEnd": 2358
     },
     {
       "id": "s0036",
-      "text": "Authority can retract, revise, or apologize without threatening systemic collapse.",
-      "startMs": 136221.0,
-      "endMs": 142154.0,
-      "charStart": 1985,
-      "charEnd": 2067
+      "text": "Treating the posted hour as the end of the matter would make the decision seem cleaner than it was.",
+      "startMs": 148179.0,
+      "endMs": 153450.0,
+      "charStart": 2359,
+      "charEnd": 2458
     },
     {
       "id": "s0037",
-      "text": "Corrigibility is not weakness.",
-      "startMs": 142839.0,
-      "endMs": 144882.0,
-      "charStart": 2072,
-      "charEnd": 2102
+      "text": "Mara left with food that Tuesday because Elena happened to be there.",
+      "startMs": 153891.0,
+      "endMs": 157176.0,
+      "charStart": 2460,
+      "charEnd": 2528
     },
     {
       "id": "s0038",
-      "text": "It is the structural condition that allows moral seriousness to operate without requiring infallibility.",
-      "startMs": 144882.0,
-      "endMs": 150420.0,
-      "charStart": 2102,
-      "charEnd": 2206
+      "text": "Another late shift might leave her outside a locked door.",
+      "startMs": 157501.0,
+      "endMs": 160416.0,
+      "charStart": 2529,
+      "charEnd": 2586
     },
     {
       "id": "s0039",
-      "text": "In such environments, judgment is exercised repeatedly and adjusted quickly.",
-      "startMs": 150943.0,
-      "endMs": 155947.0,
-      "charStart": 2209,
-      "charEnd": 2285
+      "text": "Elena was left with a question she could not pass to a spreadsheet: Whose time had the program protected, and whose had it made less flexible?",
+      "startMs": 160857.0,
+      "endMs": 169031.0,
+      "charStart": 2587,
+      "charEnd": 2729
     },
     {
       "id": "s0040",
-      "text": "Mistakes are contained before they scale.",
-      "startMs": 156190.0,
-      "endMs": 158617.0,
-      "charStart": 2286,
-      "charEnd": 2327
+      "text": "At the following volunteer meeting, she raised it.",
+      "startMs": 169414.0,
+      "endMs": 172061.0,
+      "charStart": 2731,
+      "charEnd": 2781
     },
     {
       "id": "s0041",
-      "text": "Relational Legitimacy",
-      "startMs": 159128.0,
-      "endMs": 160463.0,
-      "charStart": 2329,
-      "charEnd": 2350
+      "text": "One volunteer pointed out that a late pickup option would become a second shift unless somebody agreed to staff it.",
+      "startMs": 172386.0,
+      "endMs": 178539.0,
+      "charStart": 2782,
+      "charEnd": 2897
     },
     {
       "id": "s0042",
-      "text": "At human scale, legitimacy is relational rather than positional.",
-      "startMs": 160846.0,
-      "endMs": 165002.0,
-      "charStart": 2352,
-      "charEnd": 2416
+      "text": "Another suggested holding prepacked bags for people whose work hours changed.",
+      "startMs": 178864.0,
+      "endMs": 183450.0,
+      "charStart": 2898,
+      "charEnd": 2975
     },
     {
       "id": "s0043",
-      "text": "Authority rests not only on role, but on trust built through repeated interaction.",
-      "startMs": 165002.0,
-      "endMs": 170447.0,
-      "charStart": 2416,
-      "charEnd": 2498
+      "text": "Mara was not at the meeting, but Elena had asked her what would actually help.",
+      "startMs": 183775.0,
+      "endMs": 187664.0,
+      "charStart": 2976,
+      "charEnd": 3054
     },
     {
       "id": "s0044",
-      "text": "That trust can erode quickly when harm is displaced or justification rings hollow.",
-      "startMs": 170447.0,
-      "endMs": 176055.0,
-      "charStart": 2498,
-      "charEnd": 2580
+      "text": "A later hour was one answer.",
+      "startMs": 187873.0,
+      "endMs": 189696.0,
+      "charStart": 3055,
+      "charEnd": 3083
     },
     {
       "id": "s0045",
-      "text": "Because legitimacy is relational, it must be renewed.",
-      "startMs": 176647.0,
-      "endMs": 179944.0,
-      "charStart": 2584,
-      "charEnd": 2637
+      "text": "Being able to send a neighbor was another.",
+      "startMs": 189975.0,
+      "endMs": 192413.0,
+      "charStart": 3084,
+      "charEnd": 3126
     },
     {
       "id": "s0046",
-      "text": "It cannot rely indefinitely on title or precedent.",
-      "startMs": 179944.0,
-      "endMs": 183264.0,
-      "charStart": 2637,
-      "charEnd": 2687
+      "text": "They agreed to pilot a small number of reserved bags that a designated neighbor could collect, and to revisit the closing time after a month.",
+      "startMs": 192796.0,
+      "endMs": 200551.0,
+      "charStart": 3128,
+      "charEnd": 3269
     },
     {
       "id": "s0047",
-      "text": "When authority oversteps, it risks immediate loss of standing.",
-      "startMs": 183264.0,
-      "endMs": 187247.0,
-      "charStart": 2687,
-      "charEnd": 2749
+      "text": "The trial required extra coordination.",
+      "startMs": 200934.0,
+      "endMs": 203384.0,
+      "charStart": 3270,
+      "charEnd": 3308
     },
     {
       "id": "s0048",
-      "text": "This vulnerability acts as a stabilizer.",
-      "startMs": 187641.0,
-      "endMs": 190277.0,
-      "charStart": 2752,
-      "charEnd": 2792
+      "text": "It did not make everyone's needs compatible.",
+      "startMs": 203628.0,
+      "endMs": 206170.0,
+      "charStart": 3309,
+      "charEnd": 3353
     },
     {
       "id": "s0049",
-      "text": "Leaders are constrained not only by rules, but by the possibility of relational rupture.",
-      "startMs": 190277.0,
-      "endMs": 195269.0,
-      "charStart": 2792,
-      "charEnd": 2880
+      "text": "Yet the original decision had been reopened because someone could bring its consequences back to the people with the power to change it.",
+      "startMs": 206612.0,
+      "endMs": 213763.0,
+      "charStart": 3355,
+      "charEnd": 3491
     },
     {
       "id": "s0050",
-      "text": "Why Restraint Stabilizes",
-      "startMs": 195710.0,
-      "endMs": 197475.0,
-      "charStart": 2883,
-      "charEnd": 2907
+      "text": "What Stays Within Reach",
+      "startMs": 214042.0,
+      "endMs": 215737.0,
+      "charStart": 3493,
+      "charEnd": 3516
     },
     {
       "id": "s0051",
-      "text": "Within dense systems, restraint often stabilizes because it is reciprocated.",
-      "startMs": 198427.0,
-      "endMs": 203036.0,
-      "charStart": 2909,
-      "charEnd": 2985
+      "text": "At human scale, harm often lands somewhere specific.",
+      "startMs": 216015.0,
+      "endMs": 219742.0,
+      "charStart": 3518,
+      "charEnd": 3570
     },
     {
       "id": "s0052",
-      "text": "When leaders absorb harm rather than displace it, the choice is visible.",
-      "startMs": 203036.0,
-      "endMs": 207785.0,
-      "charStart": 2985,
-      "charEnd": 3057
+      "text": "A decision disappoints someone you will see tomorrow.",
+      "startMs": 220021.0,
+      "endMs": 223051.0,
+      "charStart": 3571,
+      "charEnd": 3624
     },
     {
       "id": "s0053",
-      "text": "When authority limits itself, fear decreases and trust consolidates.",
-      "startMs": 207785.0,
-      "endMs": 212301.0,
-      "charStart": 3057,
-      "charEnd": 3125
+      "text": "A policy strains people whose names you know.",
+      "startMs": 223225.0,
+      "endMs": 225942.0,
+      "charStart": 3625,
+      "charEnd": 3670
     },
     {
       "id": "s0054",
-      "text": "Restraint in dense systems is not merely moral aspiration.",
-      "startMs": 212870.0,
-      "endMs": 216713.0,
-      "charStart": 3129,
-      "charEnd": 3187
+      "text": "The discomfort cannot always be filed away as a variance or an unfortunate exception.",
+      "startMs": 226453.0,
+      "endMs": 231724.0,
+      "charStart": 3671,
+      "charEnd": 3756
     },
     {
       "id": "s0055",
-      "text": "It is structurally reinforced.",
-      "startMs": 216713.0,
-      "endMs": 218768.0,
-      "charStart": 3187,
-      "charEnd": 3217
+      "text": "This concentration of proximity, visible consequence, and the possibility of correction is what I mean by moral density.",
+      "startMs": 232421.0,
+      "endMs": 240687.0,
+      "charStart": 3758,
+      "charEnd": 3878
     },
     {
       "id": "s0056",
-      "text": "The costs of overreach are immediate.",
-      "startMs": 219093.0,
-      "endMs": 221299.0,
-      "charStart": 3219,
-      "charEnd": 3256
+      "text": "The term does not describe how good a community is.",
+      "startMs": 241384.0,
+      "endMs": 244344.0,
+      "charStart": 3880,
+      "charEnd": 3931
     },
     {
       "id": "s0057",
-      "text": "The benefits of fairness are tangible.",
-      "startMs": 221299.0,
-      "endMs": 223737.0,
-      "charStart": 3256,
-      "charEnd": 3294
+      "text": "It describes the conditions under which judgment remains near enough to consequence to be challenged by it.",
+      "startMs": 244727.0,
+      "endMs": 250393.0,
+      "charStart": 3932,
+      "charEnd": 4039
     },
     {
       "id": "s0058",
-      "text": "Reciprocity sustains discipline.",
-      "startMs": 224086.0,
-      "endMs": 226152.0,
-      "charStart": 3296,
-      "charEnd": 3328
+      "text": "Elena did not become responsible by knowing Mara's name.",
+      "startMs": 250904.0,
+      "endMs": 254189.0,
+      "charStart": 4040,
+      "charEnd": 4096
     },
     {
       "id": "s0059",
-      "text": "Human-scale systems are not inherently just.",
-      "startMs": 226326.0,
-      "endMs": 229066.0,
-      "charStart": 3330,
-      "charEnd": 3374
+      "text": "She was already responsible for the hours she approved.",
+      "startMs": 254573.0,
+      "endMs": 257568.0,
+      "charStart": 4097,
+      "charEnd": 4152
     },
     {
       "id": "s0060",
-      "text": "They can be biased, insular, or exclusionary.",
-      "startMs": 229066.0,
-      "endMs": 232108.0,
-      "charStart": 3374,
-      "charEnd": 3419
+      "text": "Knowing Mara made the cost harder to misdescribe or forget.",
+      "startMs": 258009.0,
+      "endMs": 261689.0,
+      "charStart": 4153,
+      "charEnd": 4212
     },
     {
       "id": "s0061",
-      "text": "But their density makes authority harder to detach from consequence.",
-      "startMs": 232108.0,
-      "endMs": 236694.0,
-      "charStart": 3419,
-      "charEnd": 3487
+      "text": "Proximity changes what a decision-maker encounters.",
+      "startMs": 262072.0,
+      "endMs": 265044.0,
+      "charStart": 4214,
+      "charEnd": 4265
     },
     {
       "id": "s0062",
-      "text": "Leadership remains exposed.",
-      "startMs": 237367.0,
-      "endMs": 239074.0,
-      "charStart": 3490,
-      "charEnd": 3517
+      "text": "The posted hours looked reasonable from the kitchen: fewer exhausted volunteers, a reliable closing procedure, a schedule the program could sustain.",
+      "startMs": 265486.0,
+      "endMs": 274890.0,
+      "charStart": 4266,
+      "charEnd": 4414
     },
     {
       "id": "s0063",
-      "text": "Moral density describes the conditions under which moral seriousness is most likely to stabilize rather than erode.",
-      "startMs": 239318.0,
-      "endMs": 246446.0,
-      "charStart": 3519,
-      "charEnd": 3634
+      "text": "At the door, the same hours had a different shape.",
+      "startMs": 275586.0,
+      "endMs": 278535.0,
+      "charStart": 4415,
+      "charEnd": 4465
     },
     {
       "id": "s0064",
-      "text": "It is the concentration of proximity, visible consequence, reciprocal constraint, and relational legitimacy within a bounded system.",
-      "startMs": 246446.0,
-      "endMs": 256465.0,
-      "charStart": 3634,
-      "charEnd": 3766
+      "text": "Mara could not negotiate with her employer as easily as Elena could revise a sign.",
+      "startMs": 278918.0,
+      "endMs": 283829.0,
+      "charStart": 4466,
+      "charEnd": 4548
     },
     {
       "id": "s0065",
-      "text": "The question that follows is what happens to that density as systems",
-      "startMs": 257429.0,
-      "endMs": 261307.0,
-      "charStart": 3769,
-      "charEnd": 3837
+      "text": "Both views belonged to the decision.",
+      "startMs": 284155.0,
+      "endMs": 286186.0,
+      "charStart": 4550,
+      "charEnd": 4586
     },
     {
       "id": "s0066",
-      "text": "expand.",
-      "startMs": 261376.0,
-      "endMs": 262386.0,
-      "charStart": 3838,
-      "charEnd": 3845
+      "text": "Their coexistence made it difficult to maintain the fiction that a single rule had settled every relevant question.",
+      "startMs": 286569.0,
+      "endMs": 293164.0,
+      "charStart": 4587,
+      "charEnd": 4702
+    },
+    {
+      "id": "s0067",
+      "text": "The distinction matters beyond a meal program.",
+      "startMs": 293547.0,
+      "endMs": 296066.0,
+      "charStart": 4704,
+      "charEnd": 4750
+    },
+    {
+      "id": "s0068",
+      "text": "A team lead who shortens a deadline may also sit beside the person who will carry the unfinished work home.",
+      "startMs": 296310.0,
+      "endMs": 302382.0,
+      "charStart": 4751,
+      "charEnd": 4858
+    },
+    {
+      "id": "s0069",
+      "text": "A parent who imposes a rule may have to live through its unintended consequences alongside the child.",
+      "startMs": 302707.0,
+      "endMs": 308698.0,
+      "charStart": 4859,
+      "charEnd": 4960
+    },
+    {
+      "id": "s0070",
+      "text": "When decisions and their effects remain within relational reach, abstractions meet resistance from ordinary life.",
+      "startMs": 309023.0,
+      "endMs": 315513.0,
+      "charStart": 4961,
+      "charEnd": 5074
+    },
+    {
+      "id": "s0071",
+      "text": "But being nearby does not make people attentive.",
+      "startMs": 315896.0,
+      "endMs": 319077.0,
+      "charStart": 5076,
+      "charEnd": 5124
+    },
+    {
+      "id": "s0072",
+      "text": "Elena could have dismissed Mara as an exception.",
+      "startMs": 319588.0,
+      "endMs": 322560.0,
+      "charStart": 5125,
+      "charEnd": 5173
+    },
+    {
+      "id": "s0073",
+      "text": "A small group can be particularly skilled at making dissent feel ungrateful.",
+      "startMs": 323001.0,
+      "endMs": 327308.0,
+      "charStart": 5174,
+      "charEnd": 5250
+    },
+    {
+      "id": "s0074",
+      "text": "Familiarity may produce obligation, or it may produce pressure to stay quiet.",
+      "startMs": 327749.0,
+      "endMs": 332707.0,
+      "charStart": 5251,
+      "charEnd": 5328
+    },
+    {
+      "id": "s0075",
+      "text": "Moral density makes encounter possible.",
+      "startMs": 333090.0,
+      "endMs": 335807.0,
+      "charStart": 5330,
+      "charEnd": 5369
+    },
+    {
+      "id": "s0076",
+      "text": "It does not guarantee that anyone responds well.",
+      "startMs": 336132.0,
+      "endMs": 338814.0,
+      "charStart": 5370,
+      "charEnd": 5418
+    },
+    {
+      "id": "s0077",
+      "text": "Consequence Has More Than One Face",
+      "startMs": 340114.0,
+      "endMs": 342099.0,
+      "charStart": 5420,
+      "charEnd": 5454
+    },
+    {
+      "id": "s0078",
+      "text": "The volunteers' exhaustion was a consequence too.",
+      "startMs": 343399.0,
+      "endMs": 345942.0,
+      "charStart": 5456,
+      "charEnd": 5505
+    },
+    {
+      "id": "s0079",
+      "text": "An account of this episode that treated Mara as the only person harmed would simply move the blind spot.",
+      "startMs": 346453.0,
+      "endMs": 352049.0,
+      "charStart": 5506,
+      "charEnd": 5610
+    },
+    {
+      "id": "s0080",
+      "text": "It is tempting to think of moral seriousness as the willingness to absorb the most visible demand.",
+      "startMs": 352560.0,
+      "endMs": 358226.0,
+      "charStart": 5612,
+      "charEnd": 5710
+    },
+    {
+      "id": "s0081",
+      "text": "Keep the kitchen open.",
+      "startMs": 358609.0,
+      "endMs": 359932.0,
+      "charStart": 5711,
+      "charEnd": 5733
+    },
+    {
+      "id": "s0082",
+      "text": "Ask volunteers to give another half hour.",
+      "startMs": 360176.0,
+      "endMs": 362521.0,
+      "charStart": 5734,
+      "charEnd": 5775
+    },
+    {
+      "id": "s0083",
+      "text": "Be generous.",
+      "startMs": 362730.0,
+      "endMs": 363636.0,
+      "charStart": 5776,
+      "charEnd": 5788
+    },
+    {
+      "id": "s0084",
+      "text": "But the people providing the service have lives that do not stop at the door.",
+      "startMs": 363810.0,
+      "endMs": 368373.0,
+      "charStart": 5789,
+      "charEnd": 5866
+    },
+    {
+      "id": "s0085",
+      "text": "If a program survives by asking them to surrender more time every week, its apparent generosity may depend on a cost nobody is naming.",
+      "startMs": 368884.0,
+      "endMs": 376802.0,
+      "charStart": 5867,
+      "charEnd": 6001
+    },
+    {
+      "id": "s0086",
+      "text": "The argument was not between people who cared and people who did not.",
+      "startMs": 377185.0,
+      "endMs": 380970.0,
+      "charStart": 6003,
+      "charEnd": 6072
+    },
+    {
+      "id": "s0087",
+      "text": "It concerned where a real limit should fall.",
+      "startMs": 381144.0,
+      "endMs": 383849.0,
+      "charStart": 6073,
+      "charEnd": 6117
+    },
+    {
+      "id": "s0088",
+      "text": "Visible consequence can discipline authority because claims can be tested against experience.",
+      "startMs": 384174.0,
+      "endMs": 389016.0,
+      "charStart": 6119,
+      "charEnd": 6212
+    },
+    {
+      "id": "s0089",
+      "text": "If Elena said the new hours worked for everyone, Mara's arrival contradicted her.",
+      "startMs": 389457.0,
+      "endMs": 394112.0,
+      "charStart": 6213,
+      "charEnd": 6294
+    },
+    {
+      "id": "s0090",
+      "text": "If someone said staying open longer cost nothing, the exhausted volunteers contradicted that too.",
+      "startMs": 394554.0,
+      "endMs": 400323.0,
+      "charStart": 6295,
+      "charEnd": 6392
+    },
+    {
+      "id": "s0091",
+      "text": "The disagreement did not require anyone to be dishonest.",
+      "startMs": 400834.0,
+      "endMs": 403888.0,
+      "charStart": 6393,
+      "charEnd": 6449
+    },
+    {
+      "id": "s0092",
+      "text": "Families and organizations develop ways of protecting familiar arrangements, sometimes long after those arrangements have ceased to fit everyone in them.",
+      "startMs": 404097.0,
+      "endMs": 412665.0,
+      "charStart": 6451,
+      "charEnd": 6604
+    },
+    {
+      "id": "s0093",
+      "text": "Contact is useful only if it is permitted to change what the group knows.",
+      "startMs": 413106.0,
+      "endMs": 417553.0,
+      "charStart": 6605,
+      "charEnd": 6678
+    },
+    {
+      "id": "s0094",
+      "text": "Correction While the Decision Is Still Small",
+      "startMs": 418667.0,
+      "endMs": 421825.0,
+      "charStart": 6680,
+      "charEnd": 6724
+    },
+    {
+      "id": "s0095",
+      "text": "Elena could reconsider the hours without having to defend a regional strategy, renegotiate a contract, or ask another department for authority.",
+      "startMs": 422940.0,
+      "endMs": 431902.0,
+      "charStart": 6726,
+      "charEnd": 6869
+    },
+    {
+      "id": "s0096",
+      "text": "The volunteers could disagree in a room where the person who made the decision could hear them.",
+      "startMs": 432181.0,
+      "endMs": 436895.0,
+      "charStart": 6870,
+      "charEnd": 6965
+    },
+    {
+      "id": "s0097",
+      "text": "A trial could fail and be revised again.",
+      "startMs": 437220.0,
+      "endMs": 439785.0,
+      "charStart": 6966,
+      "charEnd": 7006
+    },
+    {
+      "id": "s0098",
+      "text": "These are practical advantages of proximity.",
+      "startMs": 440227.0,
+      "endMs": 443013.0,
+      "charStart": 7008,
+      "charEnd": 7052
+    },
+    {
+      "id": "s0099",
+      "text": "Correction still takes work, and even a small group can refuse it.",
+      "startMs": 443396.0,
+      "endMs": 447576.0,
+      "charStart": 7053,
+      "charEnd": 7119
+    },
+    {
+      "id": "s0100",
+      "text": "But the distance between noticing a problem and changing its conditions may be short enough that repair remains imaginable.",
+      "startMs": 448179.0,
+      "endMs": 454902.0,
+      "charStart": 7120,
+      "charEnd": 7243
+    },
+    {
+      "id": "s0101",
+      "text": "Organizational research on speaking up and learning helps explain why this matters: seeing an error is of little use if people cannot raise it without punishment or humiliation.",
+      "startMs": 455598.0,
+      "endMs": 466791.0,
+      "charStart": 7245,
+      "charEnd": 7422
+    },
+    {
+      "id": "s0102",
+      "text": "Mara had no guarantee that Elena would welcome an objection.",
+      "startMs": 467394.0,
+      "endMs": 470692.0,
+      "charStart": 7423,
+      "charEnd": 7483
+    },
+    {
+      "id": "s0103",
+      "text": "The volunteers had no guarantee that raising their own limits would be heard as anything other than insufficient commitment.",
+      "startMs": 470970.0,
+      "endMs": 477298.0,
+      "charStart": 7484,
+      "charEnd": 7608
+    },
+    {
+      "id": "s0104",
+      "text": "What the room offered was a chance to make several kinds of difficulty legible at once.",
+      "startMs": 477623.0,
+      "endMs": 482244.0,
+      "charStart": 7610,
+      "charEnd": 7697
+    },
+    {
+      "id": "s0105",
+      "text": "Someone could say, “This is what the new rule did to me.” Someone else could answer, “This is what the old rule was doing to us.” Authority could then respond without pretending the conflict had disappeared.",
+      "startMs": 482685.0,
+      "endMs": 494493.0,
+      "charStart": 7698,
+      "charEnd": 7905
+    },
+    {
+      "id": "s0106",
+      "text": "That is a form of correction more demanding than an apology.",
+      "startMs": 495445.0,
+      "endMs": 498777.0,
+      "charStart": 7907,
+      "charEnd": 7967
+    },
+    {
+      "id": "s0107",
+      "text": "It requires the conditions of the decision to change, or an honest account of why they cannot.",
+      "startMs": 499055.0,
+      "endMs": 505150.0,
+      "charStart": 7968,
+      "charEnd": 8062
+    },
+    {
+      "id": "s0108",
+      "text": "Relational Legitimacy",
+      "startMs": 506102.0,
+      "endMs": 507612.0,
+      "charStart": 8064,
+      "charEnd": 8085
+    },
+    {
+      "id": "s0109",
+      "text": "Elena had a title, of sorts.",
+      "startMs": 508564.0,
+      "endMs": 510862.0,
+      "charStart": 8087,
+      "charEnd": 8115
+    },
+    {
+      "id": "s0110",
+      "text": "She coordinated the program and had the authority to set hours.",
+      "startMs": 511304.0,
+      "endMs": 514996.0,
+      "charStart": 8116,
+      "charEnd": 8179
+    },
+    {
+      "id": "s0111",
+      "text": "But people continued to accept her decisions partly because they had seen how she handled disagreement before.",
+      "startMs": 515437.0,
+      "endMs": 521822.0,
+      "charStart": 8180,
+      "charEnd": 8290
+    },
+    {
+      "id": "s0112",
+      "text": "They could remember occasions when she took on an extra shift, changed her mind, or explained a refusal instead of hiding behind procedure.",
+      "startMs": 522519.0,
+      "endMs": 530912.0,
+      "charStart": 8291,
+      "charEnd": 8430
+    },
+    {
+      "id": "s0113",
+      "text": "That history did not make her decisions correct.",
+      "startMs": 531087.0,
+      "endMs": 533908.0,
+      "charStart": 8432,
+      "charEnd": 8480
+    },
+    {
+      "id": "s0114",
+      "text": "It made them answerable.",
+      "startMs": 534024.0,
+      "endMs": 535498.0,
+      "charStart": 8481,
+      "charEnd": 8505
+    },
+    {
+      "id": "s0115",
+      "text": "In a bounded community, legitimacy is often renewed through repeated encounters.",
+      "startMs": 535823.0,
+      "endMs": 541315.0,
+      "charStart": 8507,
+      "charEnd": 8587
+    },
+    {
+      "id": "s0116",
+      "text": "A person with authority remains someone others must work with tomorrow.",
+      "startMs": 541489.0,
+      "endMs": 545692.0,
+      "charStart": 8588,
+      "charEnd": 8659
+    },
+    {
+      "id": "s0117",
+      "text": "Each act of restraint or dismissal enters the relationship and can shape what people are willing to say next time.",
+      "startMs": 546017.0,
+      "endMs": 552159.0,
+      "charStart": 8660,
+      "charEnd": 8774
+    },
+    {
+      "id": "s0118",
+      "text": "This vulnerability can steady judgment.",
+      "startMs": 552402.0,
+      "endMs": 555038.0,
+      "charStart": 8776,
+      "charEnd": 8815
+    },
+    {
+      "id": "s0119",
+      "text": "It can also become coercive.",
+      "startMs": 555247.0,
+      "endMs": 557232.0,
+      "charStart": 8816,
+      "charEnd": 8844
+    },
+    {
+      "id": "s0120",
+      "text": "Mara might avoid objecting because she feared being seen as ungrateful.",
+      "startMs": 557557.0,
+      "endMs": 561621.0,
+      "charStart": 8845,
+      "charEnd": 8916
+    },
+    {
+      "id": "s0121",
+      "text": "Volunteers might agree to an unsustainable trial because they did not want to disappoint Elena.",
+      "startMs": 561865.0,
+      "endMs": 567310.0,
+      "charStart": 8917,
+      "charEnd": 9012
+    },
+    {
+      "id": "s0122",
+      "text": "A leader who knows everyone may know exactly whom it is easiest to pressure.",
+      "startMs": 567693.0,
+      "endMs": 572174.0,
+      "charStart": 9013,
+      "charEnd": 9089
+    },
+    {
+      "id": "s0123",
+      "text": "Smallness is not a moral achievement.",
+      "startMs": 572616.0,
+      "endMs": 575216.0,
+      "charStart": 9091,
+      "charEnd": 9128
+    },
+    {
+      "id": "s0124",
+      "text": "It is a set of conditions that may expose authority to consequence while also concentrating informal power.",
+      "startMs": 575541.0,
+      "endMs": 581799.0,
+      "charStart": 9129,
+      "charEnd": 9236
+    },
+    {
+      "id": "s0125",
+      "text": "To benefit from that exposure, a group has to leave room for people to disagree, withdraw, and return without paying an impossible social price.",
+      "startMs": 582496.0,
+      "endMs": 590820.0,
+      "charStart": 9237,
+      "charEnd": 9381
+    },
+    {
+      "id": "s0126",
+      "text": "The Work of Restraint",
+      "startMs": 591261.0,
+      "endMs": 592387.0,
+      "charStart": 9383,
+      "charEnd": 9404
+    },
+    {
+      "id": "s0127",
+      "text": "Restraint at human scale is sometimes described as an individual virtue: a good leader pauses before acting, listens carefully, and accepts responsibility.",
+      "startMs": 592828.0,
+      "endMs": 603161.0,
+      "charStart": 9406,
+      "charEnd": 9561
+    },
+    {
+      "id": "s0128",
+      "text": "Those choices matter.",
+      "startMs": 603602.0,
+      "endMs": 604903.0,
+      "charStart": 9562,
+      "charEnd": 9583
+    },
+    {
+      "id": "s0129",
+      "text": "But they become more durable when the arrangement of people's lives reinforces them.",
+      "startMs": 605286.0,
+      "endMs": 609791.0,
+      "charStart": 9584,
+      "charEnd": 9668
+    },
+    {
+      "id": "s0130",
+      "text": "Elena could not approve the hours and remain untouched by the result.",
+      "startMs": 610487.0,
+      "endMs": 614284.0,
+      "charStart": 9670,
+      "charEnd": 9739
+    },
+    {
+      "id": "s0131",
+      "text": "The volunteers could not demand a longer schedule without accounting for who would staff it.",
+      "startMs": 614795.0,
+      "endMs": 619322.0,
+      "charStart": 9740,
+      "charEnd": 9832
+    },
+    {
+      "id": "s0132",
+      "text": "Mara could not assume her need erased theirs.",
+      "startMs": 619926.0,
+      "endMs": 622631.0,
+      "charStart": 9833,
+      "charEnd": 9878
+    },
+    {
+      "id": "s0133",
+      "text": "They were bound to one another, although not equally, by a problem that would return the following Tuesday.",
+      "startMs": 622805.0,
+      "endMs": 628297.0,
+      "charStart": 9879,
+      "charEnd": 9986
+    },
+    {
+      "id": "s0134",
+      "text": "That is the promise of moral density.",
+      "startMs": 628993.0,
+      "endMs": 631513.0,
+      "charStart": 9988,
+      "charEnd": 10025
+    },
+    {
+      "id": "s0135",
+      "text": "Not that people will be fair, nor that every competing need can be satisfied, but that consequences have a way of finding their way back into the conversation before the decision becomes too large to reopen.",
+      "startMs": 631896.0,
+      "endMs": 642960.0,
+      "charStart": 10026,
+      "charEnd": 10233
+    },
+    {
+      "id": "s0136",
+      "text": "The program still closed its doors.",
+      "startMs": 643772.0,
+      "endMs": 645909.0,
+      "charStart": 10235,
+      "charEnd": 10270
+    },
+    {
+      "id": "s0137",
+      "text": "Some people still missed a pickup.",
+      "startMs": 646419.0,
+      "endMs": 648300.0,
+      "charStart": 10271,
+      "charEnd": 10305
+    },
+    {
+      "id": "s0138",
+      "text": "The trial made a difference without making the disagreement vanish.",
+      "startMs": 648741.0,
+      "endMs": 651934.0,
+      "charStart": 10306,
+      "charEnd": 10373
+    },
+    {
+      "id": "s0139",
+      "text": "As institutions grow, people do not stop having faces, limits, or reasons.",
+      "startMs": 652259.0,
+      "endMs": 657170.0,
+      "charStart": 10375,
+      "charEnd": 10449
+    },
+    {
+      "id": "s0140",
+      "text": "What changes is how far those reasons must travel to reach the people who can act on them.",
+      "startMs": 657449.0,
+      "endMs": 662255.0,
+      "charStart": 10450,
+      "charEnd": 10540
+    },
+    {
+      "id": "s0141",
+      "text": "The next question is what happens to restraint when the people carrying the cost and the people shaping the decision no longer expect to encounter one another.",
+      "startMs": 662696.0,
+      "endMs": 670916.0,
+      "charStart": 10541,
+      "charEnd": 10700
     }
   ]
 }

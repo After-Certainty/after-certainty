@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-12-integration",
+  "generationHash": "sha256:6310df72b65e1ec43018abf61a2d6140a1981b8b267a388c731ac24da86cd07c",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Integration",
+      "startMs": 0.0,
+      "endMs": 975.0,
+      "charStart": 0,
+      "charEnd": 11
+    },
+    {
+      "id": "s0002",
+      "text": "A couple was trying to decide whether to move closer to her father.",
+      "startMs": 1486.0,
+      "endMs": 5189.0,
+      "charStart": 13,
+      "charEnd": 80
+    },
+    {
+      "id": "s0003",
+      "text": "Not a dramatic fight.",
+      "startMs": 5700.0,
+      "endMs": 7070.0,
+      "charStart": 82,
+      "charEnd": 103
+    },
+    {
+      "id": "s0004",
+      "text": "Two maps on the kitchen table, coffee going cold, the ordinary weather of a long marriage.",
+      "startMs": 7395.0,
+      "endMs": 13606.0,
+      "charStart": 104,
+      "charEnd": 194
+    },
+    {
+      "id": "s0005",
+      "text": "His work was here.",
+      "startMs": 13989.0,
+      "endMs": 15174.0,
+      "charStart": 195,
+      "charEnd": 213
+    },
+    {
+      "id": "s0006",
+      "text": "Their children's schools were here.",
+      "startMs": 15499.0,
+      "endMs": 17414.0,
+      "charStart": 214,
+      "charEnd": 249
+    },
+    {
+      "id": "s0007",
+      "text": "Her father's health was worsening three hours away, and the phone calls had begun to carry a new weight—not only information, but absence.",
+      "startMs": 17797.0,
+      "endMs": 26471.0,
+      "charStart": 250,
+      "charEnd": 388
+    },
+    {
+      "id": "s0008",
+      "text": "They had begun making changes at his house before he agreed he needed them—grab bars installed while he was at a doctor's appointment, drawers labeled while he still insisted he knew where everything was, his wife's soup recipe photographed and saved in case memory outran appetite.",
+      "startMs": 26981.0,
+      "endMs": 43328.0,
+      "charStart": 390,
+      "charEnd": 672
+    },
+    {
+      "id": "s0009",
+      "text": "Anticipatory love is not always welcomed.",
+      "startMs": 44141.0,
+      "endMs": 47067.0,
+      "charStart": 673,
+      "charEnd": 714
+    },
+    {
+      "id": "s0010",
+      "text": "It is often how families try to answer a future that has not arrived yet.",
+      "startMs": 47392.0,
+      "endMs": 51595.0,
+      "charStart": 715,
+      "charEnd": 788
+    },
+    {
+      "id": "s0011",
+      "text": "One of them thought they were weighing her preference against his.",
+      "startMs": 52105.0,
+      "endMs": 55345.0,
+      "charStart": 790,
+      "charEnd": 856
+    },
+    {
+      "id": "s0012",
+      "text": "Then they noticed something else was happening.",
+      "startMs": 55855.0,
+      "endMs": 58143.0,
+      "charStart": 858,
+      "charEnd": 905
+    },
+    {
+      "id": "s0013",
+      "text": "One was weighing her grief inside his own sense of what a good year would look like.",
+      "startMs": 58584.0,
+      "endMs": 63077.0,
+      "charStart": 907,
+      "charEnd": 991
+    },
+    {
+      "id": "s0014",
+      "text": "Her father's loneliness had entered his choices—not as an obligation he resented, not as a command he obeyed, but as a fact that changed what he wanted when he wanted honestly.",
+      "startMs": 63402.0,
+      "endMs": 74141.0,
+      "charStart": 992,
+      "charEnd": 1168
+    },
+    {
+      "id": "s0015",
+      "text": "That is integration, or something close enough that most of us recognize it in the relationships that have mattered most: your decision-making itself begins to change—and you remain yourself.",
+      "startMs": 74525.0,
+      "endMs": 85125.0,
+      "charStart": 1170,
+      "charEnd": 1361
+    },
+    {
+      "id": "s0016",
+      "text": "When lives begin to share weight",
+      "startMs": 85636.0,
+      "endMs": 87308.0,
+      "charStart": 1363,
+      "charEnd": 1395
+    },
+    {
+      "id": "s0017",
+      "text": "Integration is what happened when her good and his stopped behaving like two separate ledgers.",
+      "startMs": 87482.0,
+      "endMs": 92335.0,
+      "charStart": 1397,
+      "charEnd": 1491
+    },
+    {
+      "id": "s0018",
+      "text": "How did her father's loneliness get inside his choices?",
+      "startMs": 92776.0,
+      "endMs": 95667.0,
+      "charStart": 1493,
+      "charEnd": 1548
+    },
+    {
+      "id": "s0019",
+      "text": "No one can point to a meeting where they voted on it.",
+      "startMs": 96108.0,
+      "endMs": 98674.0,
+      "charStart": 1549,
+      "charEnd": 1602
+    },
+    {
+      "id": "s0020",
+      "text": "No one remembers signing anything.",
+      "startMs": 98999.0,
+      "endMs": 100892.0,
+      "charStart": 1603,
+      "charEnd": 1637
+    },
+    {
+      "id": "s0021",
+      "text": "At some point the question had quietly shifted—from What do I want? to something closer to What do we need?—without there ever being a committee.",
+      "startMs": 101495.0,
+      "endMs": 110354.0,
+      "charStart": 1638,
+      "charEnd": 1783
+    },
+    {
+      "id": "s0022",
+      "text": "When did it happen?",
+      "startMs": 111167.0,
+      "endMs": 112223.0,
+      "charStart": 1785,
+      "charEnd": 1804
+    },
+    {
+      "id": "s0023",
+      "text": "Probably not in one dramatic season.",
+      "startMs": 112664.0,
+      "endMs": 114603.0,
+      "charStart": 1805,
+      "charEnd": 1841
+    },
+    {
+      "id": "s0024",
+      "text": "More likely in the accumulation of ordinary Tuesdays: the call returned, the visit made, the worry carried home from her voice into his until it stopped feeling like hers alone.",
+      "startMs": 115300.0,
+      "endMs": 125679.0,
+      "charStart": 1842,
+      "charEnd": 2019
+    },
+    {
+      "id": "s0025",
+      "text": "Could they stop it if they wanted?",
+      "startMs": 125888.0,
+      "endMs": 127653.0,
+      "charStart": 2021,
+      "charEnd": 2055
+    },
+    {
+      "id": "s0026",
+      "text": "Maybe.",
+      "startMs": 127862.0,
+      "endMs": 128442.0,
+      "charStart": 2056,
+      "charEnd": 2062
+    },
+    {
+      "id": "s0027",
+      "text": "But wanting honestly had already changed shape.",
+      "startMs": 128651.0,
+      "endMs": 131333.0,
+      "charStart": 2063,
+      "charEnd": 2110
+    },
+    {
+      "id": "s0028",
+      "text": "Her disappointment had begun to alter his imagination.",
+      "startMs": 131577.0,
+      "endMs": 134549.0,
+      "charStart": 2111,
+      "charEnd": 2165
+    },
+    {
+      "id": "s0029",
+      "text": "Her hope had begun to enter his planning.",
+      "startMs": 134724.0,
+      "endMs": 136837.0,
+      "charStart": 2166,
+      "charEnd": 2207
+    },
+    {
+      "id": "s0030",
+      "text": "That is not the same as losing a boundary.",
+      "startMs": 136964.0,
+      "endMs": 139008.0,
+      "charStart": 2208,
+      "charEnd": 2250
+    },
+    {
+      "id": "s0031",
+      "text": "It is something stranger: the boundary of concern expanding while the self remains.",
+      "startMs": 139251.0,
+      "endMs": 144058.0,
+      "charStart": 2251,
+      "charEnd": 2334
+    },
+    {
+      "id": "s0032",
+      "text": "Is this what people mean when they say they became family—not only that they care, but that another person's future has begun to alter their own preferences?",
+      "startMs": 144499.0,
+      "endMs": 152963.0,
+      "charStart": 2336,
+      "charEnd": 2493
+    },
+    {
+      "id": "s0033",
+      "text": "You can see the difference in small choices before you see it in large ones.",
+      "startMs": 153346.0,
+      "endMs": 157189.0,
+      "charStart": 2495,
+      "charEnd": 2571
+    },
+    {
+      "id": "s0034",
+      "text": "You plan a Saturday around someone's exhaustion without feeling heroic about it.",
+      "startMs": 157572.0,
+      "endMs": 161972.0,
+      "charStart": 2573,
+      "charEnd": 2653
+    },
+    {
+      "id": "s0035",
+      "text": "You hear news about their work and feel your own mood shift.",
+      "startMs": 162297.0,
+      "endMs": 165606.0,
+      "charStart": 2655,
+      "charEnd": 2715
+    },
+    {
+      "id": "s0036",
+      "text": "You catch yourself hoping for an outcome that benefits them even when it costs you something real—not because you have been trained to be selfless, but because their good has become part of how you imagine your own.",
+      "startMs": 165757.0,
+      "endMs": 176973.0,
+      "charStart": 2717,
+      "charEnd": 2932
+    },
+    {
+      "id": "s0037",
+      "text": "Their pain is not merely information.",
+      "startMs": 177298.0,
+      "endMs": 179434.0,
+      "charStart": 2934,
+      "charEnd": 2971
+    },
+    {
+      "id": "s0038",
+      "text": "It is weight.",
+      "startMs": 179759.0,
+      "endMs": 180688.0,
+      "charStart": 2973,
+      "charEnd": 2986
+    },
+    {
+      "id": "s0039",
+      "text": "So is their joy.",
+      "startMs": 181291.0,
+      "endMs": 182464.0,
+      "charStart": 2988,
+      "charEnd": 3004
+    },
+    {
+      "id": "s0040",
+      "text": "The expanding boundary",
+      "startMs": 182743.0,
+      "endMs": 184356.0,
+      "charStart": 3006,
+      "charEnd": 3028
+    },
+    {
+      "id": "s0041",
+      "text": "It is strange, if you stop to notice it.",
+      "startMs": 185471.0,
+      "endMs": 187700.0,
+      "charStart": 3030,
+      "charEnd": 3070
+    },
+    {
+      "id": "s0042",
+      "text": "Integration often begins with suffering—not yours, but theirs entering the field of your choices.",
+      "startMs": 188397.0,
+      "endMs": 194167.0,
+      "charStart": 3072,
+      "charEnd": 3169
+    },
+    {
+      "id": "s0043",
+      "text": "You hear the bad week and find yourself rearranging something you had planned.",
+      "startMs": 194445.0,
+      "endMs": 198311.0,
+      "charStart": 3170,
+      "charEnd": 3248
+    },
+    {
+      "id": "s0044",
+      "text": "Then their future enters your imagination.",
+      "startMs": 198486.0,
+      "endMs": 201167.0,
+      "charStart": 3249,
+      "charEnd": 3291
+    },
+    {
+      "id": "s0045",
+      "text": "You begin hoping for outcomes that benefit them even when the benefit is not obviously yours.",
+      "startMs": 201342.0,
+      "endMs": 206578.0,
+      "charStart": 3292,
+      "charEnd": 3385
+    },
+    {
+      "id": "s0046",
+      "text": "Eventually, flourishing becomes partly shared—not merged, but no longer two separate ledgers.",
+      "startMs": 206729.0,
+      "endMs": 212824.0,
+      "charStart": 3386,
+      "charEnd": 3479
+    },
+    {
+      "id": "s0047",
+      "text": "Nothing physical has happened.",
+      "startMs": 213149.0,
+      "endMs": 214833.0,
+      "charStart": 3481,
+      "charEnd": 3511
+    },
+    {
+      "id": "s0048",
+      "text": "No boundary in the body has moved.",
+      "startMs": 215158.0,
+      "endMs": 217178.0,
+      "charStart": 3512,
+      "charEnd": 3546
+    },
+    {
+      "id": "s0049",
+      "text": "Yet the boundary of concern has expanded while the self remains.",
+      "startMs": 217561.0,
+      "endMs": 221346.0,
+      "charStart": 3547,
+      "charEnd": 3611
+    },
+    {
+      "id": "s0050",
+      "text": "That is the mystery integration names—not by solving it, but by staying inside it long enough to recognize what has already happened.",
+      "startMs": 221624.0,
+      "endMs": 229160.0,
+      "charStart": 3613,
+      "charEnd": 3746
+    },
+    {
+      "id": "s0051",
+      "text": "You may know someone whose life has entered yours this way.",
+      "startMs": 229543.0,
+      "endMs": 232469.0,
+      "charStart": 3748,
+      "charEnd": 3807
+    },
+    {
+      "id": "s0052",
+      "text": "A parent you began to plan around without deciding to.",
+      "startMs": 232712.0,
+      "endMs": 235731.0,
+      "charStart": 3808,
+      "charEnd": 3862
+    },
+    {
+      "id": "s0053",
+      "text": "A friend whose bad week rearranged your week before you had language for why.",
+      "startMs": 235940.0,
+      "endMs": 240224.0,
+      "charStart": 3863,
+      "charEnd": 3940
+    },
+    {
+      "id": "s0054",
+      "text": "A partner whose flourishing began to matter inside your own choices until the kitchen table felt like shared ground.",
+      "startMs": 240735.0,
+      "endMs": 246946.0,
+      "charStart": 3941,
+      "charEnd": 4057
+    },
+    {
+      "id": "s0055",
+      "text": "Oh—that's what happened.",
+      "startMs": 247550.0,
+      "endMs": 249187.0,
+      "charStart": 4059,
+      "charEnd": 4083
+    },
+    {
+      "id": "s0056",
+      "text": "Not fusion",
+      "startMs": 249431.0,
+      "endMs": 250185.0,
+      "charStart": 4085,
+      "charEnd": 4095
+    },
+    {
+      "id": "s0057",
+      "text": "Integration is easy to confuse with disappearing.",
+      "startMs": 250243.0,
+      "endMs": 252949.0,
+      "charStart": 4097,
+      "charEnd": 4146
+    },
+    {
+      "id": "s0058",
+      "text": "Some relationships look loving from the outside because one person has learned to make themselves small.",
+      "startMs": 253332.0,
+      "endMs": 258742.0,
+      "charStart": 4148,
+      "charEnd": 4252
+    },
+    {
+      "id": "s0059",
+      "text": "They always adapt.",
+      "startMs": 258986.0,
+      "endMs": 260368.0,
+      "charStart": 4253,
+      "charEnd": 4271
+    },
+    {
+      "id": "s0060",
+      "text": "They always agree.",
+      "startMs": 260484.0,
+      "endMs": 261738.0,
+      "charStart": 4272,
+      "charEnd": 4290
+    },
+    {
+      "id": "s0061",
+      "text": "They always treat the other person's needs as the weather everyone must live under.",
+      "startMs": 261854.0,
+      "endMs": 265952.0,
+      "charStart": 4291,
+      "charEnd": 4374
+    },
+    {
+      "id": "s0062",
+      "text": "That can be devotion.",
+      "startMs": 266335.0,
+      "endMs": 267519.0,
+      "charStart": 4375,
+      "charEnd": 4396
+    },
+    {
+      "id": "s0063",
+      "text": "It can also be fear, habit, or the slow erasure of a self that never learned it was allowed to remain.",
+      "startMs": 267763.0,
+      "endMs": 273858.0,
+      "charStart": 4397,
+      "charEnd": 4499
+    },
+    {
+      "id": "s0064",
+      "text": "Love that integrates does not require you to vanish.",
+      "startMs": 274671.0,
+      "endMs": 277422.0,
+      "charStart": 4501,
+      "charEnd": 4553
+    },
+    {
+      "id": "s0065",
+      "text": "It requires something harder: remaining a person while another person's good becomes real inside your choices.",
+      "startMs": 277805.0,
+      "endMs": 284098.0,
+      "charStart": 4555,
+      "charEnd": 4665
+    },
+    {
+      "id": "s0066",
+      "text": "That is why martyrdom is not integration.",
+      "startMs": 284702.0,
+      "endMs": 287151.0,
+      "charStart": 4667,
+      "charEnd": 4708
+    },
+    {
+      "id": "s0067",
+      "text": "Martyrdom announces the cost.",
+      "startMs": 287964.0,
+      "endMs": 289891.0,
+      "charStart": 4709,
+      "charEnd": 4738
+    },
+    {
+      "id": "s0068",
+      "text": "Integration often does not.",
+      "startMs": 290332.0,
+      "endMs": 292178.0,
+      "charStart": 4739,
+      "charEnd": 4766
+    },
+    {
+      "id": "s0069",
+      "text": "Integration is the quiet rearrangement of what you want when you want honestly—the Saturday given, the move considered, the career deferred, the apology offered because their hurt has become yours in a way you cannot pretend away.",
+      "startMs": 292689.0,
+      "endMs": 306261.0,
+      "charStart": 4767,
+      "charEnd": 4997
+    },
+    {
+      "id": "s0070",
+      "text": "You can integrate badly, of course—confuse control with care, making decisions \"for their own good\" because their flourishing has become so important to you that you stop trusting them with it; fuse identities until no one knows where one life ends and the other begins; call any sacrifice integration because the word sounds nobler than resentment.",
+      "startMs": 307073.0,
+      "endMs": 327866.0,
+      "charStart": 4999,
+      "charEnd": 5348
+    },
+    {
+      "id": "s0071",
+      "text": "The counterfeit is worth naming because the real thing is so common.",
+      "startMs": 328563.0,
+      "endMs": 332232.0,
+      "charStart": 5350,
+      "charEnd": 5418
+    },
+    {
+      "id": "s0072",
+      "text": "Most people who love well are not losing themselves.",
+      "startMs": 332348.0,
+      "endMs": 335308.0,
+      "charStart": 5420,
+      "charEnd": 5472
+    },
+    {
+      "id": "s0073",
+      "text": "They are learning, slowly, how to carry another life without dropping their own.",
+      "startMs": 335424.0,
+      "endMs": 339755.0,
+      "charStart": 5474,
+      "charEnd": 5554
+    },
+    {
+      "id": "s0074",
+      "text": "Not parallel lives either",
+      "startMs": 339871.0,
+      "endMs": 341369.0,
+      "charStart": 5556,
+      "charEnd": 5581
+    },
+    {
+      "id": "s0075",
+      "text": "At the other extreme are relationships that look stable because they are shallow.",
+      "startMs": 341578.0,
+      "endMs": 346036.0,
+      "charStart": 5583,
+      "charEnd": 5664
+    },
+    {
+      "id": "s0076",
+      "text": "Two people can share a house and coordinate schedules and remain, in the deepest sense, adjacent.",
+      "startMs": 346849.0,
+      "endMs": 352526.0,
+      "charStart": 5666,
+      "charEnd": 5763
+    },
+    {
+      "id": "s0077",
+      "text": "They know each other's preferences.",
+      "startMs": 352909.0,
+      "endMs": 354686.0,
+      "charStart": 5764,
+      "charEnd": 5799
+    },
+    {
+      "id": "s0078",
+      "text": "They may even rely on one another.",
+      "startMs": 355011.0,
+      "endMs": 356938.0,
+      "charStart": 5800,
+      "charEnd": 5834
+    },
+    {
+      "id": "s0079",
+      "text": "But their inner lives do not enter each other's choices with any weight.",
+      "startMs": 357263.0,
+      "endMs": 361222.0,
+      "charStart": 5835,
+      "charEnd": 5907
+    },
+    {
+      "id": "s0080",
+      "text": "They live beside each other well.",
+      "startMs": 361501.0,
+      "endMs": 363312.0,
+      "charStart": 5908,
+      "charEnd": 5941
+    },
+    {
+      "id": "s0081",
+      "text": "They do not live inside each other's flourishing.",
+      "startMs": 363556.0,
+      "endMs": 365889.0,
+      "charStart": 5942,
+      "charEnd": 5991
+    },
+    {
+      "id": "s0082",
+      "text": "That is not always a failure.",
+      "startMs": 366133.0,
+      "endMs": 367782.0,
+      "charStart": 5993,
+      "charEnd": 6022
+    },
+    {
+      "id": "s0083",
+      "text": "Not every bond is meant to integrate.",
+      "startMs": 367956.0,
+      "endMs": 370104.0,
+      "charStart": 6023,
+      "charEnd": 6060
+    },
+    {
+      "id": "s0084",
+      "text": "Some coworkers, neighbors, and friendships function beautifully at the level of respect and reliability.",
+      "startMs": 370382.0,
+      "endMs": 376524.0,
+      "charStart": 6061,
+      "charEnd": 6165
+    },
+    {
+      "id": "s0085",
+      "text": "But love, when it deepens, often asks for more than parallel competence.",
+      "startMs": 376803.0,
+      "endMs": 381551.0,
+      "charStart": 6167,
+      "charEnd": 6239
+    },
+    {
+      "id": "s0086",
+      "text": "It asks whether your lives change shape together.",
+      "startMs": 381876.0,
+      "endMs": 384779.0,
+      "charStart": 6241,
+      "charEnd": 6290
+    },
+    {
+      "id": "s0087",
+      "text": "How integration grows",
+      "startMs": 385104.0,
+      "endMs": 386648.0,
+      "charStart": 6292,
+      "charEnd": 6313
+    },
+    {
+      "id": "s0088",
+      "text": "Integration rarely arrives as a revelation.",
+      "startMs": 387763.0,
+      "endMs": 390479.0,
+      "charStart": 6315,
+      "charEnd": 6358
+    },
+    {
+      "id": "s0089",
+      "text": "It grows the way trust grows—through ordinary Tuesdays: a parent learns to read a child's moods before the story arrives; a couple learns which arguments are really about exhaustion; a friend learns when to call and when to simply stay on the line; a grown child learns that a parent's fear is not only their problem—it is part of the family weather now.",
+      "startMs": 390758.0,
+      "endMs": 410994.0,
+      "charStart": 6359,
+      "charEnd": 6713
+    },
+    {
+      "id": "s0090",
+      "text": "None of this means you always choose the other person's good.",
+      "startMs": 411690.0,
+      "endMs": 414558.0,
+      "charStart": 6715,
+      "charEnd": 6776
+    },
+    {
+      "id": "s0091",
+      "text": "Integration is not a vow to lose every contest.",
+      "startMs": 414941.0,
+      "endMs": 417844.0,
+      "charStart": 6777,
+      "charEnd": 6824
+    },
+    {
+      "id": "s0092",
+      "text": "It is the gradual sharing of flourishing—not fusion, not merger, not the fantasy that love means never wanting different things.",
+      "startMs": 418053.0,
+      "endMs": 425994.0,
+      "charStart": 6825,
+      "charEnd": 6953
+    },
+    {
+      "id": "s0093",
+      "text": "Sometimes integrated love says no, sometimes not yet, sometimes yes at cost.",
+      "startMs": 426435.0,
+      "endMs": 432310.0,
+      "charStart": 6955,
+      "charEnd": 7031
+    },
+    {
+      "id": "s0094",
+      "text": "The difference is not whether sacrifice happens.",
+      "startMs": 432821.0,
+      "endMs": 435271.0,
+      "charStart": 7033,
+      "charEnd": 7081
+    },
+    {
+      "id": "s0095",
+      "text": "The difference is whether the sacrifice is chosen from a self that remains, inside a relationship where another person's flourishing has become part of what \"chosen\" means.",
+      "startMs": 435422.0,
+      "endMs": 444779.0,
+      "charStart": 7082,
+      "charEnd": 7254
+    },
+    {
+      "id": "s0096",
+      "text": "What integration does not solve",
+      "startMs": 445476.0,
+      "endMs": 447090.0,
+      "charStart": 7256,
+      "charEnd": 7287
+    },
+    {
+      "id": "s0097",
+      "text": "Integration names something more specific: what can happen after a life has already become weight-bearing inside yours—how two people, still themselves, begin to share the shape of their flourishing over time.",
+      "startMs": 447136.0,
+      "endMs": 459315.0,
+      "charStart": 7289,
+      "charEnd": 7498
+    },
+    {
+      "id": "s0098",
+      "text": "You can integrate beautifully and still discover that another person remains another person.",
+      "startMs": 459640.0,
+      "endMs": 464993.0,
+      "charStart": 7500,
+      "charEnd": 7592
+    },
+    {
+      "id": "s0099",
+      "text": "Love never abolishes difference.",
+      "startMs": 465376.0,
+      "endMs": 467419.0,
+      "charStart": 7593,
+      "charEnd": 7625
+    },
+    {
+      "id": "s0100",
+      "text": "It teaches two different lives to carry one another without becoming one another.",
+      "startMs": 467628.0,
+      "endMs": 471808.0,
+      "charStart": 7626,
+      "charEnd": 7707
+    },
+    {
+      "id": "s0101",
+      "text": "Care—the word we have been circling—remains open.",
+      "startMs": 472621.0,
+      "endMs": 476243.0,
+      "charStart": 7709,
+      "charEnd": 7758
+    }
+  ]
+}

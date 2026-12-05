@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-5-the-mystery-remains-chapter-20-humanitys-long-conversation-about-love",
+  "generationHash": "sha256:592d344c6ace7a22e6f76e4fa1befa28d85d40b2f15d2f331a9c68804fbbe623",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Humanity's Long Conversation About Love",
+      "startMs": 0.0,
+      "endMs": 2346.0,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "id": "s0002",
+      "text": "A grandmother told a child that love is patient.",
+      "startMs": 3042.0,
+      "endMs": 6235.0,
+      "charStart": 41,
+      "charEnd": 89
+    },
+    {
+      "id": "s0003",
+      "text": "A songwriter said love is a battlefield.",
+      "startMs": 6676.0,
+      "endMs": 9532.0,
+      "charStart": 91,
+      "charEnd": 131
+    },
+    {
+      "id": "s0004",
+      "text": "A philosopher said love seeks the good of the other.",
+      "startMs": 9706.0,
+      "endMs": 12574.0,
+      "charStart": 133,
+      "charEnd": 185
+    },
+    {
+      "id": "s0005",
+      "text": "A neuroscientist said attachment systems light up in the brain when bonds form.",
+      "startMs": 12783.0,
+      "endMs": 17787.0,
+      "charStart": 187,
+      "charEnd": 266
+    },
+    {
+      "id": "s0006",
+      "text": "A priest said God is love.",
+      "startMs": 17915.0,
+      "endMs": 19563.0,
+      "charStart": 268,
+      "charEnd": 294
+    },
+    {
+      "id": "s0007",
+      "text": "A poet said love is not love which alters when it alteration finds.",
+      "startMs": 19772.0,
+      "endMs": 23964.0,
+      "charStart": 296,
+      "charEnd": 363
+    },
+    {
+      "id": "s0008",
+      "text": "A teenager said love is when you would die for someone.",
+      "startMs": 24208.0,
+      "endMs": 27586.0,
+      "charStart": 365,
+      "charEnd": 420
+    },
+    {
+      "id": "s0009",
+      "text": "A therapist said love is responsiveness.",
+      "startMs": 27830.0,
+      "endMs": 30407.0,
+      "charStart": 422,
+      "charEnd": 462
+    },
+    {
+      "id": "s0010",
+      "text": "A friend at a wedding said love is showing up.",
+      "startMs": 30582.0,
+      "endMs": 33229.0,
+      "charStart": 464,
+      "charEnd": 510
+    },
+    {
+      "id": "s0011",
+      "text": "They were not all saying the same thing.",
+      "startMs": 33438.0,
+      "endMs": 35342.0,
+      "charStart": 512,
+      "charEnd": 552
+    },
+    {
+      "id": "s0012",
+      "text": "They were also not saying entirely different things.",
+      "startMs": 35551.0,
+      "endMs": 38163.0,
+      "charStart": 554,
+      "charEnd": 606
+    },
+    {
+      "id": "s0013",
+      "text": "They were, it seems, paying attention.",
+      "startMs": 38337.0,
+      "endMs": 40752.0,
+      "charStart": 608,
+      "charEnd": 646
+    },
+    {
+      "id": "s0014",
+      "text": "No one observer could map the whole territory.",
+      "startMs": 41077.0,
+      "endMs": 43840.0,
+      "charStart": 648,
+      "charEnd": 694
+    },
+    {
+      "id": "s0015",
+      "text": "Over centuries, the observations accumulate—each tradition tracing a different coastline of the same phenomenon.",
+      "startMs": 44165.0,
+      "endMs": 50782.0,
+      "charStart": 695,
+      "charEnd": 807
+    },
+    {
+      "id": "s0016",
+      "text": "An archive is not agreement.",
+      "startMs": 51166.0,
+      "endMs": 53023.0,
+      "charStart": 808,
+      "charEnd": 836
+    },
+    {
+      "id": "s0017",
+      "text": "It is accumulation: partial witnesses, century after century, each noticing something the others could not quite see from where they stood.",
+      "startMs": 53348.0,
+      "endMs": 61627.0,
+      "charStart": 837,
+      "charEnd": 976
+    },
+    {
+      "id": "s0018",
+      "text": "A long conversation, not one answer",
+      "startMs": 62579.0,
+      "endMs": 65702.0,
+      "charStart": 978,
+      "charEnd": 1013
+    },
+    {
+      "id": "s0019",
+      "text": "If you have read this far, you already know the posture of this book: look first, name carefully, resist the sentence that explains too much too soon.",
+      "startMs": 66654.0,
+      "endMs": 76766.0,
+      "charStart": 1015,
+      "charEnd": 1165
+    },
+    {
+      "id": "s0020",
+      "text": "Humanity has been doing that for a very long time—not always well, not always humbly, but with remarkable persistence.",
+      "startMs": 77579.0,
+      "endMs": 85601.0,
+      "charStart": 1167,
+      "charEnd": 1285
+    },
+    {
+      "id": "s0021",
+      "text": "We keep writing songs that make strangers cry in cars.",
+      "startMs": 86298.0,
+      "endMs": 89467.0,
+      "charStart": 1287,
+      "charEnd": 1341
+    },
+    {
+      "id": "s0022",
+      "text": "We keep making vows in front of witnesses.",
+      "startMs": 89792.0,
+      "endMs": 92381.0,
+      "charStart": 1342,
+      "charEnd": 1384
+    },
+    {
+      "id": "s0023",
+      "text": "We keep telling children stories about mothers who will not stop coming back, about toys that become real through devotion, about pigs saved because someone saw them clearly.",
+      "startMs": 92706.0,
+      "endMs": 103236.0,
+      "charStart": 1385,
+      "charEnd": 1559
+    },
+    {
+      "id": "s0024",
+      "text": "We keep arguing in philosophy seminars, in scriptures, in therapy offices, in kitchens at midnight when someone asks a question no one can answer cleanly.",
+      "startMs": 103840.0,
+      "endMs": 112919.0,
+      "charStart": 1560,
+      "charEnd": 1714
+    },
+    {
+      "id": "s0025",
+      "text": "That accumulation is not proof that one tradition has won.",
+      "startMs": 113523.0,
+      "endMs": 117192.0,
+      "charStart": 1716,
+      "charEnd": 1774
+    },
+    {
+      "id": "s0026",
+      "text": "It is evidence that love keeps exceeding our explanations—and that humanity has been willing to keep a record anyway: songs, vows, stories, arguments, kitchen-table questions at midnight when no one can answer cleanly.",
+      "startMs": 117633.0,
+      "endMs": 130926.0,
+      "charStart": 1776,
+      "charEnd": 1994
+    },
+    {
+      "id": "s0027",
+      "text": "What different observers notice",
+      "startMs": 131739.0,
+      "endMs": 133503.0,
+      "charStart": 1996,
+      "charEnd": 2027
+    },
+    {
+      "id": "s0028",
+      "text": "Philosophers have often asked what love is for—whether it educates the soul, whether it distorts judgment, whether it reveals what is good, whether it is a form of attention or desire or will.",
+      "startMs": 133538.0,
+      "endMs": 145043.0,
+      "charStart": 2029,
+      "charEnd": 2221
+    },
+    {
+      "id": "s0029",
+      "text": "Religions have often placed love at the center of what humans owe one another and what the divine asks of us—mercy, covenant, neighbor, forgiveness, the impossible standard that still somehow guides real lives.",
+      "startMs": 146158.0,
+      "endMs": 159149.0,
+      "charStart": 2223,
+      "charEnd": 2433
+    },
+    {
+      "id": "s0030",
+      "text": "Psychologists have watched what happens in bodies and families when bonds form and break—attachment, repair, the patterns children carry into adulthood, the ways fear masquerades as protection.",
+      "startMs": 159962.0,
+      "endMs": 171839.0,
+      "charStart": 2435,
+      "charEnd": 2628
+    },
+    {
+      "id": "s0031",
+      "text": "Poets and songwriters have preserved what theory often misses—the particular ache of wanting someone, the grief of losing them, the ordinary miracle of being known, the shame of failing someone you love, the relief of being forgiven.",
+      "startMs": 172222.0,
+      "endMs": 185747.0,
+      "charStart": 2630,
+      "charEnd": 2863
+    },
+    {
+      "id": "s0032",
+      "text": "Grandparents, if we are lucky, have said quieter things without calling them philosophy: Stay for dinner.",
+      "startMs": 186258.0,
+      "endMs": 192771.0,
+      "charStart": 2865,
+      "charEnd": 2970
+    },
+    {
+      "id": "s0033",
+      "text": "Call me when you get there.",
+      "startMs": 193375.0,
+      "endMs": 194733.0,
+      "charStart": 2971,
+      "charEnd": 2998
+    },
+    {
+      "id": "s0034",
+      "text": "I am proud of you.",
+      "startMs": 195244.0,
+      "endMs": 196289.0,
+      "charStart": 2999,
+      "charEnd": 3017
+    },
+    {
+      "id": "s0035",
+      "text": "I am still here.",
+      "startMs": 196730.0,
+      "endMs": 197810.0,
+      "charStart": 3018,
+      "charEnd": 3034
+    },
+    {
+      "id": "s0036",
+      "text": "None of these observers has the whole picture, but each has noticed something real.",
+      "startMs": 198507.0,
+      "endMs": 202918.0,
+      "charStart": 3036,
+      "charEnd": 3119
+    },
+    {
+      "id": "s0037",
+      "text": "They are not competitors in a final debate.",
+      "startMs": 203429.0,
+      "endMs": 205670.0,
+      "charStart": 3120,
+      "charEnd": 3163
+    },
+    {
+      "id": "s0038",
+      "text": "They are witnesses in a long conversation—each voice partial, none dispensable.",
+      "startMs": 205995.0,
+      "endMs": 211568.0,
+      "charStart": 3164,
+      "charEnd": 3243
+    },
+    {
+      "id": "s0039",
+      "text": "Why no single explanation wins",
+      "startMs": 211951.0,
+      "endMs": 214145.0,
+      "charStart": 3245,
+      "charEnd": 3275
+    },
+    {
+      "id": "s0040",
+      "text": "One reason love is hard to explain is that we keep asking one word to do too much work—as we noticed near the beginning of this book.",
+      "startMs": 215260.0,
+      "endMs": 223039.0,
+      "charStart": 3277,
+      "charEnd": 3410
+    },
+    {
+      "id": "s0041",
+      "text": "Romance, loyalty, mercy, desire, duty, delight, staying, repair.",
+      "startMs": 223550.0,
+      "endMs": 230539.0,
+      "charStart": 3411,
+      "charEnd": 3475
+    },
+    {
+      "id": "s0042",
+      "text": "They are related.",
+      "startMs": 230922.0,
+      "endMs": 232025.0,
+      "charStart": 3476,
+      "charEnd": 3493
+    },
+    {
+      "id": "s0043",
+      "text": "They are not identical.",
+      "startMs": 232199.0,
+      "endMs": 233488.0,
+      "charStart": 3494,
+      "charEnd": 3517
+    },
+    {
+      "id": "s0044",
+      "text": "Another reason is particularity.",
+      "startMs": 233929.0,
+      "endMs": 236019.0,
+      "charStart": 3519,
+      "charEnd": 3551
+    },
+    {
+      "id": "s0045",
+      "text": "Science can describe attachment.",
+      "startMs": 236402.0,
+      "endMs": 238294.0,
+      "charStart": 3552,
+      "charEnd": 3584
+    },
+    {
+      "id": "s0046",
+      "text": "Evolution can describe kin preference.",
+      "startMs": 238573.0,
+      "endMs": 241162.0,
+      "charStart": 3585,
+      "charEnd": 3623
+    },
+    {
+      "id": "s0047",
+      "text": "Psychology can describe bonding.",
+      "startMs": 241371.0,
+      "endMs": 243263.0,
+      "charStart": 3624,
+      "charEnd": 3656
+    },
+    {
+      "id": "s0048",
+      "text": "History can describe the forms love takes in different cultures.",
+      "startMs": 243588.0,
+      "endMs": 247570.0,
+      "charStart": 3657,
+      "charEnd": 3721
+    },
+    {
+      "id": "s0049",
+      "text": "None of those fully answers why this person became weight-bearing inside your life and not another.",
+      "startMs": 247896.0,
+      "endMs": 253259.0,
+      "charStart": 3722,
+      "charEnd": 3821
+    },
+    {
+      "id": "s0050",
+      "text": "A third reason is that love is not only an idea.",
+      "startMs": 253701.0,
+      "endMs": 256754.0,
+      "charStart": 3823,
+      "charEnd": 3871
+    },
+    {
+      "id": "s0051",
+      "text": "It is something people do on Tuesdays.",
+      "startMs": 256905.0,
+      "endMs": 259076.0,
+      "charStart": 3872,
+      "charEnd": 3910
+    },
+    {
+      "id": "s0052",
+      "text": "That is why the conversation continues.",
+      "startMs": 259401.0,
+      "endMs": 261897.0,
+      "charStart": 3912,
+      "charEnd": 3951
+    },
+    {
+      "id": "s0053",
+      "text": "Not because humanity is confused—though we are—but because the thing we are trying to speak about keeps moving through lived relationships faster than any single vocabulary can capture.",
+      "startMs": 262222.0,
+      "endMs": 272892.0,
+      "charStart": 3952,
+      "charEnd": 4137
+    },
+    {
+      "id": "s0054",
+      "text": "What we can say without lying",
+      "startMs": 273333.0,
+      "endMs": 275423.0,
+      "charStart": 4139,
+      "charEnd": 4168
+    },
+    {
+      "id": "s0055",
+      "text": "We can say that love is recognized before it is explained.",
+      "startMs": 276538.0,
+      "endMs": 280033.0,
+      "charStart": 4170,
+      "charEnd": 4228
+    },
+    {
+      "id": "s0056",
+      "text": "We can say that people answer one another's lives through seeing, giving, staying, and repair—and that those movements can deepen when connection grows sturdy, when trust carries weight, when flourishing begins to share, when belonging survives imperfection, when freedom keeps love from becoming possession.",
+      "startMs": 280543.0,
+      "endMs": 299538.0,
+      "charStart": 4230,
+      "charEnd": 4538
+    },
+    {
+      "id": "s0057",
+      "text": "We can say that care names a mystery we have not earned the right to solve.",
+      "startMs": 300141.0,
+      "endMs": 303915.0,
+      "charStart": 4540,
+      "charEnd": 4615
+    },
+    {
+      "id": "s0058",
+      "text": "We can say that love includes the self that loves.",
+      "startMs": 304356.0,
+      "endMs": 307328.0,
+      "charStart": 4617,
+      "charEnd": 4667
+    },
+    {
+      "id": "s0059",
+      "text": "We can say that humanity has preserved an astonishing archive of observations about all of this—not because the archive is always wise, but because the phenomenon matters enough that we keep returning to it, adding one partial witness after another.",
+      "startMs": 307653.0,
+      "endMs": 322050.0,
+      "charStart": 4669,
+      "charEnd": 4918
+    },
+    {
+      "id": "s0060",
+      "text": "And we can say, without closing the question, that greater understanding does not always remove wonder.",
+      "startMs": 322294.0,
+      "endMs": 328563.0,
+      "charStart": 4920,
+      "charEnd": 5023
+    },
+    {
+      "id": "s0061",
+      "text": "Still open",
+      "startMs": 329863.0,
+      "endMs": 330630.0,
+      "charStart": 5025,
+      "charEnd": 5035
+    },
+    {
+      "id": "s0062",
+      "text": "This book did not begin by claiming to define love.",
+      "startMs": 331930.0,
+      "endMs": 334937.0,
+      "charStart": 5037,
+      "charEnd": 5088
+    },
+    {
+      "id": "s0063",
+      "text": "It began with recognition.",
+      "startMs": 335053.0,
+      "endMs": 336679.0,
+      "charStart": 5090,
+      "charEnd": 5116
+    },
+    {
+      "id": "s0064",
+      "text": "It ends, if endings are allowed in a conversation that does not stop, by adding one more set of observations to a map no single generation could draw alone—and by returning you to ordinary lives, ordinary rooms, ordinary people attempting to answer one another with more attention than they sometimes feel they have.",
+      "startMs": 337062.0,
+      "endMs": 355116.0,
+      "charStart": 5118,
+      "charEnd": 5434
+    },
+    {
+      "id": "s0065",
+      "text": "Care remains open.",
+      "startMs": 355499.0,
+      "endMs": 357298.0,
+      "charStart": 5436,
+      "charEnd": 5454
+    },
+    {
+      "id": "s0066",
+      "text": "So does the question of why.",
+      "startMs": 357542.0,
+      "endMs": 359237.0,
+      "charStart": 5456,
+      "charEnd": 5484
+    },
+    {
+      "id": "s0067",
+      "text": "That may be fitting.",
+      "startMs": 359446.0,
+      "endMs": 360537.0,
+      "charStart": 5486,
+      "charEnd": 5506
+    },
+    {
+      "id": "s0068",
+      "text": "A phenomenon this large does not need a final sentence.",
+      "startMs": 360921.0,
+      "endMs": 364380.0,
+      "charStart": 5507,
+      "charEnd": 5562
+    },
+    {
+      "id": "s0069",
+      "text": "Love is easy to describe.",
+      "startMs": 364589.0,
+      "endMs": 366633.0,
+      "charStart": 5564,
+      "charEnd": 5589
+    },
+    {
+      "id": "s0070",
+      "text": "It is difficult to explain.",
+      "startMs": 366668.0,
+      "endMs": 368339.0,
+      "charStart": 5591,
+      "charEnd": 5618
+    },
+    {
+      "id": "s0071",
+      "text": "Humanity has not stopped trying, and neither should we—not because we expect to finish the work, but because the work is worthy, because people we love are still here, because the Tuesday is still happening, and because, in the middle of all our incomplete theories, someone still puts toast on the table, still returns the call, still says Come in, still stays long enough for the truth to be told.",
+      "startMs": 368548.0,
+      "endMs": 393336.0,
+      "charStart": 5620,
+      "charEnd": 6019
+    },
+    {
+      "id": "s0072",
+      "text": "That is not everything.",
+      "startMs": 393940.0,
+      "endMs": 395252.0,
+      "charStart": 6021,
+      "charEnd": 6044
+    }
+  ]
+}

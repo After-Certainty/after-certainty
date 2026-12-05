@@ -1,352 +1,304 @@
 {
   "schemaVersion": 1,
   "unitId": "chapter-when-moral-seriousness-scales-front-matter-introduction",
-  "generationHash": "sha256:bdb26018fbcf469a672eeffe494efb70e1045ee63a2eea0fc9b9ea4d0e8cac3c",
+  "generationHash": "sha256:c29940bc746e50f0d88a444e4b52d1e3458d52b838e5a1a7ec51955c3eff4316",
   "granularity": "segment-only",
   "segments": [
     {
       "id": "s0001",
       "text": "Introduction",
       "startMs": 0.0,
-      "endMs": 743.0,
+      "endMs": 882.0,
       "charStart": 0,
       "charEnd": 12
     },
     {
       "id": "s0002",
       "text": "The Scaling Question",
-      "startMs": 1254.0,
-      "endMs": 2461.0,
+      "startMs": 1265.0,
+      "endMs": 2542.0,
       "charStart": 14,
       "charEnd": 34
     },
     {
       "id": "s0003",
-      "text": "Moral seriousness does not disappear when systems grow.",
-      "startMs": 3274.0,
-      "endMs": 6734.0,
+      "text": "Some decisions are difficult because people disagree about what matters.",
+      "startMs": 2983.0,
+      "endMs": 6965.0,
       "charStart": 36,
-      "charEnd": 91
+      "charEnd": 108
     },
     {
       "id": "s0004",
-      "text": "But the conditions that support it change.",
-      "startMs": 6734.0,
-      "endMs": 9288.0,
-      "charStart": 91,
-      "charEnd": 133
+      "text": "Others are difficult because people agree about what matters and still cannot make everyone's needs fit together.",
+      "startMs": 7407.0,
+      "endMs": 13560.0,
+      "charStart": 109,
+      "charEnd": 222
     },
     {
       "id": "s0005",
-      "text": "At small scale, restraint tends to be visible and reciprocated.",
-      "startMs": 9462.0,
-      "endMs": 13688.0,
-      "charStart": 136,
-      "charEnd": 199
+      "text": "A neighborhood meal program needs volunteers who can go home at a reasonable hour.",
+      "startMs": 13885.0,
+      "endMs": 18529.0,
+      "charStart": 224,
+      "charEnd": 306
     },
     {
       "id": "s0006",
-      "text": "Harm lands somewhere specific.",
-      "startMs": 13688.0,
-      "endMs": 15755.0,
-      "charStart": 199,
-      "charEnd": 229
+      "text": "It also serves people whose work schedules make an early closing time difficult.",
+      "startMs": 18854.0,
+      "endMs": 23475.0,
+      "charStart": 307,
+      "charEnd": 387
     },
     {
       "id": "s0007",
-      "text": "Authority can be challenged without threatening the survival of the system itself.",
-      "startMs": 15755.0,
-      "endMs": 20283.0,
-      "charStart": 229,
-      "charEnd": 311
+      "text": "A regional network needs dependable routes and shared rules.",
+      "startMs": 23591.0,
+      "endMs": 27539.0,
+      "charStart": 388,
+      "charEnd": 448
     },
     {
       "id": "s0008",
-      "text": "Decisions and consequences remain close enough to one another that feedback corrects excess before it hardens.",
-      "startMs": 20283.0,
-      "endMs": 26947.0,
-      "charStart": 311,
-      "charEnd": 421
+      "text": "Those rules can make life harder for recipients whose circumstances do not appear in its reports.",
+      "startMs": 27655.0,
+      "endMs": 33878.0,
+      "charStart": 449,
+      "charEnd": 546
     },
     {
       "id": "s0009",
-      "text": "Under these conditions, moral seriousness functions with relative stability.",
-      "startMs": 26947.0,
-      "endMs": 31812.0,
-      "charStart": 421,
-      "charEnd": 497
+      "text": "There is no simple division here between compassionate people and efficient people.",
+      "startMs": 34261.0,
+      "endMs": 38847.0,
+      "charStart": 548,
+      "charEnd": 631
     },
     {
       "id": "s0010",
-      "text": "Scale alters those conditions.",
-      "startMs": 32706.0,
-      "endMs": 34958.0,
-      "charStart": 503,
-      "charEnd": 533
+      "text": "The same decision can relieve one group and burden another.",
+      "startMs": 39056.0,
+      "endMs": 42806.0,
+      "charStart": 632,
+      "charEnd": 691
     },
     {
       "id": "s0011",
-      "text": "As systems expand, proximity diminishes.",
-      "startMs": 35341.0,
-      "endMs": 38313.0,
-      "charStart": 535,
-      "charEnd": 575
+      "text": "A person making it may be conscientious, informed, and still wrong about whose costs have been counted.",
+      "startMs": 43084.0,
+      "endMs": 49098.0,
+      "charStart": 692,
+      "charEnd": 795
     },
     {
       "id": "s0012",
-      "text": "Leaders make decisions that affect people they will never meet.",
-      "startMs": 38313.0,
-      "endMs": 41599.0,
-      "charStart": 575,
-      "charEnd": 638
+      "text": "This book asks what happens to moral seriousness as the reach of such decisions grows.",
+      "startMs": 49702.0,
+      "endMs": 55356.0,
+      "charStart": 797,
+      "charEnd": 883
     },
     {
       "id": "s0013",
-      "text": "Consequences travel through layers of process before returning as data rather than experience.",
-      "startMs": 41599.0,
-      "endMs": 47462.0,
-      "charStart": 638,
-      "charEnd": 732
+      "text": "The question first took shape for me in small, recurring relationships, where authority and consequence were close enough to meet.",
+      "startMs": 56052.0,
+      "endMs": 63738.0,
+      "charStart": 885,
+      "charEnd": 1015
     },
     {
       "id": "s0014",
-      "text": "Reciprocity becomes uneven.",
-      "startMs": 47462.0,
-      "endMs": 50457.0,
-      "charStart": 732,
-      "charEnd": 759
+      "text": "A person could question a decision and expect to see the person who made it again.",
+      "startMs": 64063.0,
+      "endMs": 68475.0,
+      "charStart": 1016,
+      "charEnd": 1098
     },
     {
       "id": "s0015",
-      "text": "Some actors remain exposed to consequence; others become insulated from it.",
-      "startMs": 50457.0,
-      "endMs": 55798.0,
-      "charStart": 759,
-      "charEnd": 834
+      "text": "Sometimes that proximity encouraged restraint.",
+      "startMs": 68916.0,
+      "endMs": 71842.0,
+      "charStart": 1099,
+      "charEnd": 1145
     },
     {
       "id": "s0016",
-      "text": "What once felt relational becomes administrative.",
-      "startMs": 56970.0,
-      "endMs": 59908.0,
-      "charStart": 839,
-      "charEnd": 888
+      "text": "Sometimes it did not.",
+      "startMs": 72167.0,
+      "endMs": 73490.0,
+      "charStart": 1146,
+      "charEnd": 1167
     },
     {
       "id": "s0017",
-      "text": "Distance does not eliminate responsibility.",
-      "startMs": 60349.0,
-      "endMs": 62880.0,
-      "charStart": 890,
-      "charEnd": 933
+      "text": "Familiarity can expose harm, but it can also make dissent expensive.",
+      "startMs": 73873.0,
+      "endMs": 78993.0,
+      "charStart": 1168,
+      "charEnd": 1236
     },
     {
       "id": "s0018",
-      "text": "It alters incentives.",
-      "startMs": 63158.0,
-      "endMs": 64714.0,
-      "charStart": 934,
-      "charEnd": 955
+      "text": "At larger scale, the problem changes.",
+      "startMs": 79237.0,
+      "endMs": 81687.0,
+      "charStart": 1238,
+      "charEnd": 1275
     },
     {
       "id": "s0019",
-      "text": "When consequence becomes abstract, it can be displaced more easily.",
-      "startMs": 64958.0,
-      "endMs": 68998.0,
-      "charStart": 957,
-      "charEnd": 1024
+      "text": "Decisions must travel farther.",
+      "startMs": 81896.0,
+      "endMs": 84148.0,
+      "charStart": 1276,
+      "charEnd": 1306
     },
     {
       "id": "s0020",
-      "text": "When reciprocity weakens, restraint becomes less self-reinforcing.",
-      "startMs": 68998.0,
-      "endMs": 73457.0,
-      "charStart": 1024,
-      "charEnd": 1090
+      "text": "People responsible for them cannot meet everyone affected.",
+      "startMs": 84473.0,
+      "endMs": 88002.0,
+      "charStart": 1307,
+      "charEnd": 1365
     },
     {
       "id": "s0021",
-      "text": "Actions that tolerate externalized cost often move faster than those that absorb it.",
-      "startMs": 73457.0,
-      "endMs": 78774.0,
-      "charStart": 1090,
-      "charEnd": 1174
+      "text": "Data and procedure become indispensable, even as they make some consequences difficult to see.",
+      "startMs": 88281.0,
+      "endMs": 94399.0,
+      "charStart": 1366,
+      "charEnd": 1460
     },
     {
       "id": "s0022",
-      "text": "Under these conditions, moral seriousness may continue to guide individuals, but it no longer operates within the same structural equilibrium.",
-      "startMs": 78774.0,
-      "endMs": 87319.0,
-      "charStart": 1174,
-      "charEnd": 1316
+      "text": "Responsibilities divide across offices and teams.",
+      "startMs": 94910.0,
+      "endMs": 98265.0,
+      "charStart": 1461,
+      "charEnd": 1510
     },
     {
       "id": "s0023",
-      "text": "This book asks how moral seriousness functions under those altered",
-      "startMs": 88236.0,
-      "endMs": 91974.0,
-      "charStart": 1321,
-      "charEnd": 1387
+      "text": "The people who know what is happening may not have the power to change it.",
+      "startMs": 98474.0,
+      "endMs": 102294.0,
+      "charStart": 1511,
+      "charEnd": 1585
     },
     {
       "id": "s0024",
-      "text": "conditions.",
-      "startMs": 92009.0,
-      "endMs": 92752.0,
-      "charStart": 1388,
-      "charEnd": 1399
+      "text": "None of that means that institutions become less moral simply by growing.",
+      "startMs": 102898.0,
+      "endMs": 107414.0,
+      "charStart": 1587,
+      "charEnd": 1660
     },
     {
       "id": "s0025",
-      "text": "It does not assume that scale corrupts.",
-      "startMs": 93356.0,
-      "endMs": 95469.0,
-      "charStart": 1401,
-      "charEnd": 1440
+      "text": "It means that the conditions supporting judgment no longer arrange themselves in the same way.",
+      "startMs": 107855.0,
+      "endMs": 113265.0,
+      "charStart": 1661,
+      "charEnd": 1755
     },
     {
       "id": "s0026",
-      "text": "It does not argue that escalation is inevitable.",
-      "startMs": 95469.0,
-      "endMs": 98430.0,
-      "charStart": 1440,
-      "charEnd": 1488
+      "text": "The chapters that follow examine those conditions rather than assuming their outcome.",
+      "startMs": 114217.0,
+      "endMs": 119024.0,
+      "charStart": 1757,
+      "charEnd": 1842
     },
     {
       "id": "s0027",
-      "text": "It does not suggest that restraint is futile.",
-      "startMs": 98697.0,
-      "endMs": 101216.0,
-      "charStart": 1490,
-      "charEnd": 1535
+      "text": "Part I considers what proximity, mutual dependence, and the ability to challenge authority can make possible—and what even small communities fail to guarantee.",
+      "startMs": 119627.0,
+      "endMs": 129902.0,
+      "charStart": 1843,
+      "charEnd": 2002
     },
     {
       "id": "s0028",
-      "text": "It examines how proximity, reciprocity, and visible consequence create moral density—and how that density thins as systems grow.",
-      "startMs": 101216.0,
-      "endMs": 110028.0,
-      "charStart": 1535,
-      "charEnd": 1663
+      "text": "Part II follows distance and unequal exposure into a regional decision where some actions can be completed before others have a chance to register their costs.",
+      "startMs": 130286.0,
+      "endMs": 140050.0,
+      "charStart": 2003,
+      "charEnd": 2162
     },
     {
       "id": "s0029",
-      "text": "At small scale, authority remains contestable because dissent does not threaten systemic collapse.",
-      "startMs": 110423.0,
-      "endMs": 116170.0,
-      "charStart": 1666,
-      "charEnd": 1764
+      "text": "Part III asks what happens when the effort to remain careful begins to feel like a disadvantage.",
+      "startMs": 140375.0,
+      "endMs": 146296.0,
+      "charStart": 2163,
+      "charEnd": 2259
     },
     {
       "id": "s0030",
-      "text": "At larger scale, contestation can feel destabilizing.",
-      "startMs": 116170.0,
-      "endMs": 119595.0,
-      "charStart": 1764,
-      "charEnd": 1817
+      "text": "Part IV considers whether institutions can preserve room for correction without pretending to eliminate conflict.",
+      "startMs": 147248.0,
+      "endMs": 154284.0,
+      "charStart": 2260,
+      "charEnd": 2373
     },
     {
       "id": "s0031",
-      "text": "Pressure to consolidate, accelerate, or harden authority increases.",
-      "startMs": 119595.0,
-      "endMs": 123624.0,
-      "charStart": 1817,
-      "charEnd": 1884
+      "text": "Two invented meal-program settings recur through the book.",
+      "startMs": 155398.0,
+      "endMs": 159125.0,
+      "charStart": 2375,
+      "charEnd": 2433
     },
     {
       "id": "s0032",
-      "text": "These pressures are not proof of moral failure.",
-      "startMs": 124309.0,
-      "endMs": 126723.0,
-      "charStart": 1887,
-      "charEnd": 1934
+      "text": "They are not evidence that events unfolded in a particular organization.",
+      "startMs": 159566.0,
+      "endMs": 163490.0,
+      "charStart": 2434,
+      "charEnd": 2506
     },
     {
       "id": "s0033",
-      "text": "They are structural responses to complexity and distance.",
-      "startMs": 126723.0,
-      "endMs": 130322.0,
-      "charStart": 1934,
-      "charEnd": 1991
+      "text": "They give us a way to keep the different responsibilities in view while examining how decisions change as they move from one room into a larger system.",
+      "startMs": 163815.0,
+      "endMs": 172233.0,
+      "charStart": 2507,
+      "charEnd": 2658
     },
     {
       "id": "s0034",
-      "text": "The question, then, is not whether moral seriousness is valid.",
-      "startMs": 130566.0,
-      "endMs": 133933.0,
-      "charStart": 1994,
-      "charEnd": 2056
+      "text": "The argument is deliberately limited.",
+      "startMs": 172836.0,
+      "endMs": 174891.0,
+      "charStart": 2660,
+      "charEnd": 2697
     },
     {
       "id": "s0035",
-      "text": "It is how it operates when proximity fades, asymmetry increases, and incentives shift.",
-      "startMs": 133933.0,
-      "endMs": 139471.0,
-      "charStart": 2056,
-      "charEnd": 2142
+      "text": "It does not promise that restraint always wins, that consultation solves every conflict, or that slow decisions are more responsible than fast ones.",
+      "startMs": 175135.0,
+      "endMs": 183680.0,
+      "charStart": 2698,
+      "charEnd": 2846
     },
     {
       "id": "s0036",
-      "text": "Judgment does not become obsolete under scale.",
-      "startMs": 139970.0,
-      "endMs": 142408.0,
-      "charStart": 2145,
-      "charEnd": 2191
+      "text": "It asks something harder to settle: when the costs of a decision become easier to move away from the people making it, what keeps those costs within reach of judgment?",
+      "startMs": 184005.0,
+      "endMs": 193444.0,
+      "charStart": 2847,
+      "charEnd": 3014
     },
     {
       "id": "s0037",
-      "text": "It becomes more costly.",
-      "startMs": 142582.0,
-      "endMs": 143952.0,
-      "charStart": 2192,
-      "charEnd": 2215
-    },
-    {
-      "id": "s0038",
-      "text": "It becomes more difficult to absorb harm when harm can be hidden.",
-      "startMs": 144277.0,
-      "endMs": 147969.0,
-      "charStart": 2217,
-      "charEnd": 2282
-    },
-    {
-      "id": "s0039",
-      "text": "It becomes more difficult to preserve contestability when dissent threatens stability.",
-      "startMs": 147969.0,
-      "endMs": 152822.0,
-      "charStart": 2282,
-      "charEnd": 2368
-    },
-    {
-      "id": "s0040",
-      "text": "It becomes more difficult to move slowly when others move quickly under reduced constraint.",
-      "startMs": 152822.0,
-      "endMs": 157548.0,
-      "charStart": 2368,
-      "charEnd": 2459
-    },
-    {
-      "id": "s0041",
-      "text": "These pressures do not determine outcomes.",
-      "startMs": 158163.0,
-      "endMs": 160625.0,
-      "charStart": 2463,
-      "charEnd": 2505
-    },
-    {
-      "id": "s0042",
-      "text": "But they shape the terrain on which decisions are made.",
-      "startMs": 160625.0,
-      "endMs": 163457.0,
-      "charStart": 2505,
-      "charEnd": 2560
-    },
-    {
-      "id": "s0043",
-      "text": "Understanding that terrain is the purpose of this book.",
-      "startMs": 163724.0,
-      "endMs": 166813.0,
-      "charStart": 2563,
-      "charEnd": 2618
+      "text": "That is the scaling question.",
+      "startMs": 193688.0,
+      "endMs": 195650.0,
+      "charStart": 3016,
+      "charEnd": 3045
     }
   ]
 }

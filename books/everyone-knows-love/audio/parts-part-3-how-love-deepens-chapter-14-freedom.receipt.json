@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-14-freedom",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-3-how-love-deepens-chapter-14-freedom",
+  "sourcePath": "parts/part-3-how-love-deepens/chapter-14-freedom.md",
+  "sourceHash": "sha256:bb05c3d739cccf25e017c266fc53f9da7085462137ffbfafb6829eda5048902e",
+  "spokenTextHash": "sha256:ce6635c96986bad9f8e7418428880007d0b47bbce2f13d59f098722d38eff276",
+  "generationHash": "sha256:d0234eaba3637c483297fbd12bf25a8d61ad025b614faf7b9c305b20233bce74",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 5106,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1276.5,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1276.5,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-14-freedom.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-14-freedom.mp3",
+  "audioSha256": "sha256:b9103f4d9f4db7ce8117b387500353bac0b0a980dd599d7c4bdd43a81f67b86a",
+  "generatedAt": "2026-12-05T14:42:15Z"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-back-matter-appendix-do-we-really-love-pizza",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "back-matter-appendix-do-we-really-love-pizza",
+  "sourcePath": "back-matter/appendix-do-we-really-love-pizza.md",
+  "sourceHash": "sha256:907782195e99bf7071050448c868e51d8acd36fee233d25cd740eca7d7211f18",
+  "spokenTextHash": "sha256:b40eee076573847beffdaa2521007c8a9493ed352c814514f5261be49b0c8ea5",
+  "generationHash": "sha256:c93c815cb864b054aa8434de4b3e5db7301714e0549c77a7a0a2c673eb06edc6",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 2878,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 719.5,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 719.5,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/back-matter-appendix-do-we-really-love-pizza.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/back-matter-appendix-do-we-really-love-pizza.mp3",
+  "audioSha256": "sha256:e1c65108203c0118f24ae633c7b4898995dff8cff4485da29aa6d74c28d8d621",
+  "generatedAt": "2026-12-05T14:43:13Z"
+}

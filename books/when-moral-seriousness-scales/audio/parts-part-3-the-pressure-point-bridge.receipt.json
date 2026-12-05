@@ -4,9 +4,9 @@
   "editionSlug": "when-moral-seriousness-scales",
   "chapterSlug": "parts-part-3-the-pressure-point-bridge",
   "sourcePath": "parts/part-3-the-pressure-point/bridge.md",
-  "sourceHash": "sha256:0fdee455ec26f0526bf1a63ee18e5848b13abad41b52faf3b286c854f73ad973",
-  "spokenTextHash": "sha256:0df33915be660bee5c9ff77c1a091d1f813d90e31a8c9927cfcd204f11b86983",
-  "generationHash": "sha256:87f2a045dd50ba379b5e3b88ca2f6197d6d76970d667f89d7be2a5b6212b6665",
+  "sourceHash": "sha256:f4b504c108b9c5a070556c462624e5cda4b99f7b4aa5c09a47ba6eaf452f0501",
+  "spokenTextHash": "sha256:e21fe36e96f95b4caf040c0c8d9cb4eccd9897d29e9bd2d469370fa8429b8755",
+  "generationHash": "sha256:0a769f5eb011566314b704be4fad945a32a2544a9105f3278d2d6d73150ff1e4",
   "pipelineVersion": 1,
   "extractorVersion": 1,
   "provider": "elevenlabs",
@@ -20,15 +20,15 @@
   "language": "en",
   "includeTitle": true,
   "includeFootnotes": false,
-  "spokenCharacters": 855,
+  "spokenCharacters": 843,
   "estimatedUsage": {
     "unit": "credits",
-    "amount": 213.75,
+    "amount": 210.75,
     "usd": null
   },
   "actualUsage": {
     "unit": "credits",
-    "amount": 213.75,
+    "amount": 210.75,
     "usd": null
   },
   "providerGenerationId": null,
@@ -37,6 +37,6 @@
     "path": "books/when-moral-seriousness-scales/audio/parts-part-3-the-pressure-point-bridge.alignment.json"
   },
   "audioPath": "books/when-moral-seriousness-scales/audio/parts-part-3-the-pressure-point-bridge.mp3",
-  "audioSha256": "sha256:107ee6c04325ab6b4564232a53c5e5bbdd1e388d4286f51478e43e5903313bac",
-  "generatedAt": "2026-09-05T15:11:42Z"
+  "audioSha256": "sha256:2f9397fe141dc8bc4b33123f943801aab792e718ce3751459d974da53f483429",
+  "generatedAt": "2026-12-05T14:44:19Z"
 }

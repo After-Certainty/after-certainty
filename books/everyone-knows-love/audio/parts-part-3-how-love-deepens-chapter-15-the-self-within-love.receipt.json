@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-15-the-self-within-love",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-3-how-love-deepens-chapter-15-the-self-within-love",
+  "sourcePath": "parts/part-3-how-love-deepens/chapter-15-the-self-within-love.md",
+  "sourceHash": "sha256:1333d85bc796b1a4f547b6d18f7cfbfc63038cf24146b333301374114fd777dd",
+  "spokenTextHash": "sha256:2c723cf107759d0491ab1807d370e1fbe32e95a1fb5c3d95a8ced8991faa8aac",
+  "generationHash": "sha256:7bc94dc216a7e13939c225714ec991078f6acc073eb9166f67f86ae12fedc78a",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 4834,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1208.5,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1208.5,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-15-the-self-within-love.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-3-how-love-deepens-chapter-15-the-self-within-love.mp3",
+  "audioSha256": "sha256:9c5fe394c21b9f5909d54a460a218361834bfbe62a991bfae45a00263d823930",
+  "generatedAt": "2026-12-05T14:42:23Z"
+}

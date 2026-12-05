@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-3-how-love-deepens-chapter-14-freedom",
+  "generationHash": "sha256:d0234eaba3637c483297fbd12bf25a8d61ad025b614faf7b9c305b20233bce74",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Freedom",
+      "startMs": 0.0,
+      "endMs": 522.0,
+      "charStart": 0,
+      "charEnd": 7
+    },
+    {
+      "id": "s0002",
+      "text": "A mother asked whether they could talk every Sunday evening at six.",
+      "startMs": 1822.0,
+      "endMs": 5596.0,
+      "charStart": 9,
+      "charEnd": 76
+    },
+    {
+      "id": "s0003",
+      "text": "For years her grown child said yes because yes was easier than explaining that Sunday evenings had become the hour used to recover from the week—the slow reset of laundry, lunch boxes, the quiet work of becoming human again before Monday arrived.",
+      "startMs": 5875.0,
+      "endMs": 19934.0,
+      "charStart": 78,
+      "charEnd": 324
+    },
+    {
+      "id": "s0004",
+      "text": "When they finally said, \"I need some Sundays.",
+      "startMs": 20259.0,
+      "endMs": 23418.0,
+      "charStart": 326,
+      "charEnd": 371
+    },
+    {
+      "id": "s0005",
+      "text": "Not because I love you less.",
+      "startMs": 23627.0,
+      "endMs": 25171.0,
+      "charStart": 372,
+      "charEnd": 400
+    },
+    {
+      "id": "s0006",
+      "text": "Because I cannot keep giving you the hour I do not have,\" they braced for hurt.",
+      "startMs": 25415.0,
+      "endMs": 29768.0,
+      "charStart": 401,
+      "charEnd": 480
+    },
+    {
+      "id": "s0007",
+      "text": "She paused.",
+      "startMs": 30279.0,
+      "endMs": 31127.0,
+      "charStart": 482,
+      "charEnd": 493
+    },
+    {
+      "id": "s0008",
+      "text": "\"Of course,\" she said.",
+      "startMs": 31452.0,
+      "endMs": 33263.0,
+      "charStart": 495,
+      "charEnd": 517
+    },
+    {
+      "id": "s0009",
+      "text": "\"I don't want a tired version of you.\"",
+      "startMs": 33541.0,
+      "endMs": 35596.0,
+      "charStart": 518,
+      "charEnd": 556
+    },
+    {
+      "id": "s0010",
+      "text": "Something in the relationship breathed.",
+      "startMs": 36200.0,
+      "endMs": 38139.0,
+      "charStart": 558,
+      "charEnd": 597
+    },
+    {
+      "id": "s0011",
+      "text": "That was freedom, or something close enough that most of us recognize it when it appears: not distance for its own sake, but room enough for love to remain chosen.",
+      "startMs": 38464.0,
+      "endMs": 48031.0,
+      "charStart": 599,
+      "charEnd": 762
+    },
+    {
+      "id": "s0012",
+      "text": "What freedom feels like in love",
+      "startMs": 48634.0,
+      "endMs": 50480.0,
+      "charStart": 764,
+      "charEnd": 795
+    },
+    {
+      "id": "s0013",
+      "text": "Freedom is not the opposite of commitment.",
+      "startMs": 50806.0,
+      "endMs": 53267.0,
+      "charStart": 797,
+      "charEnd": 839
+    },
+    {
+      "id": "s0014",
+      "text": "It is what keeps commitment from turning into capture.",
+      "startMs": 53592.0,
+      "endMs": 56645.0,
+      "charStart": 841,
+      "charEnd": 895
+    },
+    {
+      "id": "s0015",
+      "text": "Belonging tells us we still have a place.",
+      "startMs": 57087.0,
+      "endMs": 59583.0,
+      "charStart": 897,
+      "charEnd": 938
+    },
+    {
+      "id": "s0016",
+      "text": "Freedom tells us we may still remain ourselves within that place.",
+      "startMs": 60024.0,
+      "endMs": 63751.0,
+      "charStart": 939,
+      "charEnd": 1004
+    },
+    {
+      "id": "s0017",
+      "text": "There is a difference between staying because you want to and staying because you are afraid of what leaving would cost.",
+      "startMs": 64076.0,
+      "endMs": 70206.0,
+      "charStart": 1006,
+      "charEnd": 1126
+    },
+    {
+      "id": "s0018",
+      "text": "Between giving because you choose to spend something and giving because someone has learned to make refusal unbearable.",
+      "startMs": 70531.0,
+      "endMs": 77462.0,
+      "charStart": 1127,
+      "charEnd": 1246
+    },
+    {
+      "id": "s0019",
+      "text": "Between I am here and I have nowhere else to go.",
+      "startMs": 77904.0,
+      "endMs": 81108.0,
+      "charStart": 1247,
+      "charEnd": 1295
+    },
+    {
+      "id": "s0020",
+      "text": "From the outside, the same gift, the same chair, the same toast after a fight.",
+      "startMs": 81433.0,
+      "endMs": 87006.0,
+      "charStart": 1297,
+      "charEnd": 1375
+    },
+    {
+      "id": "s0021",
+      "text": "Freedom is what lets you feel whether the cost was chosen.",
+      "startMs": 87517.0,
+      "endMs": 91081.0,
+      "charStart": 1376,
+      "charEnd": 1434
+    },
+    {
+      "id": "s0022",
+      "text": "But love, when it is healthy, usually has an exit in the background—not an exit you want to use, but an exit you could use without being destroyed for it.",
+      "startMs": 91464.0,
+      "endMs": 101100.0,
+      "charStart": 1436,
+      "charEnd": 1590
+    },
+    {
+      "id": "s0023",
+      "text": "The freedom to say no.",
+      "startMs": 101379.0,
+      "endMs": 102946.0,
+      "charStart": 1591,
+      "charEnd": 1613
+    },
+    {
+      "id": "s0024",
+      "text": "The freedom to disappoint someone you love and remain loved.",
+      "startMs": 103225.0,
+      "endMs": 106557.0,
+      "charStart": 1614,
+      "charEnd": 1674
+    },
+    {
+      "id": "s0025",
+      "text": "The freedom to remain without proving you have earned your place every day.",
+      "startMs": 106882.0,
+      "endMs": 111236.0,
+      "charStart": 1675,
+      "charEnd": 1750
+    },
+    {
+      "id": "s0026",
+      "text": "Without that freedom, the same acts begin to change shape: giving becomes debt, staying becomes trap, repair becomes manipulation, seeing becomes surveillance.",
+      "startMs": 111387.0,
+      "endMs": 121929.0,
+      "charStart": 1752,
+      "charEnd": 1911
+    },
+    {
+      "id": "s0027",
+      "text": "We noticed that when trust breaks.",
+      "startMs": 122312.0,
+      "endMs": 124506.0,
+      "charStart": 1913,
+      "charEnd": 1947
+    },
+    {
+      "id": "s0028",
+      "text": "Freedom is part of what keeps trust from needing to break in the first place—what keeps integration from becoming fusion, devotion from becoming possession, care from becoming control.",
+      "startMs": 124680.0,
+      "endMs": 134978.0,
+      "charStart": 1948,
+      "charEnd": 2132
+    },
+    {
+      "id": "s0029",
+      "text": "Voluntary inconvenience",
+      "startMs": 135187.0,
+      "endMs": 136975.0,
+      "charStart": 2134,
+      "charEnd": 2157
+    },
+    {
+      "id": "s0030",
+      "text": "Early in this book we watched love show up as small acts of voluntary inconvenience—the casserole offered when the neighbor could have stayed home, the hour given when the hour was already spoken for.",
+      "startMs": 137254.0,
+      "endMs": 148132.0,
+      "charStart": 2159,
+      "charEnd": 2359
+    },
+    {
+      "id": "s0031",
+      "text": "Voluntary is the word that matters.",
+      "startMs": 148457.0,
+      "endMs": 150547.0,
+      "charStart": 2361,
+      "charEnd": 2396
+    },
+    {
+      "id": "s0032",
+      "text": "Not convenient.",
+      "startMs": 150721.0,
+      "endMs": 151836.0,
+      "charStart": 2398,
+      "charEnd": 2413
+    },
+    {
+      "id": "s0033",
+      "text": "Not heroic.",
+      "startMs": 152045.0,
+      "endMs": 153043.0,
+      "charStart": 2414,
+      "charEnd": 2425
+    },
+    {
+      "id": "s0034",
+      "text": "Not announced.",
+      "startMs": 153217.0,
+      "endMs": 154285.0,
+      "charStart": 2426,
+      "charEnd": 2440
+    },
+    {
+      "id": "s0035",
+      "text": "Chosen.",
+      "startMs": 154610.0,
+      "endMs": 155400.0,
+      "charStart": 2441,
+      "charEnd": 2448
+    },
+    {
+      "id": "s0036",
+      "text": "A parent can wake at two in the morning because the child is frightened and do it freely, even while exhausted.",
+      "startMs": 155783.0,
+      "endMs": 161878.0,
+      "charStart": 2450,
+      "charEnd": 2561
+    },
+    {
+      "id": "s0037",
+      "text": "A friend can cancel plans because your voice sounded wrong on the phone.",
+      "startMs": 162319.0,
+      "endMs": 166069.0,
+      "charStart": 2562,
+      "charEnd": 2634
+    },
+    {
+      "id": "s0038",
+      "text": "A spouse can put toast on the table after a fight.",
+      "startMs": 166510.0,
+      "endMs": 169715.0,
+      "charStart": 2635,
+      "charEnd": 2685
+    },
+    {
+      "id": "s0039",
+      "text": "The acts are costly.",
+      "startMs": 170156.0,
+      "endMs": 171479.0,
+      "charStart": 2686,
+      "charEnd": 2706
+    },
+    {
+      "id": "s0040",
+      "text": "They are also, when love is real, chosen often enough that the cost does not become a weapon.",
+      "startMs": 171654.0,
+      "endMs": 177215.0,
+      "charStart": 2707,
+      "charEnd": 2800
+    },
+    {
+      "id": "s0041",
+      "text": "Love begins to change shape when saying no is no longer truly possible.",
+      "startMs": 177540.0,
+      "endMs": 182010.0,
+      "charStart": 2802,
+      "charEnd": 2873
+    },
+    {
+      "id": "s0042",
+      "text": "That does not mean love requires constant enthusiasm.",
+      "startMs": 182254.0,
+      "endMs": 185528.0,
+      "charStart": 2875,
+      "charEnd": 2928
+    },
+    {
+      "id": "s0043",
+      "text": "It does not mean every sacrifice should feel easy.",
+      "startMs": 185772.0,
+      "endMs": 188489.0,
+      "charStart": 2929,
+      "charEnd": 2979
+    },
+    {
+      "id": "s0044",
+      "text": "It means the other person's good is not being purchased with your disappearance.",
+      "startMs": 188616.0,
+      "endMs": 192343.0,
+      "charStart": 2980,
+      "charEnd": 3060
+    },
+    {
+      "id": "s0045",
+      "text": "It means I am doing this and I could have not done this can both be true.",
+      "startMs": 192494.0,
+      "endMs": 196523.0,
+      "charStart": 3061,
+      "charEnd": 3134
+    },
+    {
+      "id": "s0046",
+      "text": "When love is real, the other person could say no.",
+      "startMs": 196848.0,
+      "endMs": 199750.0,
+      "charStart": 3136,
+      "charEnd": 3185
+    },
+    {
+      "id": "s0047",
+      "text": "That possibility does not weaken the bond.",
+      "startMs": 200133.0,
+      "endMs": 202618.0,
+      "charStart": 3186,
+      "charEnd": 3228
+    },
+    {
+      "id": "s0048",
+      "text": "It keeps the bond honest.",
+      "startMs": 202827.0,
+      "endMs": 204475.0,
+      "charStart": 3229,
+      "charEnd": 3254
+    },
+    {
+      "id": "s0049",
+      "text": "When freedom is missing",
+      "startMs": 205172.0,
+      "endMs": 206449.0,
+      "charStart": 3256,
+      "charEnd": 3279
+    },
+    {
+      "id": "s0050",
+      "text": "Some of the saddest relationships are not loveless.",
+      "startMs": 206890.0,
+      "endMs": 209909.0,
+      "charStart": 3281,
+      "charEnd": 3332
+    },
+    {
+      "id": "s0051",
+      "text": "They are unfree.",
+      "startMs": 210292.0,
+      "endMs": 211511.0,
+      "charStart": 3333,
+      "charEnd": 3349
+    },
+    {
+      "id": "s0052",
+      "text": "A person who gives until resentment becomes the secret language of the house.",
+      "startMs": 211790.0,
+      "endMs": 215969.0,
+      "charStart": 3351,
+      "charEnd": 3428
+    },
+    {
+      "id": "s0053",
+      "text": "A person who stays because leaving has been made to feel like moral failure.",
+      "startMs": 216352.0,
+      "endMs": 220648.0,
+      "charStart": 3430,
+      "charEnd": 3506
+    },
+    {
+      "id": "s0054",
+      "text": "A person who apologizes because the fight is unbearable, not because they have turned back toward the other person.",
+      "startMs": 220973.0,
+      "endMs": 227358.0,
+      "charStart": 3508,
+      "charEnd": 3623
+    },
+    {
+      "id": "s0055",
+      "text": "A person who cares beautifully and cannot stop managing the other person's life \"for their own good.\"",
+      "startMs": 227741.0,
+      "endMs": 234081.0,
+      "charStart": 3625,
+      "charEnd": 3726
+    },
+    {
+      "id": "s0056",
+      "text": "In each case, something real may still be present—attachment, history, loyalty, fear, need.",
+      "startMs": 234592.0,
+      "endMs": 241314.0,
+      "charStart": 3728,
+      "charEnd": 3819
+    },
+    {
+      "id": "s0057",
+      "text": "But the movements begin to cost more than they should because they are no longer chosen in any meaningful sense.",
+      "startMs": 241639.0,
+      "endMs": 247862.0,
+      "charStart": 3820,
+      "charEnd": 3932
+    },
+    {
+      "id": "s0058",
+      "text": "Freedom does not solve every harm.",
+      "startMs": 248373.0,
+      "endMs": 250741.0,
+      "charStart": 3934,
+      "charEnd": 3968
+    },
+    {
+      "id": "s0059",
+      "text": "It does not tell you whether to leave a dangerous room.",
+      "startMs": 251066.0,
+      "endMs": 253655.0,
+      "charStart": 3970,
+      "charEnd": 4025
+    },
+    {
+      "id": "s0060",
+      "text": "It does not make hard choices easy.",
+      "startMs": 253981.0,
+      "endMs": 256070.0,
+      "charStart": 4027,
+      "charEnd": 4062
+    },
+    {
+      "id": "s0061",
+      "text": "It only insists on a question love should be able to bear: Are you here because you choose to be?",
+      "startMs": 256453.0,
+      "endMs": 262711.0,
+      "charStart": 4064,
+      "charEnd": 4161
+    },
+    {
+      "id": "s0062",
+      "text": "Freedom without indifference",
+      "startMs": 263524.0,
+      "endMs": 265196.0,
+      "charStart": 4163,
+      "charEnd": 4191
+    },
+    {
+      "id": "s0063",
+      "text": "And yet freedom is not coldness.",
+      "startMs": 265579.0,
+      "endMs": 267855.0,
+      "charStart": 4193,
+      "charEnd": 4225
+    },
+    {
+      "id": "s0064",
+      "text": "You can be free and still remain.",
+      "startMs": 268098.0,
+      "endMs": 270119.0,
+      "charStart": 4227,
+      "charEnd": 4260
+    },
+    {
+      "id": "s0065",
+      "text": "You can be free and still integrate.",
+      "startMs": 270362.0,
+      "endMs": 272557.0,
+      "charStart": 4262,
+      "charEnd": 4298
+    },
+    {
+      "id": "s0066",
+      "text": "You can be free and still answer another person's life with seeing, giving, staying, and repair—because those answers, when they are real, are not extracted.",
+      "startMs": 272940.0,
+      "endMs": 283041.0,
+      "charStart": 4300,
+      "charEnd": 4457
+    },
+    {
+      "id": "s0067",
+      "text": "They are offered.",
+      "startMs": 283284.0,
+      "endMs": 284306.0,
+      "charStart": 4458,
+      "charEnd": 4475
+    },
+    {
+      "id": "s0068",
+      "text": "You can also leave and still love, which we have already admitted is one of the harder truths in this book.",
+      "startMs": 284550.0,
+      "endMs": 290088.0,
+      "charStart": 4477,
+      "charEnd": 4584
+    },
+    {
+      "id": "s0069",
+      "text": "Sometimes the loving act is distance.",
+      "startMs": 290529.0,
+      "endMs": 292944.0,
+      "charStart": 4585,
+      "charEnd": 4622
+    },
+    {
+      "id": "s0070",
+      "text": "Freedom and love are not enemies.",
+      "startMs": 293188.0,
+      "endMs": 295649.0,
+      "charStart": 4623,
+      "charEnd": 4656
+    },
+    {
+      "id": "s0071",
+      "text": "They are guards against each other's counterfeits—love without freedom becoming possession, freedom without love becoming mere departure.",
+      "startMs": 295823.0,
+      "endMs": 303729.0,
+      "charStart": 4657,
+      "charEnd": 4794
+    },
+    {
+      "id": "s0072",
+      "text": "You can protect your boundaries beautifully and still discover that love asks something about the self that gives—not only whether the giving is chosen, but whether the self doing the loving has remained real inside the loving.",
+      "startMs": 304113.0,
+      "endMs": 316686.0,
+      "charStart": 4796,
+      "charEnd": 5023
+    },
+    {
+      "id": "s0073",
+      "text": "Chosen love still costs something.",
+      "startMs": 317069.0,
+      "endMs": 319170.0,
+      "charStart": 5025,
+      "charEnd": 5059
+    },
+    {
+      "id": "s0074",
+      "text": "When the cost is chosen, the bond can bear it.",
+      "startMs": 319681.0,
+      "endMs": 322711.0,
+      "charStart": 5060,
+      "charEnd": 5106
+    }
+  ]
+}

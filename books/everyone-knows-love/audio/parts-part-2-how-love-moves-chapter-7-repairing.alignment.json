@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-7-repairing",
+  "generationHash": "sha256:a3142b2d92539324ba2c07286125cf69042961c6d0909ed2cc809791d164e747",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Repairing",
+      "startMs": 0.0,
+      "endMs": 639.0,
+      "charStart": 0,
+      "charEnd": 9
+    },
+    {
+      "id": "s0002",
+      "text": "A couple had one of those fights that are not about what they appear to be about.",
+      "startMs": 1754.0,
+      "endMs": 5736.0,
+      "charStart": 11,
+      "charEnd": 92
+    },
+    {
+      "id": "s0003",
+      "text": "By the time they went to bed they were polite in the worst way—the politeness of two people who have said things they cannot unsay and are pretending sleep will repair what words broke.",
+      "startMs": 6015.0,
+      "endMs": 17659.0,
+      "charStart": 94,
+      "charEnd": 279
+    },
+    {
+      "id": "s0004",
+      "text": "In the morning she put toast on the table, two slices the way he liked it, though they had not spoken yet, and said, \"I shouldn't have brought up your mother.\"",
+      "startMs": 18611.0,
+      "endMs": 27493.0,
+      "charStart": 281,
+      "charEnd": 440
+    },
+    {
+      "id": "s0005",
+      "text": "He said, \"I shouldn't have said you never listen.\"",
+      "startMs": 27876.0,
+      "endMs": 30570.0,
+      "charStart": 442,
+      "charEnd": 492
+    },
+    {
+      "id": "s0006",
+      "text": "Neither of them tried to win the morning.",
+      "startMs": 31266.0,
+      "endMs": 33205.0,
+      "charStart": 494,
+      "charEnd": 535
+    },
+    {
+      "id": "s0007",
+      "text": "They were trying to find each other again.",
+      "startMs": 33414.0,
+      "endMs": 35481.0,
+      "charStart": 536,
+      "charEnd": 578
+    },
+    {
+      "id": "s0008",
+      "text": "That was the whole repair—not a speech, not a resolution, not proof that they had grown.",
+      "startMs": 35759.0,
+      "endMs": 41564.0,
+      "charStart": 580,
+      "charEnd": 668
+    },
+    {
+      "id": "s0009",
+      "text": "Just a return.",
+      "startMs": 41889.0,
+      "endMs": 42969.0,
+      "charStart": 669,
+      "charEnd": 683
+    },
+    {
+      "id": "s0010",
+      "text": "A door opened a crack after they had both slammed it.",
+      "startMs": 43666.0,
+      "endMs": 46858.0,
+      "charStart": 684,
+      "charEnd": 737
+    },
+    {
+      "id": "s0011",
+      "text": "What repair looks like",
+      "startMs": 47810.0,
+      "endMs": 49366.0,
+      "charStart": 739,
+      "charEnd": 761
+    },
+    {
+      "id": "s0012",
+      "text": "Repair is love visible after failure.",
+      "startMs": 50063.0,
+      "endMs": 52965.0,
+      "charStart": 763,
+      "charEnd": 800
+    },
+    {
+      "id": "s0013",
+      "text": "You can see a gift when it is given.",
+      "startMs": 53290.0,
+      "endMs": 55415.0,
+      "charStart": 802,
+      "charEnd": 838
+    },
+    {
+      "id": "s0014",
+      "text": "You can see someone remain.",
+      "startMs": 55740.0,
+      "endMs": 57586.0,
+      "charStart": 839,
+      "charEnd": 866
+    },
+    {
+      "id": "s0015",
+      "text": "Repair is harder to schedule.",
+      "startMs": 57911.0,
+      "endMs": 59734.0,
+      "charStart": 867,
+      "charEnd": 896
+    },
+    {
+      "id": "s0016",
+      "text": "It happens after the hurt—after the sharp text, the careless remark, the month of distance, the thing you cannot take back and must somehow live beside.",
+      "startMs": 60117.0,
+      "endMs": 69997.0,
+      "charStart": 897,
+      "charEnd": 1049
+    },
+    {
+      "id": "s0017",
+      "text": "An apology that names what went wrong; a return to the conversation everyone wanted to avoid; a friend who calls back and says, \"I hated how we left it\"; a parent who kneels beside the bed and says, \"That wasn't fair.",
+      "startMs": 70276.0,
+      "endMs": 84707.0,
+      "charStart": 1051,
+      "charEnd": 1268
+    },
+    {
+      "id": "s0018",
+      "text": "I'm sorry\"; a grown child who finally asks, \"Can we talk about what happened?\"",
+      "startMs": 85032.0,
+      "endMs": 90721.0,
+      "charStart": 1269,
+      "charEnd": 1347
+    },
+    {
+      "id": "s0019",
+      "text": "Forgiveness belongs here—not always quickly, not always completely, not always with a clean ending.",
+      "startMs": 91534.0,
+      "endMs": 98094.0,
+      "charStart": 1349,
+      "charEnd": 1448
+    },
+    {
+      "id": "s0020",
+      "text": "Sometimes repair is slow: checking in, listening again, proving with pattern that the harm is not being repeated.",
+      "startMs": 98477.0,
+      "endMs": 105524.0,
+      "charStart": 1449,
+      "charEnd": 1562
+    },
+    {
+      "id": "s0021",
+      "text": "Sometimes it is a single sentence at the kitchen table after a night of silence.",
+      "startMs": 105966.0,
+      "endMs": 110563.0,
+      "charStart": 1563,
+      "charEnd": 1643
+    },
+    {
+      "id": "s0022",
+      "text": "We say they made it right when we mean something more than winning the argument.",
+      "startMs": 111004.0,
+      "endMs": 114847.0,
+      "charStart": 1645,
+      "charEnd": 1725
+    },
+    {
+      "id": "s0023",
+      "text": "We mean someone turned back toward the relationship after turning away.",
+      "startMs": 115289.0,
+      "endMs": 119468.0,
+      "charStart": 1726,
+      "charEnd": 1797
+    },
+    {
+      "id": "s0024",
+      "text": "We mean the rupture was not the last word.",
+      "startMs": 119979.0,
+      "endMs": 122696.0,
+      "charStart": 1798,
+      "charEnd": 1840
+    },
+    {
+      "id": "s0025",
+      "text": "Repair includes second chances, patience, honesty, the willingness to be changed a little by what you did.",
+      "startMs": 123299.0,
+      "endMs": 130474.0,
+      "charStart": 1842,
+      "charEnd": 1948
+    },
+    {
+      "id": "s0026",
+      "text": "It is one of the clearest ways humans say, without slogan: I choose you again—even after we hurt each other.",
+      "startMs": 130799.0,
+      "endMs": 138566.0,
+      "charStart": 1949,
+      "charEnd": 2057
+    },
+    {
+      "id": "s0027",
+      "text": "Why repair feels loving",
+      "startMs": 138950.0,
+      "endMs": 140691.0,
+      "charStart": 2059,
+      "charEnd": 2082
+    },
+    {
+      "id": "s0028",
+      "text": "Why does repair feel like love?",
+      "startMs": 141643.0,
+      "endMs": 143965.0,
+      "charStart": 2084,
+      "charEnd": 2115
+    },
+    {
+      "id": "s0029",
+      "text": "Repair answers a question shame keeps asking in secret: Can we find each other again after what we've done to each other?",
+      "startMs": 144348.0,
+      "endMs": 151930.0,
+      "charStart": 2117,
+      "charEnd": 2238
+    },
+    {
+      "id": "s0030",
+      "text": "Seeing can happen in a glance.",
+      "startMs": 152440.0,
+      "endMs": 154507.0,
+      "charStart": 2240,
+      "charEnd": 2270
+    },
+    {
+      "id": "s0031",
+      "text": "Giving can happen in an hour.",
+      "startMs": 154890.0,
+      "endMs": 157026.0,
+      "charStart": 2271,
+      "charEnd": 2300
+    },
+    {
+      "id": "s0032",
+      "text": "Staying stretches across years.",
+      "startMs": 157630.0,
+      "endMs": 160068.0,
+      "charStart": 2301,
+      "charEnd": 2332
+    },
+    {
+      "id": "s0033",
+      "text": "Repair happens in the wreckage—in the space after trust has cracked and no one knows yet whether the crack will spread.",
+      "startMs": 160393.0,
+      "endMs": 168044.0,
+      "charStart": 2333,
+      "charEnd": 2452
+    },
+    {
+      "id": "s0034",
+      "text": "In the last chapters we watched someone see another person, spend something on their behalf, remain when remaining was costly.",
+      "startMs": 168648.0,
+      "endMs": 176334.0,
+      "charStart": 2454,
+      "charEnd": 2580
+    },
+    {
+      "id": "s0035",
+      "text": "Repairing is what happens when one of those movements fails.",
+      "startMs": 176775.0,
+      "endMs": 180525.0,
+      "charStart": 2581,
+      "charEnd": 2641
+    },
+    {
+      "id": "s0036",
+      "text": "When we have hurt each other.",
+      "startMs": 180699.0,
+      "endMs": 182162.0,
+      "charStart": 2642,
+      "charEnd": 2671
+    },
+    {
+      "id": "s0037",
+      "text": "When the question is no longer whether love is present, but whether it can survive what we have made of it.",
+      "startMs": 182603.0,
+      "endMs": 188339.0,
+      "charStart": 2672,
+      "charEnd": 2779
+    },
+    {
+      "id": "s0038",
+      "text": "That is why repair can feel heavier than kindness, and more precious than ease.",
+      "startMs": 188617.0,
+      "endMs": 193505.0,
+      "charStart": 2781,
+      "charEnd": 2860
+    },
+    {
+      "id": "s0039",
+      "text": "It says: this relationship is larger than my worst moment.",
+      "startMs": 193714.0,
+      "endMs": 198044.0,
+      "charStart": 2862,
+      "charEnd": 2920
+    },
+    {
+      "id": "s0040",
+      "text": "You may have felt the relief of someone who did not pretend the harm never happened—who did not rush you to forgiveness, who did not make you carry the repair alone, who came back with something true instead of something convenient.",
+      "startMs": 198253.0,
+      "endMs": 211906.0,
+      "charStart": 2922,
+      "charEnd": 3154
+    },
+    {
+      "id": "s0041",
+      "text": "There is something else, easy to miss.",
+      "startMs": 212603.0,
+      "endMs": 215494.0,
+      "charStart": 3156,
+      "charEnd": 3194
+    },
+    {
+      "id": "s0042",
+      "text": "Relationships that have been repaired—imperfectly, honestly—sometimes carry a trust that untested ease never had to earn.",
+      "startMs": 216307.0,
+      "endMs": 226256.0,
+      "charStart": 3195,
+      "charEnd": 3316
+    },
+    {
+      "id": "s0043",
+      "text": "Not because harm was good.",
+      "startMs": 226860.0,
+      "endMs": 228660.0,
+      "charStart": 3317,
+      "charEnd": 3343
+    },
+    {
+      "id": "s0044",
+      "text": "Because surviving harm together proved that the bond could bend without breaking.",
+      "startMs": 229101.0,
+      "endMs": 234082.0,
+      "charStart": 3344,
+      "charEnd": 3425
+    },
+    {
+      "id": "s0045",
+      "text": "Love is not innocence.",
+      "startMs": 234779.0,
+      "endMs": 236300.0,
+      "charStart": 3426,
+      "charEnd": 3448
+    },
+    {
+      "id": "s0046",
+      "text": "It is return.",
+      "startMs": 236625.0,
+      "endMs": 237716.0,
+      "charStart": 3449,
+      "charEnd": 3462
+    },
+    {
+      "id": "s0047",
+      "text": "When repair is not love",
+      "startMs": 238227.0,
+      "endMs": 239980.0,
+      "charStart": 3464,
+      "charEnd": 3487
+    },
+    {
+      "id": "s0048",
+      "text": "But repair can look like love and still not be.",
+      "startMs": 240305.0,
+      "endMs": 243707.0,
+      "charStart": 3489,
+      "charEnd": 3536
+    },
+    {
+      "id": "s0049",
+      "text": "A person can apologize to end the conversation—not to mend it; say I'm sorry you felt that way and leave the harm unnamed; forgive too quickly—because conflict feels unbearable, because they were taught that good people do not stay angry, because peace is easier than truth; perform repair the way some people perform generosity: visible, swift, and disconnected from cost.",
+      "startMs": 244148.0,
+      "endMs": 270189.0,
+      "charStart": 3538,
+      "charEnd": 3911
+    },
+    {
+      "id": "s0050",
+      "text": "All of these can look mature from the outside.",
+      "startMs": 271141.0,
+      "endMs": 273684.0,
+      "charStart": 3912,
+      "charEnd": 3958
+    },
+    {
+      "id": "s0051",
+      "text": "Sometimes they are necessary stops on the way to something real; sometimes they keep a household functioning through a week that would otherwise have broken.",
+      "startMs": 274288.0,
+      "endMs": 283030.0,
+      "charStart": 3959,
+      "charEnd": 4116
+    },
+    {
+      "id": "s0052",
+      "text": "They are not always love.",
+      "startMs": 283634.0,
+      "endMs": 285271.0,
+      "charStart": 4117,
+      "charEnd": 4142
+    },
+    {
+      "id": "s0053",
+      "text": "Forgiveness under manipulation is repair's counterfeit.",
+      "startMs": 285874.0,
+      "endMs": 289381.0,
+      "charStart": 4144,
+      "charEnd": 4199
+    },
+    {
+      "id": "s0054",
+      "text": "So is the apology that buys silence.",
+      "startMs": 289984.0,
+      "endMs": 292422.0,
+      "charStart": 4200,
+      "charEnd": 4236
+    },
+    {
+      "id": "s0055",
+      "text": "So is the cycle that ruptures and reconciles and ruptures again—not because two people are learning, but because intensity has been mistaken for intimacy, and return has become the price of staying.",
+      "startMs": 292864.0,
+      "endMs": 305739.0,
+      "charStart": 4237,
+      "charEnd": 4435
+    },
+    {
+      "id": "s0056",
+      "text": "The apology can sound identical.",
+      "startMs": 306064.0,
+      "endMs": 308270.0,
+      "charStart": 4437,
+      "charEnd": 4469
+    },
+    {
+      "id": "s0057",
+      "text": "The aim underneath may not.",
+      "startMs": 308479.0,
+      "endMs": 310488.0,
+      "charStart": 4470,
+      "charEnd": 4497
+    },
+    {
+      "id": "s0058",
+      "text": "Motive still matters.",
+      "startMs": 310999.0,
+      "endMs": 312450.0,
+      "charStart": 4499,
+      "charEnd": 4520
+    },
+    {
+      "id": "s0059",
+      "text": "Repair that restores someone's dignity is one thing.",
+      "startMs": 312833.0,
+      "endMs": 316107.0,
+      "charStart": 4521,
+      "charEnd": 4573
+    },
+    {
+      "id": "s0060",
+      "text": "Repair that asks them to disappear so the relationship can look whole again is another.",
+      "startMs": 316432.0,
+      "endMs": 322121.0,
+      "charStart": 4574,
+      "charEnd": 4661
+    },
+    {
+      "id": "s0061",
+      "text": "Repair without the other faces",
+      "startMs": 323236.0,
+      "endMs": 325337.0,
+      "charStart": 4663,
+      "charEnd": 4693
+    },
+    {
+      "id": "s0062",
+      "text": "This is where the expressions keep interacting.",
+      "startMs": 326452.0,
+      "endMs": 329238.0,
+      "charStart": 4695,
+      "charEnd": 4742
+    },
+    {
+      "id": "s0063",
+      "text": "You can repair without seeing—apologize without understanding what you did, or what it cost the other person; without giving—say the right words and change nothing; without staying—reconcile beautifully and disappear when the work gets ordinary.",
+      "startMs": 329621.0,
+      "endMs": 345945.0,
+      "charStart": 4744,
+      "charEnd": 4989
+    },
+    {
+      "id": "s0064",
+      "text": "You can also refuse to repair and still love, which is one of the hardest truths in this book.",
+      "startMs": 346270.0,
+      "endMs": 351797.0,
+      "charStart": 4991,
+      "charEnd": 5085
+    },
+    {
+      "id": "s0065",
+      "text": "Sometimes the loving act is not return.",
+      "startMs": 352400.0,
+      "endMs": 354687.0,
+      "charStart": 5086,
+      "charEnd": 5125
+    },
+    {
+      "id": "s0066",
+      "text": "Sometimes it is distance.",
+      "startMs": 355070.0,
+      "endMs": 356765.0,
+      "charStart": 5126,
+      "charEnd": 5151
+    },
+    {
+      "id": "s0067",
+      "text": "Sometimes it is the clear statement that what happened cannot be mended on the old terms.",
+      "startMs": 357090.0,
+      "endMs": 362756.0,
+      "charStart": 5152,
+      "charEnd": 5241
+    },
+    {
+      "id": "s0068",
+      "text": "People who have had to protect themselves often know this already.",
+      "startMs": 363569.0,
+      "endMs": 367249.0,
+      "charStart": 5242,
+      "charEnd": 5308
+    },
+    {
+      "id": "s0069",
+      "text": "The book does not get to pretend otherwise.",
+      "startMs": 367528.0,
+      "endMs": 369954.0,
+      "charStart": 5309,
+      "charEnd": 5352
+    },
+    {
+      "id": "s0070",
+      "text": "But when someone returns and also sees what they broke, also gives what mending requires, also stays while the trust rebuilds slowly—when repair is chosen rather than performed—the face of love becomes easier to recognize again.",
+      "startMs": 370198.0,
+      "endMs": 385767.0,
+      "charStart": 5354,
+      "charEnd": 5582
+    },
+    {
+      "id": "s0071",
+      "text": "Not love by itself",
+      "startMs": 386208.0,
+      "endMs": 387752.0,
+      "charStart": 5584,
+      "charEnd": 5602
+    },
+    {
+      "id": "s0072",
+      "text": "If repairing were love itself, the world would be simpler.",
+      "startMs": 388193.0,
+      "endMs": 391862.0,
+      "charStart": 5604,
+      "charEnd": 5662
+    },
+    {
+      "id": "s0073",
+      "text": "We would only need more apologies.",
+      "startMs": 392141.0,
+      "endMs": 394219.0,
+      "charStart": 5664,
+      "charEnd": 5698
+    },
+    {
+      "id": "s0074",
+      "text": "More forgiveness.",
+      "startMs": 394498.0,
+      "endMs": 395705.0,
+      "charStart": 5699,
+      "charEnd": 5716
+    },
+    {
+      "id": "s0075",
+      "text": "More toast on the table the morning after the fight.",
+      "startMs": 395949.0,
+      "endMs": 398851.0,
+      "charStart": 5717,
+      "charEnd": 5769
+    },
+    {
+      "id": "s0076",
+      "text": "More apologies help.",
+      "startMs": 399095.0,
+      "endMs": 400535.0,
+      "charStart": 5771,
+      "charEnd": 5791
+    },
+    {
+      "id": "s0077",
+      "text": "They still do not exhaust love.",
+      "startMs": 400744.0,
+      "endMs": 402927.0,
+      "charStart": 5792,
+      "charEnd": 5823
+    },
+    {
+      "id": "s0078",
+      "text": "Because love is not one expression.",
+      "startMs": 403170.0,
+      "endMs": 405330.0,
+      "charStart": 5825,
+      "charEnd": 5860
+    },
+    {
+      "id": "s0079",
+      "text": "Seeing is one face.",
+      "startMs": 405574.0,
+      "endMs": 407188.0,
+      "charStart": 5861,
+      "charEnd": 5880
+    },
+    {
+      "id": "s0080",
+      "text": "Giving is another.",
+      "startMs": 407362.0,
+      "endMs": 408523.0,
+      "charStart": 5881,
+      "charEnd": 5899
+    },
+    {
+      "id": "s0081",
+      "text": "Staying is another.",
+      "startMs": 408732.0,
+      "endMs": 410171.0,
+      "charStart": 5900,
+      "charEnd": 5919
+    },
+    {
+      "id": "s0082",
+      "text": "Repairing is another—and repairing, too, can be performed without love, or rushed past what love would require, or offered beautifully and still leave something essential unaddressed.",
+      "startMs": 410346.0,
+      "endMs": 421642.0,
+      "charStart": 5920,
+      "charEnd": 6103
+    },
+    {
+      "id": "s0083",
+      "text": "You can repair without having seen.",
+      "startMs": 422025.0,
+      "endMs": 424045.0,
+      "charStart": 6105,
+      "charEnd": 6140
+    },
+    {
+      "id": "s0084",
+      "text": "You can see and never repair.",
+      "startMs": 424487.0,
+      "endMs": 426332.0,
+      "charStart": 6142,
+      "charEnd": 6171
+    },
+    {
+      "id": "s0085",
+      "text": "You can do all four imperfectly and still be loving, because love is not a single test.",
+      "startMs": 426658.0,
+      "endMs": 432753.0,
+      "charStart": 6173,
+      "charEnd": 6260
+    },
+    {
+      "id": "s0086",
+      "text": "It is an attention you return to, expressed in more than one language, across more than one day—including the days after you have failed.",
+      "startMs": 432997.0,
+      "endMs": 441785.0,
+      "charStart": 6261,
+      "charEnd": 6398
+    },
+    {
+      "id": "s0087",
+      "text": "The friend calls back.",
+      "startMs": 442389.0,
+      "endMs": 443701.0,
+      "charStart": 6400,
+      "charEnd": 6422
+    },
+    {
+      "id": "s0088",
+      "text": "I hated how we left it.",
+      "startMs": 444026.0,
+      "endMs": 445570.0,
+      "charStart": 6423,
+      "charEnd": 6446
+    },
+    {
+      "id": "s0089",
+      "text": "The door stays open.",
+      "startMs": 445953.0,
+      "endMs": 447404.0,
+      "charStart": 6447,
+      "charEnd": 6467
+    }
+  ]
+}

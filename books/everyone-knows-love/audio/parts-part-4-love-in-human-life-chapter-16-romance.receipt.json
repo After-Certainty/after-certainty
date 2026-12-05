@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-16-romance",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-4-love-in-human-life-chapter-16-romance",
+  "sourcePath": "parts/part-4-love-in-human-life/chapter-16-romance.md",
+  "sourceHash": "sha256:84fcd9a4f8a92f5107cd9c16c6d8951ce587fe9ad4318af86c1d5d2c43a6b2d0",
+  "spokenTextHash": "sha256:c013320cd9b169f2e71762c8e88bf38a4887125b3949e1baf223ed35ae709a0c",
+  "generationHash": "sha256:ee07662e3202500a0196b58a85794e1252ccf5de18e58394fde39ccc4367d85e",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 5369,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1342.25,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1342.25,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-16-romance.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-4-love-in-human-life-chapter-16-romance.mp3",
+  "audioSha256": "sha256:37fb5e76340352ae42cd59d2c20f5fd2f943c3f73e7d9952f8722e02f673a161",
+  "generatedAt": "2026-12-05T14:42:34Z"
+}

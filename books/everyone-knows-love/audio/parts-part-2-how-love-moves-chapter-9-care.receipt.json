@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-9-care",
+  "editionSlug": "everyone-knows-love",
+  "chapterSlug": "parts-part-2-how-love-moves-chapter-9-care",
+  "sourcePath": "parts/part-2-how-love-moves/chapter-9-care.md",
+  "sourceHash": "sha256:94b829f0efb59f811015e1d6b4546f266b079b1b06e37f6c812c3cecb6799f84",
+  "spokenTextHash": "sha256:f055ab4eca80b92ef836b4b53d652cdce18ff808e4b8e40db451eaa943e7f2f6",
+  "generationHash": "sha256:7eda2e941ce05ac49256694f5744689952d735ac74a81d1855ecf28556aaffd1",
+  "pipelineVersion": 1,
+  "extractorVersion": 1,
+  "provider": "elevenlabs",
+  "providerAdapterVersion": "1",
+  "model": "eleven_flash_v2_5",
+  "voice": {
+    "alias": "reflective-narrator",
+    "providerVoiceId": "sb2VZCPgS2OECd1UfmTX"
+  },
+  "outputFormat": "mp3_44100_128",
+  "language": "en",
+  "includeTitle": true,
+  "includeFootnotes": false,
+  "spokenCharacters": 5776,
+  "estimatedUsage": {
+    "unit": "credits",
+    "amount": 1444.0,
+    "usd": null
+  },
+  "actualUsage": {
+    "unit": "credits",
+    "amount": 1444.0,
+    "usd": null
+  },
+  "providerGenerationId": null,
+  "alignment": {
+    "granularity": "segment-only",
+    "path": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-9-care.alignment.json"
+  },
+  "audioPath": "books/everyone-knows-love/audio/parts-part-2-how-love-moves-chapter-9-care.mp3",
+  "audioSha256": "sha256:c356fdef2a431b2f55960815129a6d5d5a47b479ee5ea1f6093420305f9d1487",
+  "generatedAt": "2026-12-05T14:41:46Z"
+}

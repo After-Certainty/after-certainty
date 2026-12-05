@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-19-community",
+  "generationHash": "sha256:6682b992d12e1fe16b37e1f9874fa0a20c68ca086404f9df75062dd26ae1349c",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Community",
+      "startMs": 0.0,
+      "endMs": 743.0,
+      "charStart": 0,
+      "charEnd": 9
+    },
+    {
+      "id": "s0002",
+      "text": "Last winter a neighbor lost her husband.",
+      "startMs": 1695.0,
+      "endMs": 4110.0,
+      "charStart": 11,
+      "charEnd": 51
+    },
+    {
+      "id": "s0003",
+      "text": "People appeared with food, with shovels, with the awkward kindness of people who do not know what to say and show up anyway.",
+      "startMs": 4435.0,
+      "endMs": 11819.0,
+      "charStart": 53,
+      "charEnd": 177
+    },
+    {
+      "id": "s0004",
+      "text": "Someone cleared the walk without being asked.",
+      "startMs": 12632.0,
+      "endMs": 15163.0,
+      "charStart": 178,
+      "charEnd": 223
+    },
+    {
+      "id": "s0005",
+      "text": "Someone sat at the kitchen table long enough for the silence to stop feeling like a test.",
+      "startMs": 15860.0,
+      "endMs": 20840.0,
+      "charStart": 224,
+      "charEnd": 313
+    },
+    {
+      "id": "s0006",
+      "text": "Someone took the children for an hour so the dishes could be washed without ceremony.",
+      "startMs": 21444.0,
+      "endMs": 25926.0,
+      "charStart": 314,
+      "charEnd": 399
+    },
+    {
+      "id": "s0007",
+      "text": "No one used the word love in anyone's hearing, as far as anyone could tell.",
+      "startMs": 26529.0,
+      "endMs": 30999.0,
+      "charStart": 401,
+      "charEnd": 476
+    },
+    {
+      "id": "s0008",
+      "text": "The word would have been too small for what was happening and somehow exactly right.",
+      "startMs": 31382.0,
+      "endMs": 36212.0,
+      "charStart": 478,
+      "charEnd": 562
+    },
+    {
+      "id": "s0009",
+      "text": "Six months later, the casseroles had stopped arriving, but one neighbor still called on the first Monday of the month—not with food, just to ask whether the walk had been cleared.",
+      "startMs": 37513.0,
+      "endMs": 46975.0,
+      "charStart": 564,
+      "charEnd": 743
+    },
+    {
+      "id": "s0010",
+      "text": "Grief, she was learning, was not only a funeral and a week of kindness.",
+      "startMs": 47578.0,
+      "endMs": 52547.0,
+      "charStart": 744,
+      "charEnd": 815
+    },
+    {
+      "id": "s0011",
+      "text": "It was also a schedule that kept rearranging itself around an absence that did not move.",
+      "startMs": 52872.0,
+      "endMs": 58155.0,
+      "charStart": 816,
+      "charEnd": 904
+    },
+    {
+      "id": "s0012",
+      "text": "That was community, or something close enough that most of us recognize it when it appears: love practiced at a scale larger than a household, often without names, often without claims—and often among people who were not already bound together at the start.",
+      "startMs": 58666.0,
+      "endMs": 74792.0,
+      "charStart": 906,
+      "charEnd": 1163
+    },
+    {
+      "id": "s0013",
+      "text": "When strangers become neighbors",
+      "startMs": 75395.0,
+      "endMs": 77043.0,
+      "charStart": 1165,
+      "charEnd": 1196
+    },
+    {
+      "id": "s0014",
+      "text": "Family gives you belonging before you know what to call it.",
+      "startMs": 77427.0,
+      "endMs": 80225.0,
+      "charStart": 1198,
+      "charEnd": 1257
+    },
+    {
+      "id": "s0015",
+      "text": "Romance and friendship choose someone in particular.",
+      "startMs": 81177.0,
+      "endMs": 84195.0,
+      "charStart": 1258,
+      "charEnd": 1310
+    },
+    {
+      "id": "s0016",
+      "text": "Community does something different: it slowly cultivates belonging among people who were not already bound together.",
+      "startMs": 84578.0,
+      "endMs": 91289.0,
+      "charStart": 1311,
+      "charEnd": 1427
+    },
+    {
+      "id": "s0017",
+      "text": "At first you may only know each other's cars.",
+      "startMs": 91614.0,
+      "endMs": 93994.0,
+      "charStart": 1429,
+      "charEnd": 1474
+    },
+    {
+      "id": "s0018",
+      "text": "Then someone shovels a walk without being asked.",
+      "startMs": 94238.0,
+      "endMs": 96827.0,
+      "charStart": 1475,
+      "charEnd": 1523
+    },
+    {
+      "id": "s0019",
+      "text": "Then you borrow an egg, then a ladder, then show up at a funeral with food nobody discussed beforehand.",
+      "startMs": 97152.0,
+      "endMs": 103062.0,
+      "charStart": 1524,
+      "charEnd": 1627
+    },
+    {
+      "id": "s0020",
+      "text": "Nobody announces the shift.",
+      "startMs": 103503.0,
+      "endMs": 105244.0,
+      "charStart": 1628,
+      "charEnd": 1655
+    },
+    {
+      "id": "s0021",
+      "text": "A street becomes a place where trouble does not always arrive alone.",
+      "startMs": 105570.0,
+      "endMs": 108983.0,
+      "charStart": 1656,
+      "charEnd": 1724
+    },
+    {
+      "id": "s0022",
+      "text": "On one street people know each other's cars.",
+      "startMs": 109425.0,
+      "endMs": 112060.0,
+      "charStart": 1726,
+      "charEnd": 1770
+    },
+    {
+      "id": "s0023",
+      "text": "On another, people share walls and never risk a conversation.",
+      "startMs": 112501.0,
+      "endMs": 116367.0,
+      "charStart": 1771,
+      "charEnd": 1832
+    },
+    {
+      "id": "s0024",
+      "text": "Both can be community.",
+      "startMs": 116750.0,
+      "endMs": 118237.0,
+      "charStart": 1833,
+      "charEnd": 1855
+    },
+    {
+      "id": "s0025",
+      "text": "A neighbor's trouble is answered differently from a child's trouble.",
+      "startMs": 118840.0,
+      "endMs": 122242.0,
+      "charStart": 1856,
+      "charEnd": 1924
+    },
+    {
+      "id": "s0026",
+      "text": "You may give generously to a stranger's need without their inner life becoming weight-bearing inside yours.",
+      "startMs": 122625.0,
+      "endMs": 128442.0,
+      "charStart": 1925,
+      "charEnd": 2032
+    },
+    {
+      "id": "s0027",
+      "text": "Both can be love.",
+      "startMs": 128952.0,
+      "endMs": 130044.0,
+      "charStart": 2033,
+      "charEnd": 2050
+    },
+    {
+      "id": "s0028",
+      "text": "Both can matter.",
+      "startMs": 130369.0,
+      "endMs": 131449.0,
+      "charStart": 2051,
+      "charEnd": 2067
+    },
+    {
+      "id": "s0029",
+      "text": "Shared language appears here too—the block party everyone remembers, the song at the game, the way people on this street greet each other in winter.",
+      "startMs": 131774.0,
+      "endMs": 140388.0,
+      "charStart": 2069,
+      "charEnd": 2217
+    },
+    {
+      "id": "s0030",
+      "text": "Small repetitions that turn strangers into neighbors without anyone signing an agreement.",
+      "startMs": 140713.0,
+      "endMs": 145671.0,
+      "charStart": 2218,
+      "charEnd": 2307
+    },
+    {
+      "id": "s0031",
+      "text": "What showing up looks like",
+      "startMs": 146112.0,
+      "endMs": 147459.0,
+      "charStart": 2309,
+      "charEnd": 2335
+    },
+    {
+      "id": "s0032",
+      "text": "Community stretches love toward people we do not fully know.",
+      "startMs": 147633.0,
+      "endMs": 151511.0,
+      "charStart": 2337,
+      "charEnd": 2397
+    },
+    {
+      "id": "s0033",
+      "text": "In community, love often arrives as noticing—who is missing from the gathering, who is new, who is carrying something heavy in the checkout line.",
+      "startMs": 151952.0,
+      "endMs": 160381.0,
+      "charStart": 2399,
+      "charEnd": 2544
+    },
+    {
+      "id": "s0034",
+      "text": "It arrives as the casserole, the shovel, the hour volunteered, the donation sent without needing to be admired.",
+      "startMs": 160624.0,
+      "endMs": 167765.0,
+      "charStart": 2545,
+      "charEnd": 2656
+    },
+    {
+      "id": "s0035",
+      "text": "It arrives as the neighbor who does not treat your grief as a season with an expiration date, the organization that keeps meeting after the crisis fades, the apology offered after the block party went wrong.",
+      "startMs": 167974.0,
+      "endMs": 181128.0,
+      "charStart": 2657,
+      "charEnd": 2864
+    },
+    {
+      "id": "s0036",
+      "text": "The casserole looks identical from the outside.",
+      "startMs": 181731.0,
+      "endMs": 184889.0,
+      "charStart": 2866,
+      "charEnd": 2913
+    },
+    {
+      "id": "s0037",
+      "text": "Community is where you sometimes learn, slowly, to feel the difference between regard and performance—help offered for reputation, or help delivered in a way that humiliates the person receiving it.",
+      "startMs": 185330.0,
+      "endMs": 198322.0,
+      "charStart": 2914,
+      "charEnd": 3112
+    },
+    {
+      "id": "s0038",
+      "text": "How it passes on",
+      "startMs": 199134.0,
+      "endMs": 200272.0,
+      "charStart": 3114,
+      "charEnd": 3130
+    },
+    {
+      "id": "s0039",
+      "text": "That can be one of its gifts.",
+      "startMs": 201085.0,
+      "endMs": 202885.0,
+      "charStart": 3132,
+      "charEnd": 3161
+    },
+    {
+      "id": "s0040",
+      "text": "It reminds us that love is not only a private emotion.",
+      "startMs": 203129.0,
+      "endMs": 206646.0,
+      "charStart": 3162,
+      "charEnd": 3216
+    },
+    {
+      "id": "s0041",
+      "text": "It is also a way human beings arrange themselves so that trouble does not always arrive alone.",
+      "startMs": 207088.0,
+      "endMs": 213403.0,
+      "charStart": 3217,
+      "charEnd": 3311
+    },
+    {
+      "id": "s0042",
+      "text": "You will not integrate with every neighbor.",
+      "startMs": 213845.0,
+      "endMs": 216561.0,
+      "charStart": 3313,
+      "charEnd": 3356
+    },
+    {
+      "id": "s0043",
+      "text": "You will not trust every committee member.",
+      "startMs": 216886.0,
+      "endMs": 219557.0,
+      "charStart": 3357,
+      "charEnd": 3399
+    },
+    {
+      "id": "s0044",
+      "text": "You will not belong everywhere you stand.",
+      "startMs": 219801.0,
+      "endMs": 222262.0,
+      "charStart": 3400,
+      "charEnd": 3441
+    },
+    {
+      "id": "s0045",
+      "text": "But you may still answer a life you barely know—because the need is real, because the habit of showing up exists, because someone taught you, without a lecture, that a street becomes livable when people practice small forms of regard.",
+      "startMs": 222436.0,
+      "endMs": 236740.0,
+      "charStart": 3442,
+      "charEnd": 3676
+    },
+    {
+      "id": "s0046",
+      "text": "Community also reaches people who live alone.",
+      "startMs": 237065.0,
+      "endMs": 239736.0,
+      "charStart": 3678,
+      "charEnd": 3723
+    },
+    {
+      "id": "s0047",
+      "text": "Not every answer arrives from a spouse at the door.",
+      "startMs": 240061.0,
+      "endMs": 242998.0,
+      "charStart": 3724,
+      "charEnd": 3775
+    },
+    {
+      "id": "s0048",
+      "text": "Sometimes it is the retired neighbor who remembers your schedule, the friend who checks in on Tuesday, the coworker who notices you have gone quiet.",
+      "startMs": 243323.0,
+      "endMs": 251822.0,
+      "charStart": 3776,
+      "charEnd": 3924
+    },
+    {
+      "id": "s0049",
+      "text": "A child may first learn this at a table that is not their own—food appearing on the worst week, a shovel at the door, an adult who stays long enough for silence to soften.",
+      "startMs": 252101.0,
+      "endMs": 262689.0,
+      "charStart": 3926,
+      "charEnd": 4097
+    },
+    {
+      "id": "s0050",
+      "text": "Years later, the same child may be the one clearing the walk, not because anyone assigned the task, but because they remember a winter when someone did it without being asked and the gesture became part of how they understand a street.",
+      "startMs": 263200.0,
+      "endMs": 276842.0,
+      "charStart": 4098,
+      "charEnd": 4333
+    },
+    {
+      "id": "s0051",
+      "text": "What community does not promise",
+      "startMs": 277794.0,
+      "endMs": 279977.0,
+      "charStart": 4335,
+      "charEnd": 4366
+    },
+    {
+      "id": "s0052",
+      "text": "Community does not replace family, friendship, or romance.",
+      "startMs": 280929.0,
+      "endMs": 284852.0,
+      "charStart": 4368,
+      "charEnd": 4426
+    },
+    {
+      "id": "s0053",
+      "text": "It does not guarantee justice.",
+      "startMs": 285027.0,
+      "endMs": 286977.0,
+      "charStart": 4427,
+      "charEnd": 4457
+    },
+    {
+      "id": "s0054",
+      "text": "It does not remove loneliness by itself.",
+      "startMs": 287221.0,
+      "endMs": 289822.0,
+      "charStart": 4458,
+      "charEnd": 4498
+    },
+    {
+      "id": "s0055",
+      "text": "It only offers another terrain where love can appear—sometimes faintly, sometimes with the force of a table full of food on the worst week of someone's life.",
+      "startMs": 290205.0,
+      "endMs": 299772.0,
+      "charStart": 4499,
+      "charEnd": 4656
+    },
+    {
+      "id": "s0056",
+      "text": "You cannot fully explain why one street becomes a place people protect and another becomes a corridor of strangers.",
+      "startMs": 300097.0,
+      "endMs": 307028.0,
+      "charStart": 4658,
+      "charEnd": 4773
+    },
+    {
+      "id": "s0057",
+      "text": "You can only recognize what it looks like when people answer one another's lives at a scale larger than intimacy—when love arrives without theory, only presence, only repetition, only the willingness to do the unglamorous thing again because someone needs it.",
+      "startMs": 307539.0,
+      "endMs": 323851.0,
+      "charStart": 4774,
+      "charEnd": 5033
+    },
+    {
+      "id": "s0058",
+      "text": "Exclusion and fatigue happen; a widow's kitchen can still fill with the smell of other people's cooking, and she can know, however quietly, that she has not been left entirely alone.",
+      "startMs": 324454.0,
+      "endMs": 335669.0,
+      "charStart": 5034,
+      "charEnd": 5216
+    }
+  ]
+}

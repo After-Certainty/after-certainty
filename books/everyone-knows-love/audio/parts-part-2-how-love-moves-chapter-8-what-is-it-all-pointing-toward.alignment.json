@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-2-how-love-moves-chapter-8-what-is-it-all-pointing-toward",
+  "generationHash": "sha256:86fc01f6f0d60f19420ec67fea1e8e57c7b63cd7be32e79dd0e4bd447a1e4a7b",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "What Is It All Pointing Toward?",
+      "startMs": 0.0,
+      "endMs": 1892.0,
+      "charStart": 0,
+      "charEnd": 31
+    },
+    {
+      "id": "s0002",
+      "text": "A mother called last Sunday while her grown child was folding laundry.",
+      "startMs": 2403.0,
+      "endMs": 6409.0,
+      "charStart": 33,
+      "charEnd": 103
+    },
+    {
+      "id": "s0003",
+      "text": "Nothing urgent.",
+      "startMs": 6919.0,
+      "endMs": 7883.0,
+      "charStart": 105,
+      "charEnd": 120
+    },
+    {
+      "id": "s0004",
+      "text": "She wanted to know whether they had eaten.",
+      "startMs": 8266.0,
+      "endMs": 10286.0,
+      "charStart": 121,
+      "charEnd": 163
+    },
+    {
+      "id": "s0005",
+      "text": "She told a story about her husband misplacing his keys again.",
+      "startMs": 10983.0,
+      "endMs": 14269.0,
+      "charStart": 164,
+      "charEnd": 225
+    },
+    {
+      "id": "s0006",
+      "text": "She asked about the grandchildren, listened longer than the answers required, and before they hung up said, \"Drive safe when you go.\"",
+      "startMs": 14779.0,
+      "endMs": 22209.0,
+      "charStart": 226,
+      "charEnd": 359
+    },
+    {
+      "id": "s0007",
+      "text": "A small call.",
+      "startMs": 22720.0,
+      "endMs": 23765.0,
+      "charStart": 361,
+      "charEnd": 374
+    },
+    {
+      "id": "s0008",
+      "text": "They sat down afterward and realized they could not separate what they had just received into tidy categories.",
+      "startMs": 24369.0,
+      "endMs": 30592.0,
+      "charStart": 376,
+      "charEnd": 486
+    },
+    {
+      "id": "s0009",
+      "text": "She had seen them—heard the tiredness they were trying not to perform.",
+      "startMs": 31103.0,
+      "endMs": 35189.0,
+      "charStart": 488,
+      "charEnd": 558
+    },
+    {
+      "id": "s0010",
+      "text": "She had given—her time on a Sunday afternoon, her attention when she had her own worries.",
+      "startMs": 35631.0,
+      "endMs": 41099.0,
+      "charStart": 560,
+      "charEnd": 649
+    },
+    {
+      "id": "s0011",
+      "text": "She had stayed—through decades that were not only beautiful.",
+      "startMs": 41482.0,
+      "endMs": 45256.0,
+      "charStart": 651,
+      "charEnd": 711
+    },
+    {
+      "id": "s0012",
+      "text": "She had repaired—more times than they will ever know, including repairs they never noticed because they worked.",
+      "startMs": 45859.0,
+      "endMs": 52268.0,
+      "charStart": 713,
+      "charEnd": 824
+    },
+    {
+      "id": "s0013",
+      "text": "They did not think: There are four expressions of love.",
+      "startMs": 52965.0,
+      "endMs": 56169.0,
+      "charStart": 826,
+      "charEnd": 881
+    },
+    {
+      "id": "s0014",
+      "text": "They thought: That is what love looks like when it has been lived long enough to stop announcing itself.",
+      "startMs": 56494.0,
+      "endMs": 61788.0,
+      "charStart": 882,
+      "charEnd": 986
+    },
+    {
+      "id": "s0015",
+      "text": "What we have actually been seeing",
+      "startMs": 62299.0,
+      "endMs": 64076.0,
+      "charStart": 988,
+      "charEnd": 1021
+    },
+    {
+      "id": "s0016",
+      "text": "For several chapters we have been looking at faces of love—or movements of love, if the word face suggests something static, which it should not: seeing, giving, staying, repairing.",
+      "startMs": 64586.0,
+      "endMs": 76765.0,
+      "charStart": 1023,
+      "charEnd": 1204
+    },
+    {
+      "id": "s0017",
+      "text": "We looked at each one partly because the world keeps treating them as if they were the whole thing.",
+      "startMs": 77276.0,
+      "endMs": 81781.0,
+      "charStart": 1206,
+      "charEnd": 1305
+    },
+    {
+      "id": "s0018",
+      "text": "As if love were only attention, only generosity, only loyalty, only forgiveness.",
+      "startMs": 82106.0,
+      "endMs": 87969.0,
+      "charStart": 1306,
+      "charEnd": 1386
+    },
+    {
+      "id": "s0019",
+      "text": "As if you could pass the test by excelling at one.",
+      "startMs": 88352.0,
+      "endMs": 90953.0,
+      "charStart": 1387,
+      "charEnd": 1437
+    },
+    {
+      "id": "s0020",
+      "text": "You cannot.",
+      "startMs": 91394.0,
+      "endMs": 92172.0,
+      "charStart": 1439,
+      "charEnd": 1450
+    },
+    {
+      "id": "s0021",
+      "text": "You already knew that.",
+      "startMs": 92265.0,
+      "endMs": 93484.0,
+      "charStart": 1452,
+      "charEnd": 1474
+    },
+    {
+      "id": "s0022",
+      "text": "What the looking may have added is not a definition.",
+      "startMs": 93995.0,
+      "endMs": 96781.0,
+      "charStart": 1476,
+      "charEnd": 1528
+    },
+    {
+      "id": "s0023",
+      "text": "It is a little more clarity about what you were recognizing all along—four ways human beings answer one another's lives.",
+      "startMs": 97106.0,
+      "endMs": 103991.0,
+      "charStart": 1529,
+      "charEnd": 1649
+    },
+    {
+      "id": "s0024",
+      "text": "Do you see me?",
+      "startMs": 104316.0,
+      "endMs": 105140.0,
+      "charStart": 1651,
+      "charEnd": 1665
+    },
+    {
+      "id": "s0025",
+      "text": "Will you spend something for me?",
+      "startMs": 105465.0,
+      "endMs": 106951.0,
+      "charStart": 1667,
+      "charEnd": 1699
+    },
+    {
+      "id": "s0026",
+      "text": "Will you remain?",
+      "startMs": 107021.0,
+      "endMs": 107938.0,
+      "charStart": 1701,
+      "charEnd": 1717
+    },
+    {
+      "id": "s0027",
+      "text": "Can we find each other again?",
+      "startMs": 108054.0,
+      "endMs": 109482.0,
+      "charStart": 1719,
+      "charEnd": 1748
+    },
+    {
+      "id": "s0028",
+      "text": "Different questions.",
+      "startMs": 110086.0,
+      "endMs": 111189.0,
+      "charStart": 1750,
+      "charEnd": 1770
+    },
+    {
+      "id": "s0029",
+      "text": "Different moments.",
+      "startMs": 111398.0,
+      "endMs": 112455.0,
+      "charStart": 1771,
+      "charEnd": 1789
+    },
+    {
+      "id": "s0030",
+      "text": "And yet when you have received all four from the same person—or offered them, imperfectly, to someone you love—they do not feel like four unrelated acts.",
+      "startMs": 112780.0,
+      "endMs": 121731.0,
+      "charStart": 1790,
+      "charEnd": 1943
+    },
+    {
+      "id": "s0031",
+      "text": "They feel like one relationship breathing.",
+      "startMs": 121847.0,
+      "endMs": 124030.0,
+      "charStart": 1945,
+      "charEnd": 1987
+    },
+    {
+      "id": "s0032",
+      "text": "One family, not four trophies",
+      "startMs": 124471.0,
+      "endMs": 126677.0,
+      "charStart": 1989,
+      "charEnd": 2018
+    },
+    {
+      "id": "s0033",
+      "text": "Kindness feels like love.",
+      "startMs": 127060.0,
+      "endMs": 128581.0,
+      "charStart": 2020,
+      "charEnd": 2045
+    },
+    {
+      "id": "s0034",
+      "text": "Sacrifice feels like love.",
+      "startMs": 128755.0,
+      "endMs": 130497.0,
+      "charStart": 2046,
+      "charEnd": 2072
+    },
+    {
+      "id": "s0035",
+      "text": "Patience feels like love.",
+      "startMs": 130648.0,
+      "endMs": 132273.0,
+      "charStart": 2073,
+      "charEnd": 2098
+    },
+    {
+      "id": "s0036",
+      "text": "Repair feels like love.",
+      "startMs": 132424.0,
+      "endMs": 134108.0,
+      "charStart": 2099,
+      "charEnd": 2122
+    },
+    {
+      "id": "s0037",
+      "text": "We point to each and say, \"That.",
+      "startMs": 134224.0,
+      "endMs": 136313.0,
+      "charStart": 2123,
+      "charEnd": 2155
+    },
+    {
+      "id": "s0038",
+      "text": "That is love.\" And we are often right—something true is happening there.",
+      "startMs": 136430.0,
+      "endMs": 140505.0,
+      "charStart": 2156,
+      "charEnd": 2228
+    },
+    {
+      "id": "s0039",
+      "text": "The trouble begins when we treat any one of them as the whole proof.",
+      "startMs": 141016.0,
+      "endMs": 144940.0,
+      "charStart": 2230,
+      "charEnd": 2298
+    },
+    {
+      "id": "s0040",
+      "text": "You have seen someone who gives beautifully and does not see; someone who stays without repairing; someone who apologizes without changing; someone who sees clearly and chooses themselves every time.",
+      "startMs": 145451.0,
+      "endMs": 157002.0,
+      "charStart": 2300,
+      "charEnd": 2499
+    },
+    {
+      "id": "s0041",
+      "text": "You have also seen the opposite—a person in whom the movements overlap, reinforce, correct one another.",
+      "startMs": 157328.0,
+      "endMs": 163655.0,
+      "charStart": 2501,
+      "charEnd": 2604
+    },
+    {
+      "id": "s0042",
+      "text": "A person whose seeing makes their giving more precise.",
+      "startMs": 163771.0,
+      "endMs": 166801.0,
+      "charStart": 2605,
+      "charEnd": 2659
+    },
+    {
+      "id": "s0043",
+      "text": "Whose staying makes repair possible.",
+      "startMs": 166952.0,
+      "endMs": 169100.0,
+      "charStart": 2660,
+      "charEnd": 2696
+    },
+    {
+      "id": "s0044",
+      "text": "Whose repair makes staying believable again.",
+      "startMs": 169344.0,
+      "endMs": 171852.0,
+      "charStart": 2697,
+      "charEnd": 2741
+    },
+    {
+      "id": "s0045",
+      "text": "That is why the chapters had to interact.",
+      "startMs": 172177.0,
+      "endMs": 174580.0,
+      "charStart": 2743,
+      "charEnd": 2784
+    },
+    {
+      "id": "s0046",
+      "text": "Love is not a collection of good deeds.",
+      "startMs": 175091.0,
+      "endMs": 177471.0,
+      "charStart": 2785,
+      "charEnd": 2824
+    },
+    {
+      "id": "s0047",
+      "text": "It is not a scorecard.",
+      "startMs": 177645.0,
+      "endMs": 179050.0,
+      "charStart": 2825,
+      "charEnd": 2847
+    },
+    {
+      "id": "s0048",
+      "text": "It is more like a living pattern—something that shows up when several kinds of answering keep happening between the same two people, or within the same family, or across the same friendship that has survived its own weather.",
+      "startMs": 179294.0,
+      "endMs": 190822.0,
+      "charStart": 2849,
+      "charEnd": 3073
+    },
+    {
+      "id": "s0049",
+      "text": "Not a formula.",
+      "startMs": 191519.0,
+      "endMs": 192564.0,
+      "charStart": 3074,
+      "charEnd": 3088
+    },
+    {
+      "id": "s0050",
+      "text": "A relationship: someone here, someone real, someone in need, someone worth returning to.",
+      "startMs": 192947.0,
+      "endMs": 198996.0,
+      "charStart": 3089,
+      "charEnd": 3177
+    },
+    {
+      "id": "s0051",
+      "text": "The question that has been gathering all along is finally plain enough to ask—not whether those answers belong together, but why.",
+      "startMs": 199507.0,
+      "endMs": 207309.0,
+      "charStart": 3179,
+      "charEnd": 3308
+    }
+  ]
+}

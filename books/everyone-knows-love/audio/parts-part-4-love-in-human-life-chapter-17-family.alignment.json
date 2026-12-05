@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "unitId": "chapter-everyone-knows-love-parts-part-4-love-in-human-life-chapter-17-family",
+  "generationHash": "sha256:367ba2c172cb408af04ef489c18405db2ed64da9396cd0f0f6e6d143eff6f850",
+  "granularity": "segment-only",
+  "segments": [
+    {
+      "id": "s0001",
+      "text": "Family",
+      "startMs": 0.0,
+      "endMs": 580.0,
+      "charStart": 0,
+      "charEnd": 6
+    },
+    {
+      "id": "s0002",
+      "text": "A grown son called his father on a Tuesday to ask about a tax form.",
+      "startMs": 1277.0,
+      "endMs": 5352.0,
+      "charStart": 8,
+      "charEnd": 75
+    },
+    {
+      "id": "s0003",
+      "text": "The conversation lasted four minutes.",
+      "startMs": 6049.0,
+      "endMs": 8208.0,
+      "charStart": 77,
+      "charEnd": 114
+    },
+    {
+      "id": "s0004",
+      "text": "Most of it was numbers.",
+      "startMs": 8591.0,
+      "endMs": 10008.0,
+      "charStart": 115,
+      "charEnd": 138
+    },
+    {
+      "id": "s0005",
+      "text": "At the end the father said, \"Your mother liked the photo you sent.\"",
+      "startMs": 10518.0,
+      "endMs": 14547.0,
+      "charStart": 139,
+      "charEnd": 206
+    },
+    {
+      "id": "s0006",
+      "text": "The son said, \"Tell her thanks.\"",
+      "startMs": 14872.0,
+      "endMs": 17322.0,
+      "charStart": 208,
+      "charEnd": 240
+    },
+    {
+      "id": "s0007",
+      "text": "He hung up and realized, with the delayed clarity family often gives you, that he had called not because he needed help with the form—he had already figured it out—but because he wanted to hear the house behind his father's voice.",
+      "startMs": 17647.0,
+      "endMs": 30905.0,
+      "charStart": 242,
+      "charEnd": 472
+    },
+    {
+      "id": "s0008",
+      "text": "That was family, or something close enough that most of us recognize it: not only affection, but shared history thick enough to change the weight of ordinary things.",
+      "startMs": 31346.0,
+      "endMs": 41679.0,
+      "charStart": 474,
+      "charEnd": 639
+    },
+    {
+      "id": "s0009",
+      "text": "What the call was really about",
+      "startMs": 42631.0,
+      "endMs": 44187.0,
+      "charStart": 641,
+      "charEnd": 671
+    },
+    {
+      "id": "s0010",
+      "text": "People call about taxes.",
+      "startMs": 44396.0,
+      "endMs": 45952.0,
+      "charStart": 673,
+      "charEnd": 697
+    },
+    {
+      "id": "s0011",
+      "text": "They are often checking whether you are still there, still okay.",
+      "startMs": 46393.0,
+      "endMs": 50039.0,
+      "charStart": 698,
+      "charEnd": 762
+    },
+    {
+      "id": "s0012",
+      "text": "A mother asks if you have eaten.",
+      "startMs": 50422.0,
+      "endMs": 52407.0,
+      "charStart": 763,
+      "charEnd": 795
+    },
+    {
+      "id": "s0013",
+      "text": "She may be asking whether you are still part of her life.",
+      "startMs": 52790.0,
+      "endMs": 55878.0,
+      "charStart": 796,
+      "charEnd": 853
+    },
+    {
+      "id": "s0014",
+      "text": "Someone sends a photo.",
+      "startMs": 56262.0,
+      "endMs": 57841.0,
+      "charStart": 854,
+      "charEnd": 876
+    },
+    {
+      "id": "s0015",
+      "text": "Someone else says they liked it.",
+      "startMs": 58050.0,
+      "endMs": 59930.0,
+      "charStart": 877,
+      "charEnd": 909
+    },
+    {
+      "id": "s0016",
+      "text": "A whole history travels inside a sentence that sounds ordinary from the outside.",
+      "startMs": 60313.0,
+      "endMs": 65770.0,
+      "charStart": 910,
+      "charEnd": 990
+    },
+    {
+      "id": "s0017",
+      "text": "The smell of a meal can mean home in a way no recipe explains.",
+      "startMs": 66095.0,
+      "endMs": 70379.0,
+      "charStart": 992,
+      "charEnd": 1054
+    },
+    {
+      "id": "s0018",
+      "text": "The way your father answers the phone.",
+      "startMs": 70623.0,
+      "endMs": 72736.0,
+      "charStart": 1055,
+      "charEnd": 1093
+    },
+    {
+      "id": "s0019",
+      "text": "Your mother's have-you-eaten.",
+      "startMs": 72980.0,
+      "endMs": 74802.0,
+      "charStart": 1094,
+      "charEnd": 1123
+    },
+    {
+      "id": "s0020",
+      "text": "The dent in the hallway where furniture hit the wall twenty years ago and nobody ever bothered to repaint.",
+      "startMs": 75046.0,
+      "endMs": 81420.0,
+      "charStart": 1124,
+      "charEnd": 1230
+    },
+    {
+      "id": "s0021",
+      "text": "The coffee mug your father always reaches for without looking.",
+      "startMs": 82024.0,
+      "endMs": 85019.0,
+      "charStart": 1231,
+      "charEnd": 1293
+    },
+    {
+      "id": "s0022",
+      "text": "The squeak in the third stair everyone still steps over.",
+      "startMs": 85194.0,
+      "endMs": 88688.0,
+      "charStart": 1294,
+      "charEnd": 1350
+    },
+    {
+      "id": "s0023",
+      "text": "A Christmas ornament that would mean nothing in another house.",
+      "startMs": 88967.0,
+      "endMs": 92067.0,
+      "charStart": 1351,
+      "charEnd": 1413
+    },
+    {
+      "id": "s0024",
+      "text": "Siblings teasing each other with stories from thirty years ago that no one else would understand.",
+      "startMs": 92345.0,
+      "endMs": 98440.0,
+      "charStart": 1414,
+      "charEnd": 1511
+    },
+    {
+      "id": "s0025",
+      "text": "None of these are symbols.",
+      "startMs": 99253.0,
+      "endMs": 100774.0,
+      "charStart": 1512,
+      "charEnd": 1538
+    },
+    {
+      "id": "s0026",
+      "text": "They are what shared history does to ordinary things—it changes their weight.",
+      "startMs": 101157.0,
+      "endMs": 106231.0,
+      "charStart": 1539,
+      "charEnd": 1616
+    },
+    {
+      "id": "s0027",
+      "text": "No one else carries the same archive",
+      "startMs": 107183.0,
+      "endMs": 109389.0,
+      "charStart": 1618,
+      "charEnd": 1654
+    },
+    {
+      "id": "s0028",
+      "text": "You do not choose your family.",
+      "startMs": 110341.0,
+      "endMs": 112372.0,
+      "charStart": 1656,
+      "charEnd": 1686
+    },
+    {
+      "id": "s0029",
+      "text": "You share an archive with them—versions of you nobody else has met.",
+      "startMs": 112883.0,
+      "endMs": 117445.0,
+      "charStart": 1687,
+      "charEnd": 1754
+    },
+    {
+      "id": "s0030",
+      "text": "Your parents remember toddler you, teenager you, awkward you, successful you, grieving you.",
+      "startMs": 117829.0,
+      "endMs": 124249.0,
+      "charStart": 1755,
+      "charEnd": 1846
+    },
+    {
+      "id": "s0031",
+      "text": "Your siblings remember different rooms of the same house.",
+      "startMs": 124574.0,
+      "endMs": 127697.0,
+      "charStart": 1847,
+      "charEnd": 1904
+    },
+    {
+      "id": "s0032",
+      "text": "Someone is still the quiet one at forty because someone has been calling them that since they were eight.",
+      "startMs": 128138.0,
+      "endMs": 133386.0,
+      "charStart": 1905,
+      "charEnd": 2010
+    },
+    {
+      "id": "s0033",
+      "text": "No one else remembers as many versions of you.",
+      "startMs": 133630.0,
+      "endMs": 136405.0,
+      "charStart": 2012,
+      "charEnd": 2058
+    },
+    {
+      "id": "s0034",
+      "text": "A child becomes weight-bearing inside a parent before anyone has language for what is happening.",
+      "startMs": 136788.0,
+      "endMs": 142500.0,
+      "charStart": 2060,
+      "charEnd": 2156
+    },
+    {
+      "id": "s0035",
+      "text": "The child's trouble enters the parent's body.",
+      "startMs": 142825.0,
+      "endMs": 145693.0,
+      "charStart": 2157,
+      "charEnd": 2202
+    },
+    {
+      "id": "s0036",
+      "text": "The child's joy rearranges a Tuesday.",
+      "startMs": 146018.0,
+      "endMs": 149176.0,
+      "charStart": 2203,
+      "charEnd": 2240
+    },
+    {
+      "id": "s0037",
+      "text": "A parent's disappointment can land in a grown child's week with a force no stranger's opinion could carry.",
+      "startMs": 149501.0,
+      "endMs": 155747.0,
+      "charStart": 2241,
+      "charEnd": 2347
+    },
+    {
+      "id": "s0038",
+      "text": "Why does your father's opinion still matter when your boss's no longer does?",
+      "startMs": 156130.0,
+      "endMs": 160507.0,
+      "charStart": 2349,
+      "charEnd": 2425
+    },
+    {
+      "id": "s0039",
+      "text": "Why can one sentence from a sibling rearrange your week when the same sentence from a coworker would barely register?",
+      "startMs": 160832.0,
+      "endMs": 168506.0,
+      "charStart": 2426,
+      "charEnd": 2543
+    },
+    {
+      "id": "s0040",
+      "text": "Not because family is always healthier.",
+      "startMs": 169017.0,
+      "endMs": 171246.0,
+      "charStart": 2544,
+      "charEnd": 2583
+    },
+    {
+      "id": "s0041",
+      "text": "Because history changes weight.",
+      "startMs": 171525.0,
+      "endMs": 173568.0,
+      "charStart": 2584,
+      "charEnd": 2615
+    },
+    {
+      "id": "s0042",
+      "text": "That weight does not always feel tender.",
+      "startMs": 173893.0,
+      "endMs": 176250.0,
+      "charStart": 2617,
+      "charEnd": 2657
+    },
+    {
+      "id": "s0043",
+      "text": "Family can include duty, resentment, loyalty, exhaustion, tenderness, and the strange relief of being known by people who remember who you were at twelve—but the weight itself is real before any of those names arrive.",
+      "startMs": 176691.0,
+      "endMs": 190833.0,
+      "charStart": 2658,
+      "charEnd": 2875
+    },
+    {
+      "id": "s0044",
+      "text": "Choosing what to keep",
+      "startMs": 191785.0,
+      "endMs": 193201.0,
+      "charStart": 2877,
+      "charEnd": 2898
+    },
+    {
+      "id": "s0045",
+      "text": "You do not choose your family.",
+      "startMs": 194501.0,
+      "endMs": 196313.0,
+      "charStart": 2900,
+      "charEnd": 2930
+    },
+    {
+      "id": "s0046",
+      "text": "That much is inherited.",
+      "startMs": 197009.0,
+      "endMs": 198484.0,
+      "charStart": 2931,
+      "charEnd": 2954
+    },
+    {
+      "id": "s0047",
+      "text": "What can become increasingly voluntary is whether you keep renewing it.",
+      "startMs": 199296.0,
+      "endMs": 203418.0,
+      "charStart": 2955,
+      "charEnd": 3026
+    },
+    {
+      "id": "s0048",
+      "text": "The Sunday dinner that could have stopped when the children moved out but didn't.",
+      "startMs": 204114.0,
+      "endMs": 208375.0,
+      "charStart": 3028,
+      "charEnd": 3109
+    },
+    {
+      "id": "s0049",
+      "text": "The sibling group chat that keeps a stupid nickname alive for thirty years.",
+      "startMs": 208979.0,
+      "endMs": 213495.0,
+      "charStart": 3110,
+      "charEnd": 3185
+    },
+    {
+      "id": "s0050",
+      "text": "The holiday everyone could skip and still be related on paper—but someone still sets the table because the archive would feel thinner without the ritual.",
+      "startMs": 214006.0,
+      "endMs": 222841.0,
+      "charStart": 3186,
+      "charEnd": 3339
+    },
+    {
+      "id": "s0051",
+      "text": "Some people build family on purpose from friendship—the table that belongs to a friend group, the person who shows up like kin because kin was never safe or never given.",
+      "startMs": 223224.0,
+      "endMs": 233394.0,
+      "charStart": 3341,
+      "charEnd": 3510
+    },
+    {
+      "id": "s0052",
+      "text": "The friend who shows up like family, the cousin who feels like a friend—the archive rarely sorts itself into tidy rooms.",
+      "startMs": 233777.0,
+      "endMs": 241568.0,
+      "charStart": 3511,
+      "charEnd": 3631
+    },
+    {
+      "id": "s0053",
+      "text": "After the table went wrong",
+      "startMs": 242171.0,
+      "endMs": 243681.0,
+      "charStart": 3633,
+      "charEnd": 3659
+    },
+    {
+      "id": "s0054",
+      "text": "One winter, a family argument went bad over a holiday meal—not dramatic enough for anyone to tell the story at work, but bad enough that nobody called for three weeks afterward.",
+      "startMs": 244122.0,
+      "endMs": 254582.0,
+      "charStart": 3661,
+      "charEnd": 3838
+    },
+    {
+      "id": "s0055",
+      "text": "The fight was never really about the meal.",
+      "startMs": 255534.0,
+      "endMs": 257473.0,
+      "charStart": 3839,
+      "charEnd": 3881
+    },
+    {
+      "id": "s0056",
+      "text": "It was about years carried into one room.",
+      "startMs": 257751.0,
+      "endMs": 260410.0,
+      "charStart": 3882,
+      "charEnd": 3923
+    },
+    {
+      "id": "s0057",
+      "text": "One of them finally dialed.",
+      "startMs": 261222.0,
+      "endMs": 263173.0,
+      "charStart": 3925,
+      "charEnd": 3952
+    },
+    {
+      "id": "s0058",
+      "text": "Not to win.",
+      "startMs": 263777.0,
+      "endMs": 264647.0,
+      "charStart": 3953,
+      "charEnd": 3964
+    },
+    {
+      "id": "s0059",
+      "text": "Not to relitigate.",
+      "startMs": 265251.0,
+      "endMs": 266656.0,
+      "charStart": 3965,
+      "charEnd": 3983
+    },
+    {
+      "id": "s0060",
+      "text": "To say, \"I hated that we left it like that.\"",
+      "startMs": 267260.0,
+      "endMs": 270580.0,
+      "charStart": 3984,
+      "charEnd": 4028
+    },
+    {
+      "id": "s0061",
+      "text": "Repair did not happen in that call alone.",
+      "startMs": 271880.0,
+      "endMs": 274237.0,
+      "charStart": 4030,
+      "charEnd": 4071
+    },
+    {
+      "id": "s0062",
+      "text": "It continued through later meals: the chair pulled out again, the invitation extended, the willingness to return without pretending nothing had happened.",
+      "startMs": 274678.0,
+      "endMs": 284094.0,
+      "charStart": 4072,
+      "charEnd": 4225
+    },
+    {
+      "id": "s0063",
+      "text": "The rooms you can and cannot stay in",
+      "startMs": 284697.0,
+      "endMs": 287008.0,
+      "charStart": 4227,
+      "charEnd": 4263
+    },
+    {
+      "id": "s0064",
+      "text": "In some families, walking in after your worst week means nobody needs you to pretend.",
+      "startMs": 287612.0,
+      "endMs": 293010.0,
+      "charStart": 4265,
+      "charEnd": 4350
+    },
+    {
+      "id": "s0065",
+      "text": "In others, belonging feels like probation—love measured out by achievement, mood, conformity, or silence.",
+      "startMs": 293393.0,
+      "endMs": 301869.0,
+      "charStart": 4351,
+      "charEnd": 4456
+    },
+    {
+      "id": "s0066",
+      "text": "You can love your family deeply and still need to leave a room that has become unsafe.",
+      "startMs": 302194.0,
+      "endMs": 307221.0,
+      "charStart": 4457,
+      "charEnd": 4543
+    },
+    {
+      "id": "s0067",
+      "text": "Family is not an excuse for harm.",
+      "startMs": 307604.0,
+      "endMs": 309903.0,
+      "charStart": 4544,
+      "charEnd": 4577
+    },
+    {
+      "id": "s0068",
+      "text": "But when belonging is real, it often sounds like being remembered by people who hold versions of you the rest of the world has never seen.",
+      "startMs": 310077.0,
+      "endMs": 318100.0,
+      "charStart": 4579,
+      "charEnd": 4717
+    },
+    {
+      "id": "s0069",
+      "text": "What only this archive holds",
+      "startMs": 319052.0,
+      "endMs": 320886.0,
+      "charStart": 4719,
+      "charEnd": 4747
+    },
+    {
+      "id": "s0070",
+      "text": "None of this explains why one child's life entered a parent's the way it did, or why siblings raised in the same house sometimes carry different maps of the same events.",
+      "startMs": 321838.0,
+      "endMs": 332566.0,
+      "charStart": 4749,
+      "charEnd": 4918
+    },
+    {
+      "id": "s0071",
+      "text": "Family does not solve the mystery of care.",
+      "startMs": 333518.0,
+      "endMs": 336595.0,
+      "charStart": 4919,
+      "charEnd": 4961
+    },
+    {
+      "id": "s0072",
+      "text": "It reminds you that lives accumulate into a shared archive whose meaning no outsider can completely read—a four-minute call, a tax form, a photograph, the voice of a house when you needed to know someone was still there.",
+      "startMs": 337291.0,
+      "endMs": 352767.0,
+      "charStart": 4962,
+      "charEnd": 5182
+    },
+    {
+      "id": "s0073",
+      "text": "Distance and thin seasons happen; people still call about nothing important, just to hear what only family can put inside an ordinary sentence.",
+      "startMs": 353278.0,
+      "endMs": 361951.0,
+      "charStart": 5183,
+      "charEnd": 5326
+    }
+  ]
+}
