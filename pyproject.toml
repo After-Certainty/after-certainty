@@ -60,7 +60,7 @@ override-dependencies = [
   "pip>=26.2",
   "urllib3>=2.8.0",
   "virtualenv>=21.15.13",
-  "filelock>=4.2.4",
+  "filelock>=4.3.3",
   # Transitive via cachecontrol (pip-audit); CVE-2026-114613 fixed in 1.2.3+.
   "msgpack>=1.2.3",
 ]
