@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Smoke-test PADE v0.4.1 + live broker from a Cursor Cloud Agent VM.
+# Smoke-test PADE v0.4.3 + live broker from a Cursor Cloud Agent VM.
 #
 # Required checks fail the script (nonzero). Optional checks are reported but
 # do not force failure unless PADE_SMOKE_STRICT_OPTIONAL=1.
@@ -11,7 +11,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-EXPECTED_VERSION="${PADE_EXPECTED_VERSION:-v0.4.1}"
+EXPECTED_VERSION="${PADE_EXPECTED_VERSION:-v0.4.3}"
 BROKER="https://pade-broker-754719312452.us-central1.run.app"
 PADE_PAUSE="${PADE_PAUSE:-0.75}"
 BINDINGS="${PADE_BINDINGS:-$ROOT/.pade/agent-bindings.yaml}"

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Install released PADE v0.4.1 for Cloud Agent sessions (idempotent, non-interactive).
+# Install released PADE v0.4.3 for Cloud Agent sessions (idempotent, non-interactive).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TOOLS="$ROOT/.tools/pade"
-VERSION=v0.4.1
+VERSION=v0.4.3
 
 case "$(uname -s)-$(uname -m)" in
   Linux-x86_64) ARCH=linux-amd64 ;;
