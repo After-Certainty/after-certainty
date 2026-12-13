@@ -1,20 +1,21 @@
 # PADE + Cloud Agent (After Certainty)
 
-After Certainty Cloud Agents use [PADE](https://github.com/After-Certainty/pade) **v0.4.1** with a **private broker** for scoped capabilities. The agent VM carries **no** Google Analytics service-account JSON, GitHub App keys, Vercel tokens, or `KSM_CONFIG`.
+After Certainty Cloud Agents use [PADE](https://github.com/After-Certainty/pade) **v0.4.3** with a **private broker** for scoped capabilities. The agent VM carries **no** Google Analytics service-account JSON, GitHub App keys, Vercel tokens, or `KSM_CONFIG`.
 
-PADE v0.4.1 includes Go 1.26.10 (security fix for GO-2026-6809). Since v0.4.0, PADE preserves optional credential expiration from a supporting broker and rejects known-expired material before injection. Upgrade the broker separately for end-to-end expiration metadata; older brokers remain compatible but omit it. Credentials are not renewed automatically, and a running child may outlive them.
+PADE v0.4.3 includes Go 1.26.12 and Consumer-side workload identity discovery (`pade identity --detect`). Cursor Cloud Agent bindings still omit `broker.identity`, so PADE continues to default to Cursor identity. Since v0.4.0, PADE preserves optional credential expiration from a supporting broker and rejects known-expired material before injection. Upgrade the broker separately for end-to-end expiration metadata; older brokers remain compatible but omit it. Credentials are not renewed automatically, and a running child may outlive them.
 
 ## What lives in this repo
 
 | File | Purpose |
 |------|---------|
-| [`.cursor/environment.json`](../.cursor/environment.json) | Installs released `pade` v0.4.1 and pinned Vercel CLI on Cloud Agent bootstrap |
+| [`.cursor/environment.json`](../.cursor/environment.json) | Installs released `pade` v0.4.3 and pinned Vercel CLI on Cloud Agent bootstrap |
 | [`.cursor/install-pade.sh`](../.cursor/install-pade.sh) | Downloads released `pade` into `.tools/pade` and puts it on `PATH` |
 | [`.cursor/install-vercel.sh`](../.cursor/install-vercel.sh) | Installs the locked Vercel CLI from [`tools/vercel-cli`](../tools/vercel-cli/) (`npm ci --prefix`; binary only; no token) |
 | [`pade.yaml`](../pade.yaml) | Portable DevelopmentSession (secret-free Intent) |
 | [`.pade/agent-bindings.yaml`](../.pade/agent-bindings.yaml) | Runtime broker endpoint (URL committed by design) |
 | [`apps/site/scripts/ga4-*.sh`](../apps/site/scripts/) | GA4 Admin/Data API helpers invoked via `pade exec` |
 | [`scripts/pade-smoke.sh`](../scripts/pade-smoke.sh) | End-to-end broker smoke test |
+| [`scripts/pade-identity-contract.sh`](../scripts/pade-identity-contract.sh) | Source check that Cursor identity inspection pins `--provider cursor` |
 
 ## Capabilities
 
@@ -74,13 +75,14 @@ bash .cursor/install-pade.sh
 export PATH="$PWD/.tools/pade:$PATH"
 export PADE_BINDINGS="$PWD/.pade/agent-bindings.yaml"
 pade --version
+bash scripts/pade-identity-contract.sh
 make pade-smoke
 # or: bash scripts/pade-smoke.sh
 ```
 
 Expect:
 
-- `pade --version` → `v0.4.1` (smoke fails clearly otherwise)
+- `pade --version` → `v0.4.3` (smoke fails clearly otherwise)
 - `vercel --version` → matches [`tools/vercel-cli/package.json`](../tools/vercel-cli/package.json)
 - `pade capabilities` → `github.repo.read`, `google-analytics.read`, `vercel.diagnostics`, and `vercel.analytics.read` all `provider: broker`, configured
 - Cursor workload identity for the broker audience succeeds (safe claims only; no raw JWTs)
@@ -131,6 +133,6 @@ After changing [`.cursor/environment.json`](../.cursor/environment.json), [`.cur
 - No secrets in `environment.json`, skills, or committed bindings (broker URL only).
 - Never echo `$GA_ACCESS_TOKEN` or `$VERCEL_TOKEN` in logs, chat, or PR descriptions.
 - Do not run `vercel env pull` on Cloud Agents (would persist secrets on disk).
-- On 401/403 from broker: `pade identity --audience <broker-url>` and verify policy subject.
+- On 401/403 from broker: `pade identity --provider cursor --audience <broker-url>` and verify policy subject. PADE v0.4.3 defaults identity inspection to `auto`; Cursor Cloud diagnostics must select Cursor explicitly.
 
 See also: [credential-free Cursor development](security/credential-free-cursor.md).

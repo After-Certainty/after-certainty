@@ -2,7 +2,7 @@
 name: ga-trends
 description: >-
   Pulls Google Analytics 4 trend reports for After Certainty. Primary path:
-  PADE v0.4.1 broker on Cursor Cloud Agents. Fallback: analytics MCP on local
+  PADE v0.4.3 broker on Cursor Cloud Agents. Fallback: analytics MCP on local
   laptop. Use when the user asks for GA trends, traffic updates, analytics
   reports, weekly metrics, or a regular analytics check.
 ---
@@ -24,7 +24,7 @@ description: >-
 
 ### Cloud Agent (primary — PADE broker)
 
-- Released **PADE v0.4.1** on `PATH` (from [`.cursor/install-pade.sh`](../../../../.cursor/install-pade.sh) via [`.cursor/environment.json`](../../../../.cursor/environment.json))
+- Released **PADE v0.4.3** on `PATH` (from [`.cursor/install-pade.sh`](../../../../.cursor/install-pade.sh) via [`.cursor/environment.json`](../../../../.cursor/environment.json))
 - [`pade.yaml`](../../../../pade.yaml) and [`.pade/agent-bindings.yaml`](../../../../.pade/agent-bindings.yaml) at repo root
 - Cursor Cloud Agent VM (identity socket for OIDC)
 - **Do not** require `gcloud auth application-default login` on Cloud Agents
@@ -274,7 +274,7 @@ Active users now: N
 - If `pade exec` fails with **401/403**, check broker policy subject and Cloud Agent identity:
 
 ```bash
-pade identity --audience "https://pade-broker-754719312452.us-central1.run.app"
+pade identity --provider cursor --audience "https://pade-broker-754719312452.us-central1.run.app"
 ```
 
 Expected allowed subject: `user:253367178`. MCP path remains documented for local dev without broker.

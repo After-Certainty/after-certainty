@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Smoke-test PADE v0.4.1 + live broker from a Cursor Cloud Agent VM.
+# Smoke-test PADE v0.4.3 + live broker from a Cursor Cloud Agent VM.
 #
 # Required checks fail the script (nonzero). Optional checks are reported but
 # do not force failure unless PADE_SMOKE_STRICT_OPTIONAL=1.
@@ -11,7 +11,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-EXPECTED_VERSION="${PADE_EXPECTED_VERSION:-v0.4.1}"
+EXPECTED_VERSION="${PADE_EXPECTED_VERSION:-v0.4.3}"
 BROKER="https://pade-broker-754719312452.us-central1.run.app"
 PADE_PAUSE="${PADE_PAUSE:-0.75}"
 BINDINGS="${PADE_BINDINGS:-$ROOT/.pade/agent-bindings.yaml}"
@@ -20,6 +20,10 @@ MANIFEST="$ROOT/pade.yaml"
 # Prefer the repo-installed binary over any older PATH entry.
 export PATH="$ROOT/.tools/pade:$PATH"
 export PADE_BINDINGS="$BINDINGS"
+
+# Source-only contract: v0.4.3 identity inspection defaults to auto, so Cursor
+# Cloud diagnostics must pin --provider cursor. This does not mint a token.
+bash "$ROOT/scripts/pade-identity-contract.sh"
 
 # Broker-mode only: refuse silent inheritance of durable parent credentials.
 unset VERCEL_TOKEN GA_ACCESS_TOKEN GA_PROPERTY_ID GOOGLE_APPLICATION_CREDENTIALS || true
@@ -195,7 +199,7 @@ if [[ -z "${CURSOR_AGENT_SOCKET:-}" && ! -S /run/cursor/api.sock ]]; then
   record "Cursor workload identity" "FAIL" "identity: socket missing — cannot perform live broker validation"
 else
   run_check "Cursor workload identity" identity required \
-    pade identity --audience "$BROKER"
+    pade identity --provider cursor --audience "$BROKER"
 fi
 
 run_check "GA4 property metadata" google-analytics.read required \

@@ -2,7 +2,7 @@
 name: reader-analytics
 description: >-
   Pulls Vercel Web Analytics reader briefs for After Certainty. Primary path:
-  PADE v0.4.1 broker on Cursor Cloud Agents (capability vercel.analytics.read,
+  PADE v0.4.3 broker on Cursor Cloud Agents (capability vercel.analytics.read,
   fallback vercel.diagnostics). Use when the user asks for reader analytics,
   Vercel Web Analytics trends, discovery/readership metrics, weekly reader
   briefs, or corpus_navigation / chapter_open reporting. Primary skill after Gate 4 (GA4 retired); prefer over the legacy ga-trends skill.
@@ -24,7 +24,7 @@ On Cloud Agents, **do not** use Vercel MCP, `vercel login`, `--token` in chat, o
 
 ### Cloud Agent (primary — PADE broker)
 
-- Released **PADE v0.4.1** on `PATH` (from [`.cursor/install-pade.sh`](../../../../.cursor/install-pade.sh))
+- Released **PADE v0.4.3** on `PATH` (from [`.cursor/install-pade.sh`](../../../../.cursor/install-pade.sh))
 - [`pade.yaml`](../../../../pade.yaml) and [`.pade/agent-bindings.yaml`](../../../../.pade/agent-bindings.yaml) at repo root
 - Cursor Cloud Agent VM (identity socket for OIDC)
 - Query helper: [`apps/site/scripts/vercel-web-analytics-query.sh`](../../scripts/vercel-web-analytics-query.sh)
@@ -106,7 +106,7 @@ Timezone: **America/Denver** completed-day week bounds ending yesterday; brief h
 - If `pade exec` fails with **401/403**, check broker policy subject and Cloud Agent identity:
 
 ```bash
-pade identity --audience "https://pade-broker-754719312452.us-central1.run.app"
+pade identity --provider cursor --audience "https://pade-broker-754719312452.us-central1.run.app"
 ```
 
 Expected allowed subject: `user:253367178`.
