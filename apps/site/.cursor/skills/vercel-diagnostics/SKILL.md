@@ -72,7 +72,7 @@ Parallel `pade exec` can hit broker identity-mint contention. Run **≤3 concurr
 4. If `pade exec` fails with **401/403**, check broker policy subject and Cloud Agent identity:
 
 ```bash
-pade identity --audience "https://pade-broker-754719312452.us-central1.run.app"
+pade identity --provider cursor --audience "https://pade-broker-754719312452.us-central1.run.app"
 ```
 
 Expected allowed subject: `user:253367178`. Local CLI fallback remains for machines without broker identity.

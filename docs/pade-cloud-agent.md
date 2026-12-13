@@ -15,6 +15,7 @@ PADE v0.4.3 includes Go 1.26.12 and Consumer-side workload identity discovery (`
 | [`.pade/agent-bindings.yaml`](../.pade/agent-bindings.yaml) | Runtime broker endpoint (URL committed by design) |
 | [`apps/site/scripts/ga4-*.sh`](../apps/site/scripts/) | GA4 Admin/Data API helpers invoked via `pade exec` |
 | [`scripts/pade-smoke.sh`](../scripts/pade-smoke.sh) | End-to-end broker smoke test |
+| [`scripts/pade-identity-contract.sh`](../scripts/pade-identity-contract.sh) | Source check that Cursor identity inspection pins `--provider cursor` |
 
 ## Capabilities
 
@@ -74,6 +75,7 @@ bash .cursor/install-pade.sh
 export PATH="$PWD/.tools/pade:$PATH"
 export PADE_BINDINGS="$PWD/.pade/agent-bindings.yaml"
 pade --version
+bash scripts/pade-identity-contract.sh
 make pade-smoke
 # or: bash scripts/pade-smoke.sh
 ```
@@ -131,6 +133,6 @@ After changing [`.cursor/environment.json`](../.cursor/environment.json), [`.cur
 - No secrets in `environment.json`, skills, or committed bindings (broker URL only).
 - Never echo `$GA_ACCESS_TOKEN` or `$VERCEL_TOKEN` in logs, chat, or PR descriptions.
 - Do not run `vercel env pull` on Cloud Agents (would persist secrets on disk).
-- On 401/403 from broker: `pade identity --audience <broker-url>` and verify policy subject.
+- On 401/403 from broker: `pade identity --provider cursor --audience <broker-url>` and verify policy subject. PADE v0.4.3 defaults identity inspection to `auto`; Cursor Cloud diagnostics must select Cursor explicitly.
 
 See also: [credential-free Cursor development](security/credential-free-cursor.md).

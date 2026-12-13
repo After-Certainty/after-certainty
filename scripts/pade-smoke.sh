@@ -21,6 +21,10 @@ MANIFEST="$ROOT/pade.yaml"
 export PATH="$ROOT/.tools/pade:$PATH"
 export PADE_BINDINGS="$BINDINGS"
 
+# Source-only contract: v0.4.3 identity inspection defaults to auto, so Cursor
+# Cloud diagnostics must pin --provider cursor. This does not mint a token.
+bash "$ROOT/scripts/pade-identity-contract.sh"
+
 # Broker-mode only: refuse silent inheritance of durable parent credentials.
 unset VERCEL_TOKEN GA_ACCESS_TOKEN GA_PROPERTY_ID GOOGLE_APPLICATION_CREDENTIALS || true
 unset GITHUB_TOKEN GH_TOKEN KSM_CONFIG || true
@@ -195,7 +199,7 @@ if [[ -z "${CURSOR_AGENT_SOCKET:-}" && ! -S /run/cursor/api.sock ]]; then
   record "Cursor workload identity" "FAIL" "identity: socket missing — cannot perform live broker validation"
 else
   run_check "Cursor workload identity" identity required \
-    pade identity --audience "$BROKER"
+    pade identity --provider cursor --audience "$BROKER"
 fi
 
 run_check "GA4 property metadata" google-analytics.read required \

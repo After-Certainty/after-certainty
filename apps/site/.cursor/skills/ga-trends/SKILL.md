@@ -274,7 +274,7 @@ Active users now: N
 - If `pade exec` fails with **401/403**, check broker policy subject and Cloud Agent identity:
 
 ```bash
-pade identity --audience "https://pade-broker-754719312452.us-central1.run.app"
+pade identity --provider cursor --audience "https://pade-broker-754719312452.us-central1.run.app"
 ```
 
 Expected allowed subject: `user:253367178`. MCP path remains documented for local dev without broker.
