@@ -44,7 +44,7 @@
     "corpus:sync-semantic": "uv sync --frozen --only-group semantic"
   },
   "devDependencies": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "jsdom": "31.2.0",
     "turbo": "2.11.14",
