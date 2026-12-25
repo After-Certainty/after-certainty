@@ -4,7 +4,7 @@
     "version": "13.0.0",
     "id": "CVE-2026-137940",
     "approved_on": "2026-12-25",
-    "expires_on": "2027-01-08",
+    "expires_on": "2027-01-24",
     "planned_fix": "13.1.0",
     "advisory": "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9",
     "reason": "Pre-existing locked dependency; no published patched release as of approval. Direct ImageMath usage was not found in repository search; this is not a full exposure assessment. Recheck for release and remove exception with upgrade."
