@@ -175,4 +175,4 @@ jobs:
       - name: Audit locked dependencies
         run: |
           set -euo pipefail
-          pip-audit
+          python tools/check_pip_audit.py
