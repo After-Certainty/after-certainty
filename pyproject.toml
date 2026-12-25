@@ -58,7 +58,7 @@ ac-manifest = "after_certainty.semantic.manifest.generate:main"
 package = true
 override-dependencies = [
   "pip>=26.2",
-  "urllib3>=2.8.0",
+  "urllib3>=2.8.1",
   "virtualenv>=21.18.1",
   "filelock>=4.6.1",
   # Transitive via cachecontrol (pip-audit); CVE-2026-114613 fixed in 1.2.3+.
