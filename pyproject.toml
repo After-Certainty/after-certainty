@@ -43,7 +43,7 @@ test = [
 publishing = [
   "jinja2>=3.1",
   "python-docx>=1.1",
-  "Pillow>=10",
+  "Pillow>=13.1.0",
 ]
 dev = [
   { include-group = "semantic" },
